@@ -1,0 +1,28 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*:Zone.Identifier*
+.env
+/dados/imagens/
+/modelos_salvos/*.pt
+/modelos_salvos/*.keras
+/modelos_salvos/*.npz
+!/modelos_salvos/coleta_*.npz
+!/modelos_salvos/perceptron.npz
+!/modelos_salvos/rnn.pt
+!/modelos_salvos/lstm.pt
+!/modelos_salvos/transformer.pt
+
+# Incluir modelos treinados
+!/modelos_salvos/*.pt
+!/modelos_salvos/*.keras
+!/modelos_salvos/*.npz
+
+# Modelos treinados
+!/modelos_salvos/
+!/modelos_salvos/*.pt
+!/modelos_salvos/*.keras
+!/modelos_salvos/*.npz

@@ -1,0 +1,56 @@
+{
+  "etapa": "texto",
+  "epocas": 10,
+  "tolerancia": 0.01,
+  "comparacoes": [
+    {
+      "modelo": "rnn",
+      "metrica": "accuracy",
+      "antes": 0.872,
+      "atual": 0.872,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "rnn",
+      "metrica": "f1_macro",
+      "antes": 0.8693576031811325,
+      "atual": 0.8693576031811325,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "lstm",
+      "metrica": "accuracy",
+      "antes": 1.0,
+      "atual": 1.0,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "lstm",
+      "metrica": "f1_macro",
+      "antes": 1.0,
+      "atual": 1.0,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "transformer",
+      "metrica": "accuracy",
+      "antes": 1.0,
+      "atual": 1.0,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "transformer",
+      "metrica": "f1_macro",
+      "antes": 1.0,
+      "atual": 1.0,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    }
+  ],
+  "aprovado": true
+}

@@ -1,0 +1,264 @@
+{
+  "historico": [
+    {
+      "epoca": 1,
+      "loss": 0.9900638321745847,
+      "accuracy": 0.6518950437317784,
+      "val_loss": 0.6240017152612151,
+      "val_accuracy": 0.776566757493188
+    },
+    {
+      "epoca": 2,
+      "loss": 0.28999251029929335,
+      "accuracy": 0.9008746355685131,
+      "val_loss": 0.7073936595578935,
+      "val_accuracy": 0.7656675749318801
+    },
+    {
+      "epoca": 3,
+      "loss": 0.1287055470679314,
+      "accuracy": 0.963265306122449,
+      "val_loss": 0.6984786100543487,
+      "val_accuracy": 0.784741144414169
+    },
+    {
+      "epoca": 4,
+      "loss": 0.0681829049423033,
+      "accuracy": 0.9772594752186589,
+      "val_loss": 0.6707369279958897,
+      "val_accuracy": 0.7929155313351499
+    },
+    {
+      "epoca": 5,
+      "loss": 0.06906826402720488,
+      "accuracy": 0.9801749271137026,
+      "val_loss": 0.7351959021279857,
+      "val_accuracy": 0.8065395095367848
+    },
+    {
+      "epoca": 6,
+      "loss": 0.14860814117307913,
+      "accuracy": 0.9551020408163265,
+      "val_loss": 0.8614005691673841,
+      "val_accuracy": 0.7683923705722071
+    },
+    {
+      "epoca": 7,
+      "loss": 0.0978321435694303,
+      "accuracy": 0.965597667638484,
+      "val_loss": 0.7189174910007445,
+      "val_accuracy": 0.8092643051771117
+    },
+    {
+      "epoca": 8,
+      "loss": 0.06807985678097944,
+      "accuracy": 0.9760932944606414,
+      "val_loss": 0.8323504791597579,
+      "val_accuracy": 0.7929155313351499
+    },
+    {
+      "epoca": 9,
+      "loss": 0.08823114420903667,
+      "accuracy": 0.9714285714285714,
+      "val_loss": 0.7135053954267372,
+      "val_accuracy": 0.7983651226158038
+    },
+    {
+      "epoca": 10,
+      "loss": 0.06174625358476409,
+      "accuracy": 0.9871720116618076,
+      "val_loss": 0.8419315685043542,
+      "val_accuracy": 0.8038147138964578
+    }
+  ],
+  "tempo_treino": 237.64712486999997,
+  "tempo_inferencia": 2.3429078869999103,
+  "n_teste": 368,
+  "epocas_solicitadas": 10,
+  "assinatura_dados": "677dfabe5f5a8e0696d4f25d50fd8b3daf71e5fc0ab5e916d25b2c641e7170c8",
+  "parametros": 11180103,
+  "treinaveis": 8397319,
+  "tamanho_bytes": 44797579,
+  "metricas": {
+    "accuracy": 0.8206521739130435,
+    "f1_macro": 0.8210918828023986,
+    "precision_macro": 0.8244327344019148,
+    "recall_macro": 0.8208065519386274,
+    "classes": {
+      "cardboard": {
+        "precision": 0.8103448275862069,
+        "recall": 0.9038461538461539,
+        "f1": 0.8545454545454545
+      },
+      "glass": {
+        "precision": 0.8679245283018868,
+        "recall": 0.8846153846153846,
+        "f1": 0.8761904761904762
+      },
+      "metal": {
+        "precision": 0.7407407407407407,
+        "recall": 0.7547169811320755,
+        "f1": 0.7476635514018691
+      },
+      "organic": {
+        "precision": 0.9574468085106383,
+        "recall": 0.8490566037735849,
+        "f1": 0.9
+      },
+      "paper": {
+        "precision": 0.8571428571428571,
+        "recall": 0.7924528301886793,
+        "f1": 0.8235294117647058
+      },
+      "plastic": {
+        "precision": 0.7916666666666666,
+        "recall": 0.7307692307692307,
+        "f1": 0.76
+      },
+      "trash": {
+        "precision": 0.7457627118644068,
+        "recall": 0.8301886792452831,
+        "f1": 0.7857142857142857
+      }
+    },
+    "matriz": [
+      [
+        47,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        46,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        4,
+        40,
+        0,
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        0,
+        0,
+        45,
+        0,
+        3,
+        4
+      ],
+      [
+        6,
+        0,
+        4,
+        0,
+        42,
+        1,
+        0
+      ],
+      [
+        1,
+        3,
+        5,
+        1,
+        0,
+        38,
+        4
+      ],
+      [
+        1,
+        0,
+        3,
+        1,
+        3,
+        1,
+        44
+      ]
+    ]
+  },
+  "erros": [
+    {
+      "arquivo": "organic/6126f48694708171ee7a1171.jpg",
+      "esperado": "organic",
+      "previsto": "plastic",
+      "confianca": 0.9924746155738831
+    },
+    {
+      "arquivo": "organic/2bc8dc614a10e5e71a861b40.jpg",
+      "esperado": "organic",
+      "previsto": "trash",
+      "confianca": 0.7867679595947266
+    },
+    {
+      "arquivo": "paper/aeaf8c9b3f612f13b6372811.jpg",
+      "esperado": "paper",
+      "previsto": "cardboard",
+      "confianca": 0.48582911491394043
+    },
+    {
+      "arquivo": "metal/4255b9488819164555a16743.jpg",
+      "esperado": "metal",
+      "previsto": "glass",
+      "confianca": 0.9280483722686768
+    },
+    {
+      "arquivo": "paper/768fb6406c63bd3f6e4f5008.jpg",
+      "esperado": "paper",
+      "previsto": "plastic",
+      "confianca": 0.7358481287956238
+    },
+    {
+      "arquivo": "metal/beb1b1bc6ebfc6bdce251e7c.jpg",
+      "esperado": "metal",
+      "previsto": "plastic",
+      "confianca": 0.3661574423313141
+    },
+    {
+      "arquivo": "plastic/6d904f14f3c7d01c99733523.jpg",
+      "esperado": "plastic",
+      "previsto": "organic",
+      "confianca": 0.6123464107513428
+    },
+    {
+      "arquivo": "trash/38fc2463b888f4ead150250e.jpg",
+      "esperado": "trash",
+      "previsto": "paper",
+      "confianca": 0.9016038775444031
+    },
+    {
+      "arquivo": "paper/bc5d55a415ebe13acbc3ebc6.jpg",
+      "esperado": "paper",
+      "previsto": "metal",
+      "confianca": 0.4507881700992584
+    },
+    {
+      "arquivo": "glass/7a0600fe31be8c058577559c.jpg",
+      "esperado": "glass",
+      "previsto": "paper",
+      "confianca": 0.7921139597892761
+    },
+    {
+      "arquivo": "cardboard/bebcd78b9481856b0f9dd0f3.jpg",
+      "esperado": "cardboard",
+      "previsto": "paper",
+      "confianca": 0.965852677822113
+    },
+    {
+      "arquivo": "organic/ab81cee159a9deb0fe31a38f.jpg",
+      "esperado": "organic",
+      "previsto": "cardboard",
+      "confianca": 0.7747870087623596
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+texto,bairro,classe,estilo,divisao
+"gente, resíduo espalhado nesta semana no bairro Centro.",Centro,0,informal,treino
+Solicito providências: lixeira transbordando desde ontem no bairro Oeste.,Oeste,0,formal,validacao
+"ei, lixeira transbordando perto da praça no bairro Sul.",Sul,0,informal,treino
+"ei, lixo acumulado na rua nesta semana no bairro Leste.",Leste,0,informal,treino
+Registro a ocorrência: coleta não passou perto da praça no bairro Sul.,Sul,0,formal,treino
+Gostaria de informar: lixeira transbordando nesta semana no bairro Leste.,Leste,0,formal,treino
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Sul.,Sul,0,formal,treino
+"oi, lixeira transbordando agora de manhã no bairro Centro.",Centro,0,informal,treino
+"gente, lixeira transbordando desde ontem no bairro Centro.",Centro,0,informal,validacao
+Registro a ocorrência: descarte irregular perto da praça no bairro Oeste.,Oeste,0,formal,treino
+Gostaria de informar: entulho na calçada nesta semana no bairro Leste.,Leste,0,formal,treino
+"ei, lixo acumulado na rua perto da praça no bairro Centro.",Centro,0,informal,treino
+"ei, entulho na calçada nesta semana no bairro Oeste.",Oeste,0,informal,treino
+"oi, entulho na calçada nesta semana no bairro Norte.",Norte,0,informal,validacao
+Solicito providências: entulho na calçada perto da praça no bairro Leste.,Leste,0,formal,validacao
+Gostaria de informar: coleta não passou perto da praça no bairro Sul.,Sul,0,formal,treino
+Registro a ocorrência: lixo acumulado na rua agora de manhã no bairro Oeste.,Oeste,0,formal,treino
+Registro a ocorrência: coleta não passou perto da praça no bairro Leste.,Leste,0,formal,validacao
+"gente, descarte irregular na avenida principal no bairro Sul.",Sul,0,informal,treino
+Gostaria de informar: lixeira transbordando desde ontem no bairro Norte.,Norte,0,formal,treino
+Solicito providências: lixeira transbordando perto da praça no bairro Oeste.,Oeste,0,formal,teste
+"gente, resíduo espalhado perto da praça no bairro Leste.",Leste,0,informal,teste
+"gente, resíduo espalhado agora de manhã no bairro Norte.",Norte,0,informal,treino
+Solicito providências: lixo acumulado na rua desde ontem no bairro Sul.,Sul,0,formal,treino
+"gente, resíduo espalhado na avenida principal no bairro Sul.",Sul,0,informal,treino
+Gostaria de informar: lixeira transbordando agora de manhã no bairro Sul.,Sul,0,formal,treino
+"gente, lixo acumulado na rua perto da praça no bairro Sul.",Sul,0,informal,treino
+"gente, lixo acumulado na rua nesta semana no bairro Norte.",Norte,0,informal,treino
+Gostaria de informar: coleta não passou na avenida principal no bairro Oeste.,Oeste,0,formal,treino
+Registro a ocorrência: coleta não passou desde ontem no bairro Oeste.,Oeste,0,formal,treino
+Solicito providências: descarte irregular nesta semana no bairro Oeste.,Oeste,0,formal,treino
+Gostaria de informar: resíduo espalhado perto da praça no bairro Leste.,Leste,0,formal,treino
+"gente, entulho na calçada nesta semana no bairro Oeste.",Oeste,0,informal,treino
+Gostaria de informar: coleta não passou desde ontem no bairro Oeste.,Oeste,0,formal,treino
+Registro a ocorrência: lixeira transbordando perto da praça no bairro Centro.,Centro,0,formal,treino
+"ei, lixo acumulado na rua agora de manhã no bairro Sul.",Sul,0,informal,treino
+Registro a ocorrência: entulho na calçada nesta semana no bairro Oeste.,Oeste,0,formal,treino
+Solicito providências: entulho na calçada há alguns dias no bairro Sul.,Sul,0,formal,validacao
+"gente, resíduo espalhado na avenida principal no bairro Leste.",Leste,0,informal,treino
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Centro.,Centro,0,formal,treino
+"ei, entulho na calçada nesta semana no bairro Norte.",Norte,0,informal,treino
+"oi, descarte irregular perto da praça no bairro Norte.",Norte,0,informal,treino
+"gente, lixeira transbordando perto da praça no bairro Norte.",Norte,0,informal,treino
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Norte.,Norte,0,formal,treino
+Solicito providências: lixeira transbordando perto da praça no bairro Centro.,Centro,0,formal,treino
+"gente, resíduo espalhado há alguns dias no bairro Norte.",Norte,0,informal,treino
+"ei, lixo acumulado na rua nesta semana no bairro Sul.",Sul,0,informal,treino
+"oi, entulho na calçada agora de manhã no bairro Leste.",Leste,0,informal,treino
+"gente, lixo acumulado na rua agora de manhã no bairro Centro.",Centro,0,informal,validacao
+"ei, entulho na calçada desde ontem no bairro Centro.",Centro,0,informal,treino
+Solicito providências: coleta não passou agora de manhã no bairro Centro.,Centro,0,formal,teste
+"oi, lixo acumulado na rua agora de manhã no bairro Centro.",Centro,0,informal,treino
+Registro a ocorrência: coleta não passou na avenida principal no bairro Leste.,Leste,0,formal,teste
+Gostaria de informar: entulho na calçada agora de manhã no bairro Sul.,Sul,0,formal,treino
+Registro a ocorrência: lixo acumulado na rua nesta semana no bairro Norte.,Norte,0,formal,teste
+Solicito providências: lixeira transbordando desde ontem no bairro Sul.,Sul,0,formal,treino
+Gostaria de informar: lixeira transbordando nesta semana no bairro Norte.,Norte,0,formal,treino
+Gostaria de informar: resíduo espalhado nesta semana no bairro Oeste.,Oeste,0,formal,validacao
+Solicito providências: descarte irregular agora de manhã no bairro Oeste.,Oeste,0,formal,validacao
+"oi, entulho na calçada desde ontem no bairro Sul.",Sul,0,informal,validacao
+"ei, lixo acumulado na rua agora de manhã no bairro Norte.",Norte,0,informal,treino
+Solicito providências: resíduo espalhado desde ontem no bairro Centro.,Centro,0,formal,treino
+"oi, lixo acumulado na rua há alguns dias no bairro Leste.",Leste,0,informal,treino
+"ei, lixeira transbordando perto da praça no bairro Leste.",Leste,0,informal,teste
+Registro a ocorrência: resíduo espalhado na avenida principal no bairro Norte.,Norte,0,formal,treino
+Solicito providências: lixo acumulado na rua agora de manhã no bairro Norte.,Norte,0,formal,treino
+Registro a ocorrência: coleta não passou nesta semana no bairro Sul.,Sul,0,formal,treino
+"oi, coleta não passou na avenida principal no bairro Oeste.",Oeste,0,informal,treino
+Gostaria de informar: resíduo espalhado na avenida principal no bairro Leste.,Leste,0,formal,treino
+"oi, descarte irregular desde ontem no bairro Norte.",Norte,0,informal,treino
+Gostaria de informar: coleta não passou na avenida principal no bairro Sul.,Sul,0,formal,treino
+Solicito providências: descarte irregular perto da praça no bairro Oeste.,Oeste,0,formal,validacao
+"ei, coleta não passou desde ontem no bairro Oeste.",Oeste,0,informal,teste
+Solicito providências: coleta não passou perto da praça no bairro Sul.,Sul,0,formal,treino
+"gente, entulho na calçada na avenida principal no bairro Norte.",Norte,0,informal,validacao
+"gente, lixeira transbordando há alguns dias no bairro Centro.",Centro,0,informal,treino
+"oi, descarte irregular desde ontem no bairro Centro.",Centro,0,informal,treino
+Registro a ocorrência: lixeira transbordando desde ontem no bairro Centro.,Centro,0,formal,treino
+Gostaria de informar: entulho na calçada perto da praça no bairro Leste.,Leste,0,formal,treino
+Solicito providências: coleta não passou há alguns dias no bairro Oeste.,Oeste,0,formal,treino
+"ei, coleta não passou nesta semana no bairro Oeste.",Oeste,0,informal,treino
+Registro a ocorrência: lixo acumulado na rua desde ontem no bairro Sul.,Sul,0,formal,treino
+Solicito providências: coleta não passou desde ontem no bairro Centro.,Centro,0,formal,treino
+"oi, lixo acumulado na rua agora de manhã no bairro Leste.",Leste,0,informal,validacao
+"gente, lixeira transbordando nesta semana no bairro Oeste.",Oeste,0,informal,treino
+"oi, lixeira transbordando perto da praça no bairro Centro.",Centro,0,informal,treino
+"oi, lixeira transbordando nesta semana no bairro Centro.",Centro,0,informal,treino
+"oi, descarte irregular nesta semana no bairro Centro.",Centro,0,informal,validacao
+Gostaria de informar: lixo acumulado na rua agora de manhã no bairro Oeste.,Oeste,0,formal,validacao
+Gostaria de informar: descarte irregular há alguns dias no bairro Leste.,Leste,0,formal,teste
+"oi, entulho na calçada agora de manhã no bairro Oeste.",Oeste,0,informal,treino
+Registro a ocorrência: resíduo espalhado desde ontem no bairro Sul.,Sul,0,formal,teste
+Gostaria de informar: lixeira transbordando desde ontem no bairro Leste.,Leste,0,formal,teste
+Solicito providências: resíduo espalhado na avenida principal no bairro Oeste.,Oeste,0,formal,treino
+"gente, entulho na calçada agora de manhã no bairro Leste.",Leste,0,informal,treino
+"gente, lixo acumulado na rua desde ontem no bairro Leste.",Leste,0,informal,treino
+"ei, coleta não passou nesta semana no bairro Norte.",Norte,0,informal,treino
+Registro a ocorrência: resíduo espalhado agora de manhã no bairro Norte.,Norte,0,formal,treino
+"gente, lixeira transbordando há alguns dias no bairro Oeste.",Oeste,0,informal,treino
+Registro a ocorrência: entulho na calçada nesta semana no bairro Sul.,Sul,0,formal,teste
+"ei, descarte irregular há alguns dias no bairro Centro.",Centro,0,informal,treino
+"oi, coleta não passou há alguns dias no bairro Sul.",Sul,0,informal,treino
+"ei, descarte irregular na avenida principal no bairro Oeste.",Oeste,0,informal,validacao
+Registro a ocorrência: coleta não passou há alguns dias no bairro Norte.,Norte,0,formal,validacao
+"ei, lixo acumulado na rua na avenida principal no bairro Norte.",Norte,0,informal,treino
+Solicito providências: lixo acumulado na rua agora de manhã no bairro Sul.,Sul,0,formal,treino
+Gostaria de informar: lixo acumulado na rua desde ontem no bairro Centro.,Centro,0,formal,validacao
+Solicito providências: coleta não passou perto da praça no bairro Leste.,Leste,0,formal,teste
+Gostaria de informar: resíduo espalhado perto da praça no bairro Centro.,Centro,0,formal,treino
+Solicito providências: lixeira transbordando na avenida principal no bairro Oeste.,Oeste,0,formal,treino
+"ei, descarte irregular na avenida principal no bairro Sul.",Sul,0,informal,teste
+Solicito providências: entulho na calçada na avenida principal no bairro Sul.,Sul,0,formal,treino
+Gostaria de informar: coleta não passou agora de manhã no bairro Norte.,Norte,0,formal,treino
+Solicito providências: coleta não passou desde ontem no bairro Oeste.,Oeste,0,formal,teste
+"ei, resíduo espalhado desde ontem no bairro Norte.",Norte,0,informal,treino
+"oi, lixo acumulado na rua nesta semana no bairro Centro.",Centro,0,informal,treino
+"ei, lixo acumulado na rua na avenida principal no bairro Oeste.",Oeste,0,informal,teste
+"ei, coleta não passou há alguns dias no bairro Oeste.",Oeste,0,informal,treino
+"gente, lixeira transbordando agora de manhã no bairro Oeste.",Oeste,0,informal,treino
+"oi, lixeira transbordando perto da praça no bairro Leste.",Leste,0,informal,treino
+Registro a ocorrência: resíduo espalhado na avenida principal no bairro Sul.,Sul,0,formal,treino
+Gostaria de informar: lixeira transbordando perto da praça no bairro Oeste.,Oeste,0,formal,teste
+Solicito providências: coleta não passou desde ontem no bairro Leste.,Leste,0,formal,treino
+Gostaria de informar: lixo acumulado na rua agora de manhã no bairro Sul.,Sul,0,formal,treino
+Gostaria de informar: entulho na calçada nesta semana no bairro Norte.,Norte,0,formal,treino
+Gostaria de informar: entulho na calçada há alguns dias no bairro Leste.,Leste,0,formal,treino
+"gente, descarte irregular perto da praça no bairro Leste.",Leste,0,informal,treino
+"ei, coleta não passou agora de manhã no bairro Sul.",Sul,0,informal,teste
+"oi, resíduo espalhado há alguns dias no bairro Sul.",Sul,0,informal,treino
+"ei, descarte irregular desde ontem no bairro Leste.",Leste,0,informal,validacao
+"oi, resíduo espalhado agora de manhã no bairro Oeste.",Oeste,0,informal,validacao
+"gente, lixo acumulado na rua na avenida principal no bairro Leste.",Leste,0,informal,treino
+Registro a ocorrência: descarte irregular há alguns dias no bairro Leste.,Leste,0,formal,treino
+Gostaria de informar: resíduo espalhado perto da praça no bairro Oeste.,Oeste,0,formal,treino
+"ei, descarte irregular desde ontem no bairro Oeste.",Oeste,0,informal,treino
+"oi, resíduo espalhado desde ontem no bairro Norte.",Norte,0,informal,treino
+"oi, coleta não passou desde ontem no bairro Sul.",Sul,0,informal,treino
+Gostaria de informar: resíduo espalhado nesta semana no bairro Sul.,Sul,0,formal,validacao
+"ei, lixeira transbordando na avenida principal no bairro Leste.",Leste,0,informal,treino
+"oi, descarte irregular perto da praça no bairro Centro.",Centro,0,informal,treino
+"ei, entulho na calçada na avenida principal no bairro Leste.",Leste,0,informal,treino
+"oi, resíduo espalhado perto da praça no bairro Oeste.",Oeste,0,informal,validacao
+"oi, coleta não passou desde ontem no bairro Norte.",Norte,0,informal,treino
+"oi, entulho na calçada perto da praça no bairro Sul.",Sul,0,informal,treino
+"ei, descarte irregular nesta semana no bairro Centro.",Centro,0,informal,teste
+"oi, entulho na calçada nesta semana no bairro Leste.",Leste,0,informal,treino
+"ei, lixo acumulado na rua na avenida principal no bairro Leste.",Leste,0,informal,treino
+Solicito providências: lixo acumulado na rua na avenida principal no bairro Oeste.,Oeste,0,formal,treino
+"oi, lixo acumulado na rua nesta semana no bairro Oeste.",Oeste,0,informal,teste
+Gostaria de informar: lixeira transbordando desde ontem no bairro Sul.,Sul,0,formal,teste
+Registro a ocorrência: lixeira transbordando nesta semana no bairro Centro.,Centro,0,formal,validacao
+Registro a ocorrência: resíduo espalhado perto da praça no bairro Centro.,Centro,0,formal,validacao
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Oeste.,Oeste,0,formal,teste
+"ei, descarte irregular desde ontem no bairro Centro.",Centro,0,informal,treino
+Solicito providências: entulho na calçada na avenida principal no bairro Norte.,Norte,0,formal,treino
+"oi, coleta não passou na avenida principal no bairro Leste.",Leste,0,informal,treino
+Registro a ocorrência: lixo acumulado na rua agora de manhã no bairro Centro.,Centro,0,formal,teste
+"oi, descarte irregular há alguns dias no bairro Oeste.",Oeste,0,informal,treino
+Registro a ocorrência: lixo acumulado na rua perto da praça no bairro Oeste.,Oeste,0,formal,teste
+"gente, descarte irregular desde ontem no bairro Leste.",Leste,0,informal,treino
+Solicito providências: lixo acumulado na rua perto da praça no bairro Sul.,Sul,0,formal,teste
+"gente, lixeira transbordando agora de manhã no bairro Sul.",Sul,0,informal,treino
+"oi, entulho na calçada perto da praça no bairro Centro.",Centro,0,informal,treino
+Solicito providências: coleta não passou há alguns dias no bairro Leste.,Leste,0,formal,teste
+"ei, resíduo espalhado perto da praça no bairro Centro.",Centro,0,informal,treino
+Registro a ocorrência: lâmpada queimada nesta semana no bairro Centro.,Centro,1,formal,teste
+Gostaria de informar: lâmpada queimada desde ontem no bairro Leste.,Leste,1,formal,teste
+Registro a ocorrência: rua sem iluminação agora de manhã no bairro Leste.,Leste,1,formal,validacao
+"oi, poste sem luz agora de manhã no bairro Sul.",Sul,1,informal,treino
+"oi, rua sem iluminação há alguns dias no bairro Oeste.",Oeste,1,informal,treino
+"gente, lâmpada queimada agora de manhã no bairro Oeste.",Oeste,1,informal,treino
+"gente, lâmpada queimada nesta semana no bairro Sul.",Sul,1,informal,treino
+Gostaria de informar: poste apagado agora de manhã no bairro Oeste.,Oeste,1,formal,treino
+Gostaria de informar: praça escura desde ontem no bairro Leste.,Leste,1,formal,treino
+"ei, poste apagado há alguns dias no bairro Centro.",Centro,1,informal,treino
+Gostaria de informar: luz pública piscando perto da praça no bairro Centro.,Centro,1,formal,treino
+Registro a ocorrência: luz pública piscando nesta semana no bairro Leste.,Leste,1,formal,teste
+Solicito providências: praça escura na avenida principal no bairro Centro.,Centro,1,formal,treino
+"ei, lâmpada queimada desde ontem no bairro Sul.",Sul,1,informal,treino
+Gostaria de informar: rua sem iluminação desde ontem no bairro Norte.,Norte,1,formal,treino
+Gostaria de informar: luz pública piscando agora de manhã no bairro Norte.,Norte,1,formal,treino
+"gente, luz pública piscando agora de manhã no bairro Sul.",Sul,1,informal,treino
+"oi, lâmpada queimada perto da praça no bairro Leste.",Leste,1,informal,treino
+"gente, lâmpada queimada agora de manhã no bairro Norte.",Norte,1,informal,validacao
+"ei, rua sem iluminação agora de manhã no bairro Leste.",Leste,1,informal,treino
+"ei, luz pública piscando desde ontem no bairro Oeste.",Oeste,1,informal,treino
+"ei, luz pública piscando agora de manhã no bairro Oeste.",Oeste,1,informal,treino
+"oi, lâmpada queimada agora de manhã no bairro Norte.",Norte,1,informal,treino
+Solicito providências: rua sem iluminação desde ontem no bairro Oeste.,Oeste,1,formal,treino
+Registro a ocorrência: praça escura perto da praça no bairro Centro.,Centro,1,formal,treino
+Gostaria de informar: lâmpada queimada nesta semana no bairro Centro.,Centro,1,formal,treino
+Solicito providências: poste sem luz desde ontem no bairro Sul.,Sul,1,formal,teste
+"gente, poste apagado perto da praça no bairro Leste.",Leste,1,informal,teste
+"gente, rua sem iluminação perto da praça no bairro Leste.",Leste,1,informal,treino
+Registro a ocorrência: luz pública piscando desde ontem no bairro Centro.,Centro,1,formal,validacao
+Registro a ocorrência: luz pública piscando desde ontem no bairro Sul.,Sul,1,formal,treino
+Gostaria de informar: poste sem luz há alguns dias no bairro Oeste.,Oeste,1,formal,validacao
+"ei, poste apagado perto da praça no bairro Leste.",Leste,1,informal,treino
+"gente, luz pública piscando desde ontem no bairro Norte.",Norte,1,informal,treino
+Gostaria de informar: poste sem luz nesta semana no bairro Leste.,Leste,1,formal,treino
+"gente, poste apagado na avenida principal no bairro Centro.",Centro,1,informal,treino
+"gente, praça escura há alguns dias no bairro Oeste.",Oeste,1,informal,treino
+"gente, praça escura desde ontem no bairro Oeste.",Oeste,1,informal,treino
+Gostaria de informar: praça escura há alguns dias no bairro Sul.,Sul,1,formal,validacao
+"oi, poste sem luz nesta semana no bairro Centro.",Centro,1,informal,treino
+Solicito providências: praça escura há alguns dias no bairro Sul.,Sul,1,formal,treino
+Registro a ocorrência: praça escura desde ontem no bairro Centro.,Centro,1,formal,treino
+Solicito providências: lâmpada queimada há alguns dias no bairro Leste.,Leste,1,formal,treino
+"ei, luz pública piscando nesta semana no bairro Sul.",Sul,1,informal,teste
+Solicito providências: lâmpada queimada na avenida principal no bairro Centro.,Centro,1,formal,treino
+"gente, luz pública piscando agora de manhã no bairro Oeste.",Oeste,1,informal,treino
+"ei, poste sem luz agora de manhã no bairro Sul.",Sul,1,informal,treino
+"ei, rua sem iluminação agora de manhã no bairro Centro.",Centro,1,informal,treino
+Registro a ocorrência: praça escura há alguns dias no bairro Oeste.,Oeste,1,formal,treino
+"ei, poste sem luz na avenida principal no bairro Sul.",Sul,1,informal,treino
+"ei, rua sem iluminação há alguns dias no bairro Norte.",Norte,1,informal,teste
+Gostaria de informar: praça escura nesta semana no bairro Sul.,Sul,1,formal,teste
+Gostaria de informar: praça escura agora de manhã no bairro Sul.,Sul,1,formal,validacao
+Registro a ocorrência: rua sem iluminação na avenida principal no bairro Centro.,Centro,1,formal,validacao
+"oi, rua sem iluminação desde ontem no bairro Leste.",Leste,1,informal,treino
+Solicito providências: lâmpada queimada desde ontem no bairro Norte.,Norte,1,formal,treino
+"gente, poste sem luz nesta semana no bairro Leste.",Leste,1,informal,treino
+Gostaria de informar: luz pública piscando desde ontem no bairro Norte.,Norte,1,formal,treino
+Registro a ocorrência: lâmpada queimada agora de manhã no bairro Sul.,Sul,1,formal,validacao
+"ei, praça escura agora de manhã no bairro Leste.",Leste,1,informal,treino
+Registro a ocorrência: praça escura agora de manhã no bairro Oeste.,Oeste,1,formal,treino
+"oi, poste sem luz na avenida principal no bairro Oeste.",Oeste,1,informal,teste
+"ei, rua sem iluminação desde ontem no bairro Leste.",Leste,1,informal,treino
+"ei, poste sem luz nesta semana no bairro Centro.",Centro,1,informal,treino
+"gente, praça escura nesta semana no bairro Leste.",Leste,1,informal,treino
+Solicito providências: praça escura há alguns dias no bairro Oeste.,Oeste,1,formal,treino
+"ei, praça escura agora de manhã no bairro Oeste.",Oeste,1,informal,treino
+Solicito providências: poste apagado desde ontem no bairro Norte.,Norte,1,formal,treino
+"gente, praça escura na avenida principal no bairro Sul.",Sul,1,informal,treino
+"oi, rua sem iluminação na avenida principal no bairro Oeste.",Oeste,1,informal,validacao
+Registro a ocorrência: poste apagado agora de manhã no bairro Norte.,Norte,1,formal,treino
+Registro a ocorrência: rua sem iluminação desde ontem no bairro Centro.,Centro,1,formal,treino
+Registro a ocorrência: praça escura perto da praça no bairro Norte.,Norte,1,formal,treino
+"oi, poste sem luz na avenida principal no bairro Leste.",Leste,1,informal,treino
+"ei, rua sem iluminação nesta semana no bairro Leste.",Leste,1,informal,validacao
+"oi, lâmpada queimada agora de manhã no bairro Centro.",Centro,1,informal,treino
+"oi, rua sem iluminação na avenida principal no bairro Norte.",Norte,1,informal,treino
+Gostaria de informar: poste sem luz desde ontem no bairro Sul.,Sul,1,formal,treino
+Registro a ocorrência: poste sem luz agora de manhã no bairro Leste.,Leste,1,formal,treino
+Gostaria de informar: lâmpada queimada na avenida principal no bairro Leste.,Leste,1,formal,treino
+Registro a ocorrência: poste sem luz na avenida principal no bairro Sul.,Sul,1,formal,validacao
+"gente, luz pública piscando nesta semana no bairro Norte.",Norte,1,informal,treino
+Registro a ocorrência: luz pública piscando na avenida principal no bairro Centro.,Centro,1,formal,treino
+"ei, poste apagado nesta semana no bairro Centro.",Centro,1,informal,teste
+"ei, rua sem iluminação agora de manhã no bairro Sul.",Sul,1,informal,treino
+"ei, lâmpada queimada nesta semana no bairro Oeste.",Oeste,1,informal,treino
+Gostaria de informar: poste apagado há alguns dias no bairro Sul.,Sul,1,formal,validacao
+"ei, poste sem luz agora de manhã no bairro Oeste.",Oeste,1,informal,treino
+Registro a ocorrência: rua sem iluminação há alguns dias no bairro Centro.,Centro,1,formal,treino
+Solicito providências: poste apagado nesta semana no bairro Sul.,Sul,1,formal,validacao
+Solicito providências: rua sem iluminação agora de manhã no bairro Centro.,Centro,1,formal,treino
+Registro a ocorrência: rua sem iluminação agora de manhã no bairro Centro.,Centro,1,formal,validacao
+Gostaria de informar: rua sem iluminação na avenida principal no bairro Oeste.,Oeste,1,formal,treino
+"gente, poste sem luz agora de manhã no bairro Oeste.",Oeste,1,informal,treino
+Registro a ocorrência: rua sem iluminação nesta semana no bairro Oeste.,Oeste,1,formal,treino
+"ei, lâmpada queimada na avenida principal no bairro Norte.",Norte,1,informal,validacao
+"ei, praça escura há alguns dias no bairro Norte.",Norte,1,informal,validacao
+"oi, luz pública piscando há alguns dias no bairro Sul.",Sul,1,informal,treino
+Solicito providências: lâmpada queimada há alguns dias no bairro Oeste.,Oeste,1,formal,treino
+Solicito providências: praça escura há alguns dias no bairro Centro.,Centro,1,formal,treino
+"ei, lâmpada queimada agora de manhã no bairro Centro.",Centro,1,informal,teste
+"ei, luz pública piscando há alguns dias no bairro Oeste.",Oeste,1,informal,treino
+"oi, praça escura perto da praça no bairro Oeste.",Oeste,1,informal,teste
+Gostaria de informar: lâmpada queimada há alguns dias no bairro Sul.,Sul,1,formal,treino
+Solicito providências: luz pública piscando na avenida principal no bairro Centro.,Centro,1,formal,treino
+"gente, praça escura desde ontem no bairro Leste.",Leste,1,informal,treino
+"ei, praça escura desde ontem no bairro Centro.",Centro,1,informal,treino
+Solicito providências: poste apagado agora de manhã no bairro Norte.,Norte,1,formal,teste
+"oi, rua sem iluminação agora de manhã no bairro Centro.",Centro,1,informal,treino
+Solicito providências: poste apagado na avenida principal no bairro Leste.,Leste,1,formal,treino
+"ei, rua sem iluminação desde ontem no bairro Centro.",Centro,1,informal,treino
+Solicito providências: rua sem iluminação nesta semana no bairro Norte.,Norte,1,formal,treino
+Solicito providências: lâmpada queimada nesta semana no bairro Centro.,Centro,1,formal,validacao
+Solicito providências: poste apagado agora de manhã no bairro Oeste.,Oeste,1,formal,treino
+Solicito providências: poste apagado nesta semana no bairro Norte.,Norte,1,formal,treino
+"gente, poste sem luz na avenida principal no bairro Sul.",Sul,1,informal,teste
+Solicito providências: lâmpada queimada agora de manhã no bairro Sul.,Sul,1,formal,treino
+"ei, rua sem iluminação perto da praça no bairro Norte.",Norte,1,informal,teste
+Solicito providências: poste sem luz há alguns dias no bairro Norte.,Norte,1,formal,treino
+Gostaria de informar: poste apagado nesta semana no bairro Oeste.,Oeste,1,formal,treino
+"oi, lâmpada queimada agora de manhã no bairro Oeste.",Oeste,1,informal,teste
+Solicito providências: poste apagado na avenida principal no bairro Centro.,Centro,1,formal,treino
+Solicito providências: praça escura perto da praça no bairro Centro.,Centro,1,formal,treino
+Registro a ocorrência: poste apagado agora de manhã no bairro Centro.,Centro,1,formal,treino
+"gente, praça escura desde ontem no bairro Sul.",Sul,1,informal,treino
+"ei, poste sem luz na avenida principal no bairro Centro.",Centro,1,informal,treino
+Registro a ocorrência: lâmpada queimada agora de manhã no bairro Norte.,Norte,1,formal,treino
+"ei, luz pública piscando na avenida principal no bairro Sul.",Sul,1,informal,teste
+Registro a ocorrência: poste sem luz desde ontem no bairro Centro.,Centro,1,formal,validacao
+"oi, poste sem luz agora de manhã no bairro Norte.",Norte,1,informal,teste
+"ei, poste apagado desde ontem no bairro Norte.",Norte,1,informal,teste
+Solicito providências: rua sem iluminação perto da praça no bairro Leste.,Leste,1,formal,teste
+"ei, poste sem luz perto da praça no bairro Centro.",Centro,1,informal,treino
+"oi, poste sem luz desde ontem no bairro Norte.",Norte,1,informal,validacao
+Solicito providências: luz pública piscando desde ontem no bairro Oeste.,Oeste,1,formal,teste
+Registro a ocorrência: poste sem luz desde ontem no bairro Leste.,Leste,1,formal,validacao
+"oi, luz pública piscando na avenida principal no bairro Centro.",Centro,1,informal,validacao
+Solicito providências: praça escura agora de manhã no bairro Norte.,Norte,1,formal,treino
+"gente, luz pública piscando desde ontem no bairro Oeste.",Oeste,1,informal,validacao
+"ei, poste apagado nesta semana no bairro Sul.",Sul,1,informal,treino
+Solicito providências: luz pública piscando há alguns dias no bairro Sul.,Sul,1,formal,treino
+Gostaria de informar: rua sem iluminação desde ontem no bairro Leste.,Leste,1,formal,treino
+Registro a ocorrência: luz pública piscando na avenida principal no bairro Norte.,Norte,1,formal,treino
+Gostaria de informar: poste apagado desde ontem no bairro Centro.,Centro,1,formal,teste
+"gente, lâmpada queimada agora de manhã no bairro Leste.",Leste,1,informal,teste
+"gente, poste sem luz perto da praça no bairro Norte.",Norte,1,informal,treino
+"ei, lâmpada queimada perto da praça no bairro Leste.",Leste,1,informal,treino
+Registro a ocorrência: rua sem iluminação agora de manhã no bairro Oeste.,Oeste,1,formal,treino
+Registro a ocorrência: poste apagado nesta semana no bairro Oeste.,Oeste,1,formal,teste
+Registro a ocorrência: rua sem iluminação desde ontem no bairro Sul.,Sul,1,formal,validacao
+"gente, luz pública piscando desde ontem no bairro Leste.",Leste,1,informal,treino
+Gostaria de informar: poste apagado na avenida principal no bairro Leste.,Leste,1,formal,treino
+Solicito providências: poste sem luz na avenida principal no bairro Norte.,Norte,1,formal,treino
+"oi, praça escura há alguns dias no bairro Oeste.",Oeste,1,informal,treino
+Registro a ocorrência: praça escura agora de manhã no bairro Norte.,Norte,1,formal,treino
+"gente, rua sem iluminação agora de manhã no bairro Oeste.",Oeste,1,informal,teste
+"ei, luz pública piscando agora de manhã no bairro Centro.",Centro,1,informal,treino
+"ei, poste sem luz na avenida principal no bairro Leste.",Leste,1,informal,treino
+"oi, poste apagado há alguns dias no bairro Leste.",Leste,1,informal,treino
+"oi, rua sem iluminação há alguns dias no bairro Sul.",Sul,1,informal,treino
+"ei, rua sem iluminação perto da praça no bairro Oeste.",Oeste,1,informal,treino
+Gostaria de informar: poste apagado agora de manhã no bairro Norte.,Norte,1,formal,treino
+Gostaria de informar: rua sem iluminação perto da praça no bairro Norte.,Norte,1,formal,validacao
+Solicito providências: poste apagado perto da praça no bairro Centro.,Centro,1,formal,treino
+Registro a ocorrência: poste apagado perto da praça no bairro Centro.,Centro,1,formal,treino
+Gostaria de informar: poste apagado perto da praça no bairro Norte.,Norte,1,formal,validacao
+"oi, rua sem iluminação nesta semana no bairro Sul.",Sul,1,informal,treino
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Centro.,Centro,2,formal,treino
+Solicito providências: sinal de trânsito apagado na avenida principal no bairro Centro.,Centro,2,formal,treino
+"gente, carros em fila na avenida principal no bairro Norte.",Norte,2,informal,treino
+Solicito providências: congestionamento na avenida há alguns dias no bairro Centro.,Centro,2,formal,validacao
+"ei, congestionamento na avenida perto da praça no bairro Norte.",Norte,2,informal,treino
+Gostaria de informar: placa de trânsito danificada na avenida principal no bairro Oeste.,Oeste,2,formal,teste
+"oi, faixa de pedestres bloqueada nesta semana no bairro Norte.",Norte,2,informal,validacao
+"oi, congestionamento na avenida agora de manhã no bairro Centro.",Centro,2,informal,treino
+Registro a ocorrência: carros em fila perto da praça no bairro Sul.,Sul,2,formal,treino
+Gostaria de informar: faixa de pedestres bloqueada desde ontem no bairro Leste.,Leste,2,formal,treino
+Gostaria de informar: faixa de pedestres bloqueada perto da praça no bairro Oeste.,Oeste,2,formal,treino
+Gostaria de informar: placa de trânsito danificada na avenida principal no bairro Leste.,Leste,2,formal,treino
+Solicito providências: carros em fila perto da praça no bairro Sul.,Sul,2,formal,validacao
+Registro a ocorrência: faixa de pedestres bloqueada nesta semana no bairro Centro.,Centro,2,formal,treino
+Registro a ocorrência: placa de trânsito danificada desde ontem no bairro Centro.,Centro,2,formal,treino
+Registro a ocorrência: congestionamento na avenida agora de manhã no bairro Norte.,Norte,2,formal,treino
+"oi, sinal de trânsito apagado nesta semana no bairro Centro.",Centro,2,informal,teste
+"ei, placa de trânsito danificada nesta semana no bairro Oeste.",Oeste,2,informal,validacao
+"oi, carros em fila há alguns dias no bairro Sul.",Sul,2,informal,treino
+Solicito providências: semáforo quebrado na avenida principal no bairro Norte.,Norte,2,formal,validacao
+"ei, semáforo quebrado há alguns dias no bairro Centro.",Centro,2,informal,treino
+Gostaria de informar: sinal de trânsito apagado agora de manhã no bairro Sul.,Sul,2,formal,treino
+"gente, carros em fila nesta semana no bairro Norte.",Norte,2,informal,treino
+Solicito providências: semáforo quebrado na avenida principal no bairro Centro.,Centro,2,formal,teste
+Registro a ocorrência: faixa de pedestres bloqueada há alguns dias no bairro Centro.,Centro,2,formal,validacao
+Solicito providências: placa de trânsito danificada nesta semana no bairro Centro.,Centro,2,formal,teste
+Solicito providências: placa de trânsito danificada há alguns dias no bairro Centro.,Centro,2,formal,treino
+"gente, semáforo quebrado na avenida principal no bairro Oeste.",Oeste,2,informal,treino
+"gente, faixa de pedestres bloqueada há alguns dias no bairro Sul.",Sul,2,informal,treino
+"ei, semáforo quebrado perto da praça no bairro Oeste.",Oeste,2,informal,treino
+Registro a ocorrência: sinal de trânsito apagado desde ontem no bairro Leste.,Leste,2,formal,treino
+"gente, carros em fila agora de manhã no bairro Oeste.",Oeste,2,informal,teste
+"oi, sinal de trânsito apagado perto da praça no bairro Centro.",Centro,2,informal,treino
+"ei, semáforo quebrado agora de manhã no bairro Leste.",Leste,2,informal,treino
+"oi, congestionamento na avenida na avenida principal no bairro Leste.",Leste,2,informal,teste
+Gostaria de informar: congestionamento na avenida perto da praça no bairro Sul.,Sul,2,formal,teste
+"oi, placa de trânsito danificada há alguns dias no bairro Centro.",Centro,2,informal,validacao
+Gostaria de informar: sinal de trânsito apagado perto da praça no bairro Oeste.,Oeste,2,formal,treino
+Registro a ocorrência: semáforo quebrado agora de manhã no bairro Centro.,Centro,2,formal,validacao
+Registro a ocorrência: semáforo quebrado agora de manhã no bairro Sul.,Sul,2,formal,treino
+Registro a ocorrência: carros em fila nesta semana no bairro Norte.,Norte,2,formal,treino
+"gente, faixa de pedestres bloqueada desde ontem no bairro Norte.",Norte,2,informal,treino
+"gente, placa de trânsito danificada nesta semana no bairro Sul.",Sul,2,informal,validacao
+Registro a ocorrência: semáforo quebrado na avenida principal no bairro Sul.,Sul,2,formal,treino
+"ei, semáforo quebrado nesta semana no bairro Oeste.",Oeste,2,informal,teste
+"ei, carros em fila há alguns dias no bairro Norte.",Norte,2,informal,validacao
+Registro a ocorrência: faixa de pedestres bloqueada agora de manhã no bairro Oeste.,Oeste,2,formal,treino
+Registro a ocorrência: sinal de trânsito apagado perto da praça no bairro Centro.,Centro,2,formal,treino
+"ei, semáforo quebrado agora de manhã no bairro Oeste.",Oeste,2,informal,teste
+"oi, placa de trânsito danificada nesta semana no bairro Sul.",Sul,2,informal,teste
+"gente, sinal de trânsito apagado perto da praça no bairro Centro.",Centro,2,informal,treino
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Sul.,Sul,2,formal,treino
+Registro a ocorrência: congestionamento na avenida desde ontem no bairro Oeste.,Oeste,2,formal,treino
+"oi, faixa de pedestres bloqueada desde ontem no bairro Leste.",Leste,2,informal,validacao
+Solicito providências: carros em fila desde ontem no bairro Oeste.,Oeste,2,formal,treino
+"ei, placa de trânsito danificada há alguns dias no bairro Leste.",Leste,2,informal,treino
+"oi, congestionamento na avenida na avenida principal no bairro Oeste.",Oeste,2,informal,validacao
+"oi, semáforo quebrado há alguns dias no bairro Norte.",Norte,2,informal,validacao
+"ei, placa de trânsito danificada perto da praça no bairro Norte.",Norte,2,informal,treino
+"gente, faixa de pedestres bloqueada perto da praça no bairro Norte.",Norte,2,informal,teste
+"gente, faixa de pedestres bloqueada perto da praça no bairro Leste.",Leste,2,informal,treino
+Solicito providências: faixa de pedestres bloqueada há alguns dias no bairro Norte.,Norte,2,formal,treino
+"gente, faixa de pedestres bloqueada nesta semana no bairro Leste.",Leste,2,informal,treino
+"gente, semáforo quebrado nesta semana no bairro Leste.",Leste,2,informal,treino
+"gente, placa de trânsito danificada nesta semana no bairro Leste.",Leste,2,informal,validacao
+Registro a ocorrência: placa de trânsito danificada na avenida principal no bairro Sul.,Sul,2,formal,treino
+Gostaria de informar: placa de trânsito danificada perto da praça no bairro Norte.,Norte,2,formal,teste
+Registro a ocorrência: faixa de pedestres bloqueada nesta semana no bairro Sul.,Sul,2,formal,treino
+Registro a ocorrência: sinal de trânsito apagado na avenida principal no bairro Oeste.,Oeste,2,formal,treino
+Registro a ocorrência: placa de trânsito danificada na avenida principal no bairro Oeste.,Oeste,2,formal,treino
+"ei, placa de trânsito danificada há alguns dias no bairro Centro.",Centro,2,informal,treino
+Gostaria de informar: sinal de trânsito apagado nesta semana no bairro Leste.,Leste,2,formal,treino
+Gostaria de informar: faixa de pedestres bloqueada agora de manhã no bairro Leste.,Leste,2,formal,treino
+Gostaria de informar: congestionamento na avenida agora de manhã no bairro Norte.,Norte,2,formal,treino
+Solicito providências: congestionamento na avenida agora de manhã no bairro Norte.,Norte,2,formal,treino
+Gostaria de informar: placa de trânsito danificada há alguns dias no bairro Oeste.,Oeste,2,formal,treino
+Gostaria de informar: semáforo quebrado nesta semana no bairro Norte.,Norte,2,formal,treino
+Solicito providências: placa de trânsito danificada desde ontem no bairro Leste.,Leste,2,formal,treino
+Solicito providências: placa de trânsito danificada há alguns dias no bairro Norte.,Norte,2,formal,treino
+Gostaria de informar: semáforo quebrado nesta semana no bairro Oeste.,Oeste,2,formal,treino
+"oi, placa de trânsito danificada na avenida principal no bairro Leste.",Leste,2,informal,treino
+Solicito providências: placa de trânsito danificada agora de manhã no bairro Leste.,Leste,2,formal,treino
+Gostaria de informar: congestionamento na avenida na avenida principal no bairro Leste.,Leste,2,formal,treino
+"oi, sinal de trânsito apagado perto da praça no bairro Norte.",Norte,2,informal,treino
+"oi, congestionamento na avenida nesta semana no bairro Oeste.",Oeste,2,informal,treino
+"gente, congestionamento na avenida há alguns dias no bairro Sul.",Sul,2,informal,teste
+"oi, faixa de pedestres bloqueada na avenida principal no bairro Leste.",Leste,2,informal,treino
+"gente, semáforo quebrado desde ontem no bairro Centro.",Centro,2,informal,treino
+"oi, carros em fila na avenida principal no bairro Centro.",Centro,2,informal,treino
+Gostaria de informar: congestionamento na avenida há alguns dias no bairro Norte.,Norte,2,formal,treino
+Gostaria de informar: semáforo quebrado perto da praça no bairro Sul.,Sul,2,formal,treino
+Registro a ocorrência: congestionamento na avenida perto da praça no bairro Leste.,Leste,2,formal,treino
+"ei, carros em fila nesta semana no bairro Oeste.",Oeste,2,informal,validacao
+Registro a ocorrência: congestionamento na avenida perto da praça no bairro Norte.,Norte,2,formal,treino
+Solicito providências: sinal de trânsito apagado na avenida principal no bairro Oeste.,Oeste,2,formal,validacao
+Registro a ocorrência: faixa de pedestres bloqueada na avenida principal no bairro Norte.,Norte,2,formal,treino
+Solicito providências: semáforo quebrado agora de manhã no bairro Centro.,Centro,2,formal,treino
+Gostaria de informar: sinal de trânsito apagado perto da praça no bairro Centro.,Centro,2,formal,treino
+Solicito providências: congestionamento na avenida desde ontem no bairro Oeste.,Oeste,2,formal,teste
+"ei, congestionamento na avenida agora de manhã no bairro Centro.",Centro,2,informal,treino
+Solicito providências: carros em fila desde ontem no bairro Sul.,Sul,2,formal,treino
+Registro a ocorrência: faixa de pedestres bloqueada agora de manhã no bairro Sul.,Sul,2,formal,treino
+Solicito providências: carros em fila agora de manhã no bairro Norte.,Norte,2,formal,treino
+"gente, carros em fila há alguns dias no bairro Sul.",Sul,2,informal,validacao
+"oi, placa de trânsito danificada perto da praça no bairro Leste.",Leste,2,informal,treino
+"gente, semáforo quebrado perto da praça no bairro Centro.",Centro,2,informal,treino
+Gostaria de informar: placa de trânsito danificada há alguns dias no bairro Centro.,Centro,2,formal,treino
+"ei, placa de trânsito danificada na avenida principal no bairro Oeste.",Oeste,2,informal,treino
+Solicito providências: faixa de pedestres bloqueada nesta semana no bairro Sul.,Sul,2,formal,treino
+"oi, congestionamento na avenida perto da praça no bairro Leste.",Leste,2,informal,treino
+"gente, carros em fila nesta semana no bairro Centro.",Centro,2,informal,treino
+Gostaria de informar: carros em fila desde ontem no bairro Oeste.,Oeste,2,formal,treino
+Gostaria de informar: placa de trânsito danificada nesta semana no bairro Sul.,Sul,2,formal,treino
+"oi, congestionamento na avenida nesta semana no bairro Sul.",Sul,2,informal,validacao
+"ei, semáforo quebrado nesta semana no bairro Norte.",Norte,2,informal,treino
+Registro a ocorrência: sinal de trânsito apagado há alguns dias no bairro Sul.,Sul,2,formal,validacao
+"oi, semáforo quebrado nesta semana no bairro Centro.",Centro,2,informal,validacao
+"ei, carros em fila desde ontem no bairro Sul.",Sul,2,informal,treino
+Solicito providências: semáforo quebrado agora de manhã no bairro Norte.,Norte,2,formal,treino
+"ei, faixa de pedestres bloqueada há alguns dias no bairro Oeste.",Oeste,2,informal,treino
+"gente, semáforo quebrado perto da praça no bairro Oeste.",Oeste,2,informal,treino
+"gente, placa de trânsito danificada desde ontem no bairro Sul.",Sul,2,informal,teste
+Gostaria de informar: sinal de trânsito apagado nesta semana no bairro Norte.,Norte,2,formal,treino
+Solicito providências: carros em fila há alguns dias no bairro Centro.,Centro,2,formal,teste
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Oeste.,Oeste,2,formal,treino
+"oi, congestionamento na avenida desde ontem no bairro Sul.",Sul,2,informal,treino
+"oi, congestionamento na avenida nesta semana no bairro Leste.",Leste,2,informal,teste
+Gostaria de informar: placa de trânsito danificada nesta semana no bairro Norte.,Norte,2,formal,teste
+"oi, placa de trânsito danificada na avenida principal no bairro Norte.",Norte,2,informal,treino
+Solicito providências: carros em fila desde ontem no bairro Leste.,Leste,2,formal,validacao
+Gostaria de informar: faixa de pedestres bloqueada desde ontem no bairro Centro.,Centro,2,formal,treino
+"ei, placa de trânsito danificada desde ontem no bairro Centro.",Centro,2,informal,treino
+"oi, faixa de pedestres bloqueada na avenida principal no bairro Oeste.",Oeste,2,informal,treino
+Gostaria de informar: congestionamento na avenida desde ontem no bairro Sul.,Sul,2,formal,treino
+Solicito providências: placa de trânsito danificada agora de manhã no bairro Norte.,Norte,2,formal,treino
+"oi, placa de trânsito danificada perto da praça no bairro Oeste.",Oeste,2,informal,treino
+Gostaria de informar: sinal de trânsito apagado nesta semana no bairro Oeste.,Oeste,2,formal,treino
+"gente, placa de trânsito danificada perto da praça no bairro Norte.",Norte,2,informal,treino
+Solicito providências: congestionamento na avenida na avenida principal no bairro Leste.,Leste,2,formal,teste
+"oi, placa de trânsito danificada agora de manhã no bairro Centro.",Centro,2,informal,validacao
+Gostaria de informar: carros em fila nesta semana no bairro Sul.,Sul,2,formal,treino
+"gente, faixa de pedestres bloqueada na avenida principal no bairro Sul.",Sul,2,informal,treino
+"gente, carros em fila perto da praça no bairro Oeste.",Oeste,2,informal,treino
+Registro a ocorrência: sinal de trânsito apagado agora de manhã no bairro Norte.,Norte,2,formal,validacao
+Gostaria de informar: congestionamento na avenida nesta semana no bairro Norte.,Norte,2,formal,treino
+Registro a ocorrência: congestionamento na avenida nesta semana no bairro Sul.,Sul,2,formal,treino
+Solicito providências: faixa de pedestres bloqueada há alguns dias no bairro Centro.,Centro,2,formal,teste
+"ei, carros em fila nesta semana no bairro Centro.",Centro,2,informal,treino
+Gostaria de informar: carros em fila perto da praça no bairro Oeste.,Oeste,2,formal,teste
+"gente, congestionamento na avenida perto da praça no bairro Leste.",Leste,2,informal,treino
+"gente, congestionamento na avenida desde ontem no bairro Oeste.",Oeste,2,informal,treino
+"gente, semáforo quebrado na avenida principal no bairro Leste.",Leste,2,informal,treino
+Registro a ocorrência: semáforo quebrado na avenida principal no bairro Oeste.,Oeste,2,formal,teste
+"gente, semáforo quebrado desde ontem no bairro Sul.",Sul,2,informal,treino
+"gente, placa de trânsito danificada desde ontem no bairro Oeste.",Oeste,2,informal,treino
+Solicito providências: carros em fila na avenida principal no bairro Centro.,Centro,2,formal,teste
+"ei, carros em fila há alguns dias no bairro Centro.",Centro,2,informal,treino
+"gente, placa de trânsito danificada na avenida principal no bairro Oeste.",Oeste,2,informal,teste
+Registro a ocorrência: congestionamento na avenida desde ontem no bairro Sul.,Sul,2,formal,validacao
+"gente, semáforo quebrado há alguns dias no bairro Sul.",Sul,2,informal,treino
+Solicito providências: placa de trânsito danificada na avenida principal no bairro Sul.,Sul,2,formal,teste
+Registro a ocorrência: sinal de trânsito apagado agora de manhã no bairro Centro.,Centro,2,formal,treino
+Gostaria de informar: faixa de pedestres bloqueada na avenida principal no bairro Sul.,Sul,2,formal,treino
+"gente, placa de trânsito danificada na avenida principal no bairro Leste.",Leste,2,informal,treino
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Norte.,Norte,2,formal,validacao
+"ei, falta de médico desde ontem no bairro Oeste.",Oeste,3,informal,treino
+"ei, falta de médico na avenida principal no bairro Norte.",Norte,3,informal,treino
+Gostaria de informar: remédio em falta agora de manhã no bairro Centro.,Centro,3,formal,treino
+Gostaria de informar: consulta atrasada desde ontem no bairro Sul.,Sul,3,formal,treino
+"gente, posto de saúde sem atendimento perto da praça no bairro Leste.",Leste,3,informal,treino
+Gostaria de informar: posto de saúde sem atendimento nesta semana no bairro Leste.,Leste,3,formal,treino
+"oi, remédio em falta nesta semana no bairro Oeste.",Oeste,3,informal,treino
+"gente, falta de médico nesta semana no bairro Centro.",Centro,3,informal,teste
+Registro a ocorrência: vacina indisponível há alguns dias no bairro Centro.,Centro,3,formal,treino
+Gostaria de informar: consulta atrasada na avenida principal no bairro Sul.,Sul,3,formal,treino
+Gostaria de informar: vacina indisponível na avenida principal no bairro Norte.,Norte,3,formal,treino
+"gente, vacina indisponível nesta semana no bairro Oeste.",Oeste,3,informal,teste
+Solicito providências: fila na unidade de saúde há alguns dias no bairro Centro.,Centro,3,formal,teste
+Gostaria de informar: remédio em falta na avenida principal no bairro Sul.,Sul,3,formal,treino
+Registro a ocorrência: falta de médico agora de manhã no bairro Leste.,Leste,3,formal,treino
+"gente, remédio em falta desde ontem no bairro Norte.",Norte,3,informal,treino
+"ei, consulta atrasada na avenida principal no bairro Norte.",Norte,3,informal,teste
+Solicito providências: posto de saúde sem atendimento na avenida principal no bairro Centro.,Centro,3,formal,treino
+Gostaria de informar: consulta atrasada desde ontem no bairro Oeste.,Oeste,3,formal,treino
+"ei, vacina indisponível nesta semana no bairro Oeste.",Oeste,3,informal,treino
+Solicito providências: remédio em falta há alguns dias no bairro Leste.,Leste,3,formal,validacao
+Registro a ocorrência: falta de médico há alguns dias no bairro Oeste.,Oeste,3,formal,treino
+Registro a ocorrência: falta de médico há alguns dias no bairro Sul.,Sul,3,formal,teste
+"oi, remédio em falta perto da praça no bairro Centro.",Centro,3,informal,treino
+"ei, posto de saúde sem atendimento agora de manhã no bairro Sul.",Sul,3,informal,treino
+Gostaria de informar: remédio em falta desde ontem no bairro Oeste.,Oeste,3,formal,treino
+"gente, falta de médico nesta semana no bairro Oeste.",Oeste,3,informal,treino
+"oi, remédio em falta na avenida principal no bairro Sul.",Sul,3,informal,treino
+"gente, consulta atrasada nesta semana no bairro Sul.",Sul,3,informal,validacao
+"oi, fila na unidade de saúde nesta semana no bairro Sul.",Sul,3,informal,validacao
+Solicito providências: posto de saúde sem atendimento perto da praça no bairro Centro.,Centro,3,formal,treino
+"ei, consulta atrasada nesta semana no bairro Centro.",Centro,3,informal,treino
+"gente, remédio em falta desde ontem no bairro Centro.",Centro,3,informal,teste
+Registro a ocorrência: posto de saúde sem atendimento há alguns dias no bairro Centro.,Centro,3,formal,treino
+"oi, consulta atrasada nesta semana no bairro Norte.",Norte,3,informal,validacao
+"ei, remédio em falta na avenida principal no bairro Sul.",Sul,3,informal,validacao
+Solicito providências: vacina indisponível nesta semana no bairro Centro.,Centro,3,formal,validacao
+"oi, posto de saúde sem atendimento há alguns dias no bairro Centro.",Centro,3,informal,treino
+"ei, fila na unidade de saúde há alguns dias no bairro Centro.",Centro,3,informal,treino
+"ei, vacina indisponível há alguns dias no bairro Sul.",Sul,3,informal,treino
+"gente, remédio em falta agora de manhã no bairro Sul.",Sul,3,informal,treino
+Solicito providências: fila na unidade de saúde nesta semana no bairro Centro.,Centro,3,formal,treino
+"ei, remédio em falta nesta semana no bairro Sul.",Sul,3,informal,validacao
+"gente, posto de saúde sem atendimento nesta semana no bairro Norte.",Norte,3,informal,teste
+"oi, falta de médico agora de manhã no bairro Centro.",Centro,3,informal,treino
+"gente, posto de saúde sem atendimento perto da praça no bairro Centro.",Centro,3,informal,teste
+"ei, consulta atrasada há alguns dias no bairro Norte.",Norte,3,informal,treino
+"oi, consulta atrasada perto da praça no bairro Leste.",Leste,3,informal,treino
+"gente, fila na unidade de saúde agora de manhã no bairro Centro.",Centro,3,informal,treino
+"gente, remédio em falta há alguns dias no bairro Centro.",Centro,3,informal,treino
+Gostaria de informar: fila na unidade de saúde nesta semana no bairro Oeste.,Oeste,3,formal,treino
+Solicito providências: remédio em falta perto da praça no bairro Oeste.,Oeste,3,formal,treino
+Registro a ocorrência: falta de médico agora de manhã no bairro Sul.,Sul,3,formal,treino
+Registro a ocorrência: vacina indisponível desde ontem no bairro Leste.,Leste,3,formal,treino
+Solicito providências: remédio em falta nesta semana no bairro Sul.,Sul,3,formal,teste
+Registro a ocorrência: consulta atrasada perto da praça no bairro Leste.,Leste,3,formal,treino
+"ei, consulta atrasada nesta semana no bairro Leste.",Leste,3,informal,treino
+"ei, falta de médico perto da praça no bairro Sul.",Sul,3,informal,teste
+Gostaria de informar: fila na unidade de saúde agora de manhã no bairro Leste.,Leste,3,formal,treino
+"ei, remédio em falta perto da praça no bairro Leste.",Leste,3,informal,treino
+"gente, fila na unidade de saúde perto da praça no bairro Norte.",Norte,3,informal,treino
+"ei, posto de saúde sem atendimento nesta semana no bairro Norte.",Norte,3,informal,validacao
+"gente, falta de médico perto da praça no bairro Sul.",Sul,3,informal,treino
+Solicito providências: fila na unidade de saúde nesta semana no bairro Norte.,Norte,3,formal,treino
+Solicito providências: consulta atrasada na avenida principal no bairro Leste.,Leste,3,formal,teste
+Solicito providências: vacina indisponível desde ontem no bairro Leste.,Leste,3,formal,treino
+"oi, posto de saúde sem atendimento há alguns dias no bairro Oeste.",Oeste,3,informal,validacao
+Gostaria de informar: falta de médico há alguns dias no bairro Norte.,Norte,3,formal,treino
+"oi, consulta atrasada perto da praça no bairro Oeste.",Oeste,3,informal,treino
+Gostaria de informar: consulta atrasada perto da praça no bairro Oeste.,Oeste,3,formal,treino
+"gente, posto de saúde sem atendimento há alguns dias no bairro Sul.",Sul,3,informal,treino
+Solicito providências: fila na unidade de saúde perto da praça no bairro Norte.,Norte,3,formal,treino
+"oi, consulta atrasada desde ontem no bairro Sul.",Sul,3,informal,treino
+Solicito providências: consulta atrasada nesta semana no bairro Leste.,Leste,3,formal,validacao
+"oi, falta de médico nesta semana no bairro Sul.",Sul,3,informal,teste
+Solicito providências: falta de médico nesta semana no bairro Norte.,Norte,3,formal,treino
+Solicito providências: consulta atrasada na avenida principal no bairro Norte.,Norte,3,formal,treino
+Solicito providências: falta de médico há alguns dias no bairro Leste.,Leste,3,formal,treino
+Gostaria de informar: posto de saúde sem atendimento perto da praça no bairro Norte.,Norte,3,formal,treino
+"ei, fila na unidade de saúde há alguns dias no bairro Norte.",Norte,3,informal,treino
+"ei, posto de saúde sem atendimento nesta semana no bairro Sul.",Sul,3,informal,validacao
+"oi, vacina indisponível na avenida principal no bairro Sul.",Sul,3,informal,treino
+"gente, fila na unidade de saúde nesta semana no bairro Leste.",Leste,3,informal,treino
+"gente, remédio em falta perto da praça no bairro Oeste.",Oeste,3,informal,teste
+Solicito providências: consulta atrasada perto da praça no bairro Norte.,Norte,3,formal,treino
+"gente, fila na unidade de saúde nesta semana no bairro Centro.",Centro,3,informal,treino
+Gostaria de informar: fila na unidade de saúde perto da praça no bairro Sul.,Sul,3,formal,treino
+"ei, remédio em falta desde ontem no bairro Sul.",Sul,3,informal,treino
+Registro a ocorrência: falta de médico desde ontem no bairro Leste.,Leste,3,formal,validacao
+"ei, remédio em falta na avenida principal no bairro Oeste.",Oeste,3,informal,validacao
+"oi, posto de saúde sem atendimento desde ontem no bairro Centro.",Centro,3,informal,treino
+"ei, falta de médico agora de manhã no bairro Sul.",Sul,3,informal,treino
+"gente, fila na unidade de saúde na avenida principal no bairro Leste.",Leste,3,informal,validacao
+"oi, falta de médico há alguns dias no bairro Sul.",Sul,3,informal,treino
+Solicito providências: consulta atrasada agora de manhã no bairro Norte.,Norte,3,formal,teste
+"oi, fila na unidade de saúde na avenida principal no bairro Oeste.",Oeste,3,informal,validacao
+"oi, consulta atrasada perto da praça no bairro Centro.",Centro,3,informal,treino
+Registro a ocorrência: consulta atrasada há alguns dias no bairro Centro.,Centro,3,formal,treino
+"oi, consulta atrasada há alguns dias no bairro Oeste.",Oeste,3,informal,validacao
+"gente, consulta atrasada há alguns dias no bairro Leste.",Leste,3,informal,treino
+Registro a ocorrência: fila na unidade de saúde agora de manhã no bairro Oeste.,Oeste,3,formal,teste
+Registro a ocorrência: fila na unidade de saúde nesta semana no bairro Norte.,Norte,3,formal,treino
+Registro a ocorrência: consulta atrasada agora de manhã no bairro Leste.,Leste,3,formal,treino
+"ei, fila na unidade de saúde na avenida principal no bairro Leste.",Leste,3,informal,treino
+Solicito providências: consulta atrasada agora de manhã no bairro Oeste.,Oeste,3,formal,teste
+Registro a ocorrência: remédio em falta desde ontem no bairro Sul.,Sul,3,formal,treino
+Gostaria de informar: remédio em falta perto da praça no bairro Norte.,Norte,3,formal,treino
+"oi, posto de saúde sem atendimento nesta semana no bairro Oeste.",Oeste,3,informal,treino
+"gente, posto de saúde sem atendimento há alguns dias no bairro Norte.",Norte,3,informal,treino
+Gostaria de informar: falta de médico nesta semana no bairro Centro.,Centro,3,formal,treino
+Registro a ocorrência: consulta atrasada agora de manhã no bairro Sul.,Sul,3,formal,treino
+"oi, consulta atrasada na avenida principal no bairro Leste.",Leste,3,informal,treino
+Gostaria de informar: vacina indisponível há alguns dias no bairro Centro.,Centro,3,formal,validacao
+Registro a ocorrência: falta de médico perto da praça no bairro Oeste.,Oeste,3,formal,validacao
+"oi, remédio em falta nesta semana no bairro Centro.",Centro,3,informal,validacao
+Solicito providências: falta de médico há alguns dias no bairro Sul.,Sul,3,formal,treino
+Gostaria de informar: remédio em falta perto da praça no bairro Leste.,Leste,3,formal,treino
+Solicito providências: posto de saúde sem atendimento na avenida principal no bairro Norte.,Norte,3,formal,treino
+"oi, fila na unidade de saúde desde ontem no bairro Oeste.",Oeste,3,informal,treino
+Gostaria de informar: consulta atrasada nesta semana no bairro Centro.,Centro,3,formal,validacao
+Gostaria de informar: falta de médico na avenida principal no bairro Leste.,Leste,3,formal,treino
+"ei, falta de médico desde ontem no bairro Leste.",Leste,3,informal,treino
+"ei, posto de saúde sem atendimento na avenida principal no bairro Norte.",Norte,3,informal,treino
+Gostaria de informar: posto de saúde sem atendimento agora de manhã no bairro Sul.,Sul,3,formal,validacao
+"oi, posto de saúde sem atendimento perto da praça no bairro Leste.",Leste,3,informal,treino
+"ei, posto de saúde sem atendimento na avenida principal no bairro Centro.",Centro,3,informal,treino
+Solicito providências: remédio em falta agora de manhã no bairro Sul.,Sul,3,formal,teste
+"ei, posto de saúde sem atendimento desde ontem no bairro Oeste.",Oeste,3,informal,treino
+"gente, falta de médico desde ontem no bairro Leste.",Leste,3,informal,treino
+Gostaria de informar: falta de médico perto da praça no bairro Oeste.,Oeste,3,formal,teste
+"ei, vacina indisponível nesta semana no bairro Sul.",Sul,3,informal,treino
+"ei, remédio em falta perto da praça no bairro Oeste.",Oeste,3,informal,teste
+"oi, consulta atrasada perto da praça no bairro Norte.",Norte,3,informal,treino
+Solicito providências: remédio em falta perto da praça no bairro Leste.,Leste,3,formal,treino
+"ei, posto de saúde sem atendimento nesta semana no bairro Oeste.",Oeste,3,informal,validacao
+Gostaria de informar: vacina indisponível nesta semana no bairro Norte.,Norte,3,formal,treino
+"oi, remédio em falta há alguns dias no bairro Sul.",Sul,3,informal,treino
+"gente, vacina indisponível agora de manhã no bairro Sul.",Sul,3,informal,treino
+Registro a ocorrência: remédio em falta há alguns dias no bairro Oeste.,Oeste,3,formal,treino
+"gente, falta de médico há alguns dias no bairro Norte.",Norte,3,informal,teste
+Registro a ocorrência: vacina indisponível perto da praça no bairro Leste.,Leste,3,formal,teste
+Solicito providências: fila na unidade de saúde na avenida principal no bairro Oeste.,Oeste,3,formal,treino
+Gostaria de informar: vacina indisponível nesta semana no bairro Leste.,Leste,3,formal,treino
+"oi, remédio em falta nesta semana no bairro Sul.",Sul,3,informal,treino
+"gente, falta de médico na avenida principal no bairro Leste.",Leste,3,informal,teste
+"gente, vacina indisponível perto da praça no bairro Norte.",Norte,3,informal,treino
+Gostaria de informar: remédio em falta perto da praça no bairro Centro.,Centro,3,formal,treino
+"ei, fila na unidade de saúde na avenida principal no bairro Centro.",Centro,3,informal,treino
+Solicito providências: fila na unidade de saúde nesta semana no bairro Sul.,Sul,3,formal,treino
+"oi, falta de médico desde ontem no bairro Centro.",Centro,3,informal,treino
+"oi, consulta atrasada nesta semana no bairro Oeste.",Oeste,3,informal,validacao
+Registro a ocorrência: remédio em falta na avenida principal no bairro Oeste.,Oeste,3,formal,validacao
+Solicito providências: consulta atrasada há alguns dias no bairro Oeste.,Oeste,3,formal,treino
+Solicito providências: posto de saúde sem atendimento desde ontem no bairro Norte.,Norte,3,formal,treino
+Registro a ocorrência: posto de saúde sem atendimento desde ontem no bairro Norte.,Norte,3,formal,treino
+Gostaria de informar: posto de saúde sem atendimento perto da praça no bairro Centro.,Centro,3,formal,treino
+"ei, posto de saúde sem atendimento desde ontem no bairro Leste.",Leste,3,informal,treino
+Solicito providências: remédio em falta agora de manhã no bairro Leste.,Leste,3,formal,treino
+Registro a ocorrência: fila na unidade de saúde perto da praça no bairro Centro.,Centro,3,formal,teste
+Registro a ocorrência: posto de saúde sem atendimento há alguns dias no bairro Norte.,Norte,3,formal,validacao
+"ei, remédio em falta desde ontem no bairro Leste.",Leste,3,informal,treino
+"oi, falta de médico perto da praça no bairro Oeste.",Oeste,3,informal,treino
+Gostaria de informar: consulta atrasada na avenida principal no bairro Norte.,Norte,3,formal,teste
+Gostaria de informar: remédio em falta há alguns dias no bairro Centro.,Centro,3,formal,teste
+Solicito providências: vacina indisponível agora de manhã no bairro Norte.,Norte,3,formal,treino
+"gente, buraco no asfalto na avenida principal no bairro Sul.",Sul,4,informal,validacao
+Gostaria de informar: ponte precisando de reparo perto da praça no bairro Centro.,Centro,4,formal,treino
+"oi, pavimento danificado perto da praça no bairro Sul.",Sul,4,informal,validacao
+Gostaria de informar: obra abandonada desde ontem no bairro Sul.,Sul,4,formal,treino
+Gostaria de informar: calçada quebrada perto da praça no bairro Oeste.,Oeste,4,formal,teste
+"ei, calçada quebrada perto da praça no bairro Leste.",Leste,4,informal,treino
+"ei, buraco no asfalto na avenida principal no bairro Sul.",Sul,4,informal,treino
+"oi, obra abandonada agora de manhã no bairro Sul.",Sul,4,informal,teste
+"gente, cratera na via na avenida principal no bairro Leste.",Leste,4,informal,treino
+"ei, pavimento danificado perto da praça no bairro Sul.",Sul,4,informal,teste
+Gostaria de informar: obra abandonada perto da praça no bairro Centro.,Centro,4,formal,teste
+"gente, cratera na via nesta semana no bairro Sul.",Sul,4,informal,validacao
+Registro a ocorrência: cratera na via agora de manhã no bairro Sul.,Sul,4,formal,treino
+"gente, calçada quebrada há alguns dias no bairro Sul.",Sul,4,informal,validacao
+Solicito providências: pavimento danificado agora de manhã no bairro Centro.,Centro,4,formal,treino
+Gostaria de informar: ponte precisando de reparo perto da praça no bairro Sul.,Sul,4,formal,teste
+Gostaria de informar: calçada quebrada na avenida principal no bairro Leste.,Leste,4,formal,treino
+Registro a ocorrência: cratera na via há alguns dias no bairro Centro.,Centro,4,formal,teste
+"oi, calçada quebrada nesta semana no bairro Sul.",Sul,4,informal,treino
+Solicito providências: obra abandonada perto da praça no bairro Leste.,Leste,4,formal,treino
+Registro a ocorrência: calçada quebrada na avenida principal no bairro Centro.,Centro,4,formal,treino
+Gostaria de informar: ponte precisando de reparo na avenida principal no bairro Sul.,Sul,4,formal,treino
+"oi, ponte precisando de reparo perto da praça no bairro Norte.",Norte,4,informal,treino
+Registro a ocorrência: calçada quebrada há alguns dias no bairro Norte.,Norte,4,formal,treino
+"ei, ponte precisando de reparo desde ontem no bairro Leste.",Leste,4,informal,treino
+Gostaria de informar: pavimento danificado agora de manhã no bairro Oeste.,Oeste,4,formal,teste
+"ei, obra abandonada há alguns dias no bairro Leste.",Leste,4,informal,treino
+Registro a ocorrência: pavimento danificado perto da praça no bairro Norte.,Norte,4,formal,teste
+Gostaria de informar: cratera na via há alguns dias no bairro Norte.,Norte,4,formal,treino
+Registro a ocorrência: cratera na via na avenida principal no bairro Oeste.,Oeste,4,formal,teste
+"oi, cratera na via desde ontem no bairro Sul.",Sul,4,informal,treino
+"oi, pavimento danificado agora de manhã no bairro Norte.",Norte,4,informal,treino
+"gente, pavimento danificado nesta semana no bairro Centro.",Centro,4,informal,validacao
+"ei, ponte precisando de reparo nesta semana no bairro Sul.",Sul,4,informal,treino
+Solicito providências: pavimento danificado nesta semana no bairro Sul.,Sul,4,formal,teste
+"ei, cratera na via nesta semana no bairro Centro.",Centro,4,informal,treino
+Registro a ocorrência: buraco no asfalto na avenida principal no bairro Centro.,Centro,4,formal,treino
+Registro a ocorrência: buraco no asfalto há alguns dias no bairro Sul.,Sul,4,formal,treino
+Gostaria de informar: calçada quebrada na avenida principal no bairro Centro.,Centro,4,formal,treino
+"oi, buraco no asfalto desde ontem no bairro Norte.",Norte,4,informal,treino
+"oi, ponte precisando de reparo desde ontem no bairro Oeste.",Oeste,4,informal,validacao
+Gostaria de informar: buraco no asfalto agora de manhã no bairro Oeste.,Oeste,4,formal,treino
+Gostaria de informar: ponte precisando de reparo nesta semana no bairro Norte.,Norte,4,formal,treino
+Gostaria de informar: ponte precisando de reparo na avenida principal no bairro Centro.,Centro,4,formal,treino
+Registro a ocorrência: pavimento danificado desde ontem no bairro Oeste.,Oeste,4,formal,treino
+Gostaria de informar: ponte precisando de reparo desde ontem no bairro Oeste.,Oeste,4,formal,teste
+Registro a ocorrência: pavimento danificado na avenida principal no bairro Leste.,Leste,4,formal,teste
+Solicito providências: pavimento danificado na avenida principal no bairro Oeste.,Oeste,4,formal,treino
+"ei, obra abandonada há alguns dias no bairro Sul.",Sul,4,informal,validacao
+Gostaria de informar: buraco no asfalto nesta semana no bairro Leste.,Leste,4,formal,treino
+Solicito providências: buraco no asfalto nesta semana no bairro Leste.,Leste,4,formal,treino
+"gente, calçada quebrada agora de manhã no bairro Sul.",Sul,4,informal,treino
+"oi, ponte precisando de reparo perto da praça no bairro Leste.",Leste,4,informal,treino
+Gostaria de informar: cratera na via agora de manhã no bairro Centro.,Centro,4,formal,teste
+"oi, calçada quebrada desde ontem no bairro Leste.",Leste,4,informal,treino
+Gostaria de informar: pavimento danificado desde ontem no bairro Oeste.,Oeste,4,formal,validacao
+Solicito providências: calçada quebrada perto da praça no bairro Sul.,Sul,4,formal,treino
+"oi, buraco no asfalto na avenida principal no bairro Oeste.",Oeste,4,informal,treino
+"oi, pavimento danificado na avenida principal no bairro Sul.",Sul,4,informal,treino
+"oi, cratera na via na avenida principal no bairro Leste.",Leste,4,informal,teste
+"gente, calçada quebrada perto da praça no bairro Norte.",Norte,4,informal,treino
+Solicito providências: cratera na via agora de manhã no bairro Centro.,Centro,4,formal,treino
+"gente, obra abandonada agora de manhã no bairro Oeste.",Oeste,4,informal,teste
+"gente, buraco no asfalto perto da praça no bairro Sul.",Sul,4,informal,treino
+Registro a ocorrência: ponte precisando de reparo há alguns dias no bairro Leste.,Leste,4,formal,validacao
+"ei, obra abandonada agora de manhã no bairro Oeste.",Oeste,4,informal,treino
+Registro a ocorrência: cratera na via desde ontem no bairro Sul.,Sul,4,formal,treino
+Registro a ocorrência: obra abandonada há alguns dias no bairro Leste.,Leste,4,formal,treino
+Gostaria de informar: ponte precisando de reparo agora de manhã no bairro Norte.,Norte,4,formal,treino
+"oi, ponte precisando de reparo há alguns dias no bairro Oeste.",Oeste,4,informal,treino
+"gente, pavimento danificado há alguns dias no bairro Oeste.",Oeste,4,informal,treino
+"gente, calçada quebrada agora de manhã no bairro Oeste.",Oeste,4,informal,treino
+"oi, buraco no asfalto desde ontem no bairro Sul.",Sul,4,informal,treino
+"gente, cratera na via desde ontem no bairro Leste.",Leste,4,informal,validacao
+Registro a ocorrência: ponte precisando de reparo na avenida principal no bairro Sul.,Sul,4,formal,treino
+Gostaria de informar: buraco no asfalto nesta semana no bairro Norte.,Norte,4,formal,treino
+"oi, buraco no asfalto agora de manhã no bairro Leste.",Leste,4,informal,treino
+Registro a ocorrência: cratera na via agora de manhã no bairro Norte.,Norte,4,formal,treino
+"gente, buraco no asfalto perto da praça no bairro Norte.",Norte,4,informal,treino
+Solicito providências: pavimento danificado desde ontem no bairro Oeste.,Oeste,4,formal,treino
+"gente, ponte precisando de reparo há alguns dias no bairro Norte.",Norte,4,informal,treino
+Solicito providências: buraco no asfalto perto da praça no bairro Centro.,Centro,4,formal,teste
+Solicito providências: pavimento danificado nesta semana no bairro Centro.,Centro,4,formal,treino
+Registro a ocorrência: obra abandonada nesta semana no bairro Centro.,Centro,4,formal,treino
+"oi, pavimento danificado nesta semana no bairro Centro.",Centro,4,informal,validacao
+"oi, ponte precisando de reparo nesta semana no bairro Norte.",Norte,4,informal,treino
+Gostaria de informar: calçada quebrada nesta semana no bairro Centro.,Centro,4,formal,treino
+Registro a ocorrência: ponte precisando de reparo desde ontem no bairro Norte.,Norte,4,formal,treino
+Gostaria de informar: pavimento danificado perto da praça no bairro Centro.,Centro,4,formal,validacao
+"ei, obra abandonada desde ontem no bairro Norte.",Norte,4,informal,validacao
+"ei, cratera na via há alguns dias no bairro Centro.",Centro,4,informal,treino
+"oi, pavimento danificado perto da praça no bairro Centro.",Centro,4,informal,teste
+Registro a ocorrência: ponte precisando de reparo agora de manhã no bairro Oeste.,Oeste,4,formal,treino
+Registro a ocorrência: cratera na via na avenida principal no bairro Leste.,Leste,4,formal,treino
+Gostaria de informar: obra abandonada na avenida principal no bairro Leste.,Leste,4,formal,treino
+"ei, buraco no asfalto nesta semana no bairro Sul.",Sul,4,informal,validacao
+"oi, calçada quebrada desde ontem no bairro Centro.",Centro,4,informal,treino
+Gostaria de informar: cratera na via há alguns dias no bairro Sul.,Sul,4,formal,treino
+Registro a ocorrência: buraco no asfalto há alguns dias no bairro Centro.,Centro,4,formal,treino
+Solicito providências: buraco no asfalto desde ontem no bairro Sul.,Sul,4,formal,treino
+"oi, cratera na via perto da praça no bairro Leste.",Leste,4,informal,validacao
+Gostaria de informar: buraco no asfalto nesta semana no bairro Sul.,Sul,4,formal,teste
+"gente, ponte precisando de reparo na avenida principal no bairro Centro.",Centro,4,informal,treino
+"ei, calçada quebrada agora de manhã no bairro Oeste.",Oeste,4,informal,treino
+"gente, buraco no asfalto desde ontem no bairro Leste.",Leste,4,informal,treino
+Registro a ocorrência: cratera na via nesta semana no bairro Norte.,Norte,4,formal,treino
+"ei, cratera na via há alguns dias no bairro Norte.",Norte,4,informal,treino
+Solicito providências: pavimento danificado perto da praça no bairro Sul.,Sul,4,formal,treino
+Gostaria de informar: calçada quebrada perto da praça no bairro Leste.,Leste,4,formal,validacao
+Gostaria de informar: pavimento danificado nesta semana no bairro Norte.,Norte,4,formal,treino
+Registro a ocorrência: buraco no asfalto desde ontem no bairro Leste.,Leste,4,formal,validacao
+Solicito providências: calçada quebrada na avenida principal no bairro Sul.,Sul,4,formal,treino
+Solicito providências: ponte precisando de reparo agora de manhã no bairro Sul.,Sul,4,formal,treino
+"ei, buraco no asfalto há alguns dias no bairro Sul.",Sul,4,informal,treino
+"oi, obra abandonada há alguns dias no bairro Leste.",Leste,4,informal,teste
+"oi, cratera na via agora de manhã no bairro Oeste.",Oeste,4,informal,treino
+"ei, obra abandonada perto da praça no bairro Centro.",Centro,4,informal,validacao
+Gostaria de informar: obra abandonada desde ontem no bairro Oeste.,Oeste,4,formal,teste
+"gente, ponte precisando de reparo perto da praça no bairro Centro.",Centro,4,informal,validacao
+Gostaria de informar: pavimento danificado desde ontem no bairro Centro.,Centro,4,formal,treino
+"oi, pavimento danificado há alguns dias no bairro Centro.",Centro,4,informal,treino
+"ei, buraco no asfalto há alguns dias no bairro Centro.",Centro,4,informal,validacao
+Solicito providências: ponte precisando de reparo nesta semana no bairro Norte.,Norte,4,formal,treino
+Registro a ocorrência: calçada quebrada nesta semana no bairro Norte.,Norte,4,formal,treino
+Gostaria de informar: cratera na via nesta semana no bairro Sul.,Sul,4,formal,treino
+Gostaria de informar: buraco no asfalto desde ontem no bairro Norte.,Norte,4,formal,treino
+Registro a ocorrência: calçada quebrada agora de manhã no bairro Norte.,Norte,4,formal,treino
+Solicito providências: cratera na via agora de manhã no bairro Oeste.,Oeste,4,formal,treino
+"oi, cratera na via desde ontem no bairro Leste.",Leste,4,informal,treino
+Registro a ocorrência: ponte precisando de reparo na avenida principal no bairro Leste.,Leste,4,formal,treino
+"gente, calçada quebrada desde ontem no bairro Sul.",Sul,4,informal,treino
+"ei, ponte precisando de reparo há alguns dias no bairro Leste.",Leste,4,informal,treino
+"oi, obra abandonada na avenida principal no bairro Centro.",Centro,4,informal,treino
+Solicito providências: ponte precisando de reparo desde ontem no bairro Oeste.,Oeste,4,formal,teste
+"oi, buraco no asfalto perto da praça no bairro Norte.",Norte,4,informal,treino
+"ei, ponte precisando de reparo agora de manhã no bairro Leste.",Leste,4,informal,validacao
+"oi, obra abandonada perto da praça no bairro Sul.",Sul,4,informal,treino
+Solicito providências: obra abandonada na avenida principal no bairro Leste.,Leste,4,formal,treino
+"oi, obra abandonada na avenida principal no bairro Norte.",Norte,4,informal,treino
+Registro a ocorrência: cratera na via na avenida principal no bairro Centro.,Centro,4,formal,treino
+"ei, calçada quebrada agora de manhã no bairro Sul.",Sul,4,informal,validacao
+Solicito providências: obra abandonada nesta semana no bairro Centro.,Centro,4,formal,treino
+Registro a ocorrência: buraco no asfalto nesta semana no bairro Sul.,Sul,4,formal,teste
+"gente, pavimento danificado nesta semana no bairro Leste.",Leste,4,informal,teste
+"ei, calçada quebrada na avenida principal no bairro Oeste.",Oeste,4,informal,validacao
+"ei, obra abandonada agora de manhã no bairro Centro.",Centro,4,informal,treino
+Registro a ocorrência: buraco no asfalto agora de manhã no bairro Oeste.,Oeste,4,formal,treino
+Registro a ocorrência: calçada quebrada há alguns dias no bairro Sul.,Sul,4,formal,treino
+Gostaria de informar: obra abandonada nesta semana no bairro Oeste.,Oeste,4,formal,treino
+Gostaria de informar: buraco no asfalto agora de manhã no bairro Leste.,Leste,4,formal,treino
+"oi, buraco no asfalto agora de manhã no bairro Centro.",Centro,4,informal,treino
+Solicito providências: calçada quebrada agora de manhã no bairro Sul.,Sul,4,formal,teste
+Registro a ocorrência: obra abandonada há alguns dias no bairro Norte.,Norte,4,formal,treino
+Solicito providências: calçada quebrada há alguns dias no bairro Oeste.,Oeste,4,formal,treino
+"ei, obra abandonada nesta semana no bairro Centro.",Centro,4,informal,treino
+Registro a ocorrência: buraco no asfalto desde ontem no bairro Sul.,Sul,4,formal,treino
+"gente, ponte precisando de reparo há alguns dias no bairro Leste.",Leste,4,informal,treino
+Registro a ocorrência: obra abandonada na avenida principal no bairro Oeste.,Oeste,4,formal,treino
+"gente, cratera na via há alguns dias no bairro Oeste.",Oeste,4,informal,validacao
+Gostaria de informar: ponte precisando de reparo perto da praça no bairro Norte.,Norte,4,formal,treino
+Gostaria de informar: calçada quebrada na avenida principal no bairro Sul.,Sul,4,formal,treino
+Registro a ocorrência: obra abandonada agora de manhã no bairro Oeste.,Oeste,4,formal,treino
+Gostaria de informar: pavimento danificado nesta semana no bairro Centro.,Centro,4,formal,teste
+"ei, cratera na via perto da praça no bairro Centro.",Centro,4,informal,treino
+"oi, obra abandonada na avenida principal no bairro Sul.",Sul,4,informal,validacao
+"ei, obra abandonada agora de manhã no bairro Norte.",Norte,4,informal,treino
+Solicito providências: cratera na via nesta semana no bairro Sul.,Sul,4,formal,treino
+"gente, calçada quebrada nesta semana no bairro Norte.",Norte,4,informal,treino
+Solicito providências: ponte precisando de reparo há alguns dias no bairro Centro.,Centro,4,formal,treino
+Solicito providências: obra abandonada nesta semana no bairro Leste.,Leste,4,formal,validacao

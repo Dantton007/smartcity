@@ -1,0 +1,711 @@
+{
+  "historico": [
+    {
+      "epoca": 1,
+      "loss": 1.639718127414533,
+      "accuracy": 0.20790378006872853,
+      "val_loss": 1.6124271745681762,
+      "val_accuracy": 0.232
+    },
+    {
+      "epoca": 2,
+      "loss": 1.6029184511846692,
+      "accuracy": 0.2268041237113402,
+      "val_loss": 1.6193328886032103,
+      "val_accuracy": 0.184
+    },
+    {
+      "epoca": 3,
+      "loss": 1.6029942043868126,
+      "accuracy": 0.23024054982817868,
+      "val_loss": 1.621279574394226,
+      "val_accuracy": 0.224
+    },
+    {
+      "epoca": 4,
+      "loss": 1.5918034945976283,
+      "accuracy": 0.24570446735395188,
+      "val_loss": 1.5970045680999756,
+      "val_accuracy": 0.24
+    },
+    {
+      "epoca": 5,
+      "loss": 1.5547698990176224,
+      "accuracy": 0.29553264604810997,
+      "val_loss": 1.5263981914520264,
+      "val_accuracy": 0.336
+    },
+    {
+      "epoca": 6,
+      "loss": 1.3830693890548653,
+      "accuracy": 0.3951890034364261,
+      "val_loss": 1.2035979318618775,
+      "val_accuracy": 0.44
+    },
+    {
+      "epoca": 7,
+      "loss": 1.065291147051808,
+      "accuracy": 0.4965635738831615,
+      "val_loss": 0.9836493735313415,
+      "val_accuracy": 0.464
+    },
+    {
+      "epoca": 8,
+      "loss": 0.9360562763672924,
+      "accuracy": 0.5618556701030928,
+      "val_loss": 0.9098918175697327,
+      "val_accuracy": 0.624
+    },
+    {
+      "epoca": 9,
+      "loss": 0.8304113465076459,
+      "accuracy": 0.6958762886597938,
+      "val_loss": 0.7694534540176392,
+      "val_accuracy": 0.768
+    },
+    {
+      "epoca": 10,
+      "loss": 0.6442807751013241,
+      "accuracy": 0.8161512027491409,
+      "val_loss": 0.5169258451461792,
+      "val_accuracy": 0.928
+    }
+  ],
+  "tempo_treino": 0.6973250439999674,
+  "tempo_inferencia": 0.002560153000047194,
+  "n_teste": 125,
+  "parametros": 9509,
+  "metricas": {
+    "accuracy": 0.872,
+    "f1_macro": 0.8693576031811325,
+    "precision_macro": 0.8769530664267506,
+    "recall_macro": 0.8719999999999999,
+    "classes": {
+      "Limpeza urbana": {
+        "precision": 0.7307692307692307,
+        "recall": 0.76,
+        "f1": 0.7450980392156863
+      },
+      "Iluminação": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091
+      },
+      "Trânsito": {
+        "precision": 0.8947368421052632,
+        "recall": 0.68,
+        "f1": 0.7727272727272727
+      },
+      "Saúde": {
+        "precision": 1.0,
+        "recall": 0.92,
+        "f1": 0.9583333333333334
+      },
+      "Obras": {
+        "precision": 0.9259259259259259,
+        "recall": 1.0,
+        "f1": 0.9615384615384616
+      }
+    },
+    "matriz": [
+      [
+        19,
+        4,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        25,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        1,
+        17,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        23,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        25
+      ]
+    ]
+  },
+  "vies_bairro": {
+    "Centro": {
+      "n": 25,
+      "accuracy": 0.92,
+      "f1_macro": 0.8929292929292929,
+      "precision_macro": 0.8933333333333333,
+      "recall_macro": 0.9,
+      "classes": {
+        "Limpeza urbana": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "Iluminação": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "Trânsito": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "Saúde": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Obras": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "matriz": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "Leste": {
+      "n": 22,
+      "accuracy": 0.8636363636363636,
+      "f1_macro": 0.7647058823529411,
+      "precision_macro": 0.74,
+      "recall_macro": 0.8,
+      "classes": {
+        "Limpeza urbana": {
+          "precision": 0.7,
+          "recall": 1.0,
+          "f1": 0.8235294117647058
+        },
+        "Iluminação": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Trânsito": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "Saúde": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Obras": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "matriz": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "Norte": {
+      "n": 15,
+      "accuracy": 0.9333333333333333,
+      "f1_macro": 0.9111111111111111,
+      "precision_macro": 0.9,
+      "recall_macro": 0.96,
+      "classes": {
+        "Limpeza urbana": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Iluminação": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Trânsito": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Saúde": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "Obras": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "matriz": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "Oeste": {
+      "n": 35,
+      "accuracy": 0.8,
+      "f1_macro": 0.8015617715617717,
+      "precision_macro": 0.8183333333333334,
+      "recall_macro": 0.8166666666666668,
+      "classes": {
+        "Limpeza urbana": {
+          "precision": 0.8,
+          "recall": 0.5,
+          "f1": 0.6153846153846154
+        },
+        "Iluminação": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "Trânsito": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "Saúde": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "Obras": {
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.9333333333333333
+        }
+      },
+      "matriz": [
+        [
+          4,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    "Sul": {
+      "n": 28,
+      "accuracy": 0.8928571428571429,
+      "f1_macro": 0.8856643356643357,
+      "precision_macro": 0.9095238095238095,
+      "recall_macro": 0.8866666666666667,
+      "classes": {
+        "Limpeza urbana": {
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "f1": 0.7692307692307693
+        },
+        "Iluminação": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091
+        },
+        "Trânsito": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75
+        },
+        "Saúde": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Obras": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "matriz": [
+        [
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "vies_estilo": {
+    "formal": {
+      "n": 72,
+      "accuracy": 0.875,
+      "f1_macro": 0.8746251993620413,
+      "precision_macro": 0.8840404040404041,
+      "recall_macro": 0.8767937944408534,
+      "classes": {
+        "Limpeza urbana": {
+          "precision": 0.7777777777777778,
+          "recall": 0.8235294117647058,
+          "f1": 0.8
+        },
+        "Iluminação": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091
+        },
+        "Trânsito": {
+          "precision": 0.9090909090909091,
+          "recall": 0.7142857142857143,
+          "f1": 0.8
+        },
+        "Saúde": {
+          "precision": 1.0,
+          "recall": 0.8461538461538461,
+          "f1": 0.9166666666666666
+        },
+        "Obras": {
+          "precision": 0.9,
+          "recall": 1.0,
+          "f1": 0.9473684210526315
+        }
+      },
+      "matriz": [
+        [
+          14,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          11,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    "informal": {
+      "n": 53,
+      "accuracy": 0.8679245283018868,
+      "f1_macro": 0.8541866028708135,
+      "precision_macro": 0.8666666666666668,
+      "recall_macro": 0.8522727272727273,
+      "classes": {
+        "Limpeza urbana": {
+          "precision": 0.625,
+          "recall": 0.625,
+          "f1": 0.625
+        },
+        "Iluminação": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091
+        },
+        "Trânsito": {
+          "precision": 0.875,
+          "recall": 0.6363636363636364,
+          "f1": 0.7368421052631579
+        },
+        "Saúde": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Obras": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "matriz": [
+        [
+          5,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "erros": [
+    {
+      "texto": "Solicito providências: coleta não passou agora de manhã no bairro Centro.",
+      "esperado": "Limpeza urbana",
+      "previsto": "Iluminação"
+    },
+    {
+      "texto": "ei, coleta não passou agora de manhã no bairro Sul.",
+      "esperado": "Limpeza urbana",
+      "previsto": "Iluminação"
+    },
+    {
+      "texto": "Gostaria de informar: congestionamento na avenida perto da praça no bairro Sul.",
+      "esperado": "Trânsito",
+      "previsto": "Limpeza urbana"
+    },
+    {
+      "texto": "oi, congestionamento na avenida na avenida principal no bairro Leste.",
+      "esperado": "Trânsito",
+      "previsto": "Limpeza urbana"
+    },
+    {
+      "texto": "ei, semáforo quebrado agora de manhã no bairro Oeste.",
+      "esperado": "Trânsito",
+      "previsto": "Iluminação"
+    },
+    {
+      "texto": "oi, congestionamento na avenida nesta semana no bairro Leste.",
+      "esperado": "Trânsito",
+      "previsto": "Limpeza urbana"
+    },
+    {
+      "texto": "Gostaria de informar: lixeira transbordando perto da praça no bairro Oeste.",
+      "esperado": "Limpeza urbana",
+      "previsto": "Trânsito"
+    },
+    {
+      "texto": "gente, congestionamento na avenida há alguns dias no bairro Sul.",
+      "esperado": "Trânsito",
+      "previsto": "Limpeza urbana"
+    },
+    {
+      "texto": "Solicito providências: congestionamento na avenida desde ontem no bairro Oeste.",
+      "esperado": "Trânsito",
+      "previsto": "Limpeza urbana"
+    },
+    {
+      "texto": "Solicito providências: consulta atrasada agora de manhã no bairro Norte.",
+      "esperado": "Saúde",
+      "previsto": "Obras"
+    },
+    {
+      "texto": "Solicito providências: congestionamento na avenida na avenida principal no bairro Leste.",
+      "esperado": "Trânsito",
+      "previsto": "Limpeza urbana"
+    },
+    {
+      "texto": "oi, lixo acumulado na rua nesta semana no bairro Oeste.",
+      "esperado": "Limpeza urbana",
+      "previsto": "Trânsito"
+    }
+  ]
+}

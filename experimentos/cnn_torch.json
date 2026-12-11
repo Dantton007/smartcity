@@ -1,0 +1,263 @@
+{
+  "historico": [
+    {
+      "epoca": 1,
+      "loss": 1.9437314818968925,
+      "accuracy": 0.1553935860058309,
+      "val_loss": 1.9378062337230921,
+      "val_accuracy": 0.1553133514986376
+    },
+    {
+      "epoca": 2,
+      "loss": 1.9329500294982866,
+      "accuracy": 0.1760932944606414,
+      "val_loss": 1.8989383121927037,
+      "val_accuracy": 0.23433242506811988
+    },
+    {
+      "epoca": 3,
+      "loss": 1.8940730331242954,
+      "accuracy": 0.21341107871720116,
+      "val_loss": 1.8550745170837528,
+      "val_accuracy": 0.25340599455040874
+    },
+    {
+      "epoca": 4,
+      "loss": 1.8715906524102124,
+      "accuracy": 0.2294460641399417,
+      "val_loss": 1.8300112950379581,
+      "val_accuracy": 0.28065395095367845
+    },
+    {
+      "epoca": 5,
+      "loss": 1.8364085047307583,
+      "accuracy": 0.2425655976676385,
+      "val_loss": 1.8263339148555204,
+      "val_accuracy": 0.23978201634877383
+    },
+    {
+      "epoca": 6,
+      "loss": 1.8170235915364747,
+      "accuracy": 0.2708454810495627,
+      "val_loss": 1.7858554326221143,
+      "val_accuracy": 0.2670299727520436
+    },
+    {
+      "epoca": 7,
+      "loss": 1.7935790126594788,
+      "accuracy": 0.2825072886297376,
+      "val_loss": 1.7693942275294166,
+      "val_accuracy": 0.2970027247956403
+    },
+    {
+      "epoca": 8,
+      "loss": 1.7733601038379503,
+      "accuracy": 0.30262390670553935,
+      "val_loss": 1.7376442179692864,
+      "val_accuracy": 0.34877384196185285
+    },
+    {
+      "epoca": 9,
+      "loss": 1.7442630391774303,
+      "accuracy": 0.3239067055393586,
+      "val_loss": 1.7282742473020216,
+      "val_accuracy": 0.30517711171662126
+    },
+    {
+      "epoca": 10,
+      "loss": 1.7251601920531026,
+      "accuracy": 0.3247813411078717,
+      "val_loss": 1.7049742514820774,
+      "val_accuracy": 0.32697547683923706
+    }
+  ],
+  "tempo_treino": 23.339383193000003,
+  "tempo_inferencia": 0.10226199399994584,
+  "n_teste": 368,
+  "epocas_solicitadas": 10,
+  "assinatura_dados": "677dfabe5f5a8e0696d4f25d50fd8b3daf71e5fc0ab5e916d25b2c641e7170c8",
+  "parametros": 7655,
+  "tamanho_bytes": 34317,
+  "metricas": {
+    "accuracy": 0.3532608695652174,
+    "f1_macro": 0.2841427529261702,
+    "precision_macro": 0.26240403654523786,
+    "recall_macro": 0.3543956043956044,
+    "classes": {
+      "cardboard": {
+        "precision": 0.5147058823529411,
+        "recall": 0.6730769230769231,
+        "f1": 0.5833333333333334
+      },
+      "glass": {
+        "precision": 0.3333333333333333,
+        "recall": 0.8076923076923077,
+        "f1": 0.47191011235955055
+      },
+      "metal": {
+        "precision": 0.2826086956521739,
+        "recall": 0.49056603773584906,
+        "f1": 0.3586206896551724
+      },
+      "organic": {
+        "precision": 0.46808510638297873,
+        "recall": 0.41509433962264153,
+        "f1": 0.44
+      },
+      "paper": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "plastic": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "trash": {
+        "precision": 0.23809523809523808,
+        "recall": 0.09433962264150944,
+        "f1": 0.13513513513513514
+      }
+    },
+    "matriz": [
+      [
+        35,
+        13,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        42,
+        6,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        3,
+        11,
+        26,
+        6,
+        2,
+        2,
+        3
+      ],
+      [
+        7,
+        9,
+        13,
+        22,
+        0,
+        0,
+        2
+      ],
+      [
+        13,
+        15,
+        19,
+        2,
+        0,
+        2,
+        2
+      ],
+      [
+        5,
+        27,
+        8,
+        5,
+        0,
+        0,
+        7
+      ],
+      [
+        3,
+        9,
+        20,
+        8,
+        2,
+        6,
+        5
+      ]
+    ]
+  },
+  "erros": [
+    {
+      "arquivo": "plastic/b1e656cea3c85b0b9c7f563a.jpg",
+      "esperado": "plastic",
+      "previsto": "trash",
+      "confianca": 0.1657082885503769
+    },
+    {
+      "arquivo": "metal/7527008f306dd2e5afb93c57.jpg",
+      "esperado": "metal",
+      "previsto": "plastic",
+      "confianca": 0.16696998476982117
+    },
+    {
+      "arquivo": "trash/654b3163bb79f9bd67dc072f.jpg",
+      "esperado": "trash",
+      "previsto": "metal",
+      "confianca": 0.2566707134246826
+    },
+    {
+      "arquivo": "trash/7f7841fa3050aed7d490f92c.jpg",
+      "esperado": "trash",
+      "previsto": "glass",
+      "confianca": 0.37120503187179565
+    },
+    {
+      "arquivo": "paper/edc4f22ed57c7a9027d20788.jpg",
+      "esperado": "paper",
+      "previsto": "cardboard",
+      "confianca": 0.29928940534591675
+    },
+    {
+      "arquivo": "metal/6b0c6a2be2a6cbed22be247e.jpg",
+      "esperado": "metal",
+      "previsto": "organic",
+      "confianca": 0.2953931987285614
+    },
+    {
+      "arquivo": "trash/5eb68fbba9b0e53174fa48a7.jpg",
+      "esperado": "trash",
+      "previsto": "metal",
+      "confianca": 0.24428212642669678
+    },
+    {
+      "arquivo": "plastic/14c62c05325c59e158368ad2.jpg",
+      "esperado": "plastic",
+      "previsto": "glass",
+      "confianca": 0.5942291617393494
+    },
+    {
+      "arquivo": "trash/c4296901786a73e39be65f56.jpg",
+      "esperado": "trash",
+      "previsto": "plastic",
+      "confianca": 0.16405177116394043
+    },
+    {
+      "arquivo": "organic/6126f48694708171ee7a1171.jpg",
+      "esperado": "organic",
+      "previsto": "glass",
+      "confianca": 0.5158466696739197
+    },
+    {
+      "arquivo": "glass/6b04de42420582f05c53e3d5.jpg",
+      "esperado": "glass",
+      "previsto": "cardboard",
+      "confianca": 0.31837621331214905
+    },
+    {
+      "arquivo": "organic/5c3d05daa9997011f265fc05.jpg",
+      "esperado": "organic",
+      "previsto": "metal",
+      "confianca": 0.27357879281044006
+    }
+  ]
+}

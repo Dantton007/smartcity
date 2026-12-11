@@ -1,0 +1,12 @@
+# Dependências iniciais. Na venv de entrega, execute python -m treino.ambiente --fixar.
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+Pillow>=10
+tensorflow>=2.16
+torch>=2.2
+torchvision>=0.17
+streamlit>=1.45
+altair>=5
+pytest>=8

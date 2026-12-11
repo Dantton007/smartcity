@@ -1,0 +1,88 @@
+{
+  "etapa": "fundamentos",
+  "epocas": 10,
+  "tolerancia": 0.01,
+  "comparacoes": [
+    {
+      "modelo": "coleta_perceptron",
+      "metrica": "accuracy",
+      "antes": 0.9333333333333333,
+      "atual": 0.9333333333333333,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_perceptron",
+      "metrica": "f1_macro",
+      "antes": 0.927855325880165,
+      "atual": 0.927855325880165,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_sigmoide",
+      "metrica": "accuracy",
+      "antes": 0.92,
+      "atual": 0.92,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_sigmoide",
+      "metrica": "f1_macro",
+      "antes": 0.9149159663865547,
+      "atual": 0.9149159663865547,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_tanh",
+      "metrica": "accuracy",
+      "antes": 0.92,
+      "atual": 0.92,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_tanh",
+      "metrica": "f1_macro",
+      "antes": 0.9153003178852267,
+      "atual": 0.9153003178852267,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_relu",
+      "metrica": "accuracy",
+      "antes": 0.9333333333333333,
+      "atual": 0.9333333333333333,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_relu",
+      "metrica": "f1_macro",
+      "antes": 0.9289309103160732,
+      "atual": 0.9289309103160732,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_leaky_relu",
+      "metrica": "accuracy",
+      "antes": 0.9288888888888889,
+      "atual": 0.9288888888888889,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    },
+    {
+      "modelo": "coleta_leaky_relu",
+      "metrica": "f1_macro",
+      "antes": 0.9243697478991597,
+      "atual": 0.9243697478991597,
+      "diferenca": 0.0,
+      "dentro_tolerancia": true
+    }
+  ],
+  "aprovado": true
+}

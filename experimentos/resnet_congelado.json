@@ -1,0 +1,264 @@
+{
+  "historico": [
+    {
+      "epoca": 1,
+      "loss": 1.6640929786526426,
+      "accuracy": 0.37201166180758016,
+      "val_loss": 1.3548590776381115,
+      "val_accuracy": 0.5286103542234333
+    },
+    {
+      "epoca": 2,
+      "loss": 1.2192099716503488,
+      "accuracy": 0.5889212827988338,
+      "val_loss": 1.1253526395932856,
+      "val_accuracy": 0.6158038147138964
+    },
+    {
+      "epoca": 3,
+      "loss": 1.049728356644989,
+      "accuracy": 0.6542274052478134,
+      "val_loss": 1.0273412579736527,
+      "val_accuracy": 0.6239782016348774
+    },
+    {
+      "epoca": 4,
+      "loss": 0.9442396113893381,
+      "accuracy": 0.6868804664723032,
+      "val_loss": 0.9679461235246476,
+      "val_accuracy": 0.662125340599455
+    },
+    {
+      "epoca": 5,
+      "loss": 0.872707128941839,
+      "accuracy": 0.7061224489795919,
+      "val_loss": 0.9202141409349052,
+      "val_accuracy": 0.6757493188010899
+    },
+    {
+      "epoca": 6,
+      "loss": 0.8202333619226172,
+      "accuracy": 0.721865889212828,
+      "val_loss": 0.8932487134712593,
+      "val_accuracy": 0.6920980926430518
+    },
+    {
+      "epoca": 7,
+      "loss": 0.7782395690592663,
+      "accuracy": 0.7393586005830903,
+      "val_loss": 0.8682112505390469,
+      "val_accuracy": 0.6811989100817438
+    },
+    {
+      "epoca": 8,
+      "loss": 0.7431235862542866,
+      "accuracy": 0.7551020408163265,
+      "val_loss": 0.8468697969205373,
+      "val_accuracy": 0.6975476839237057
+    },
+    {
+      "epoca": 9,
+      "loss": 0.7102658082722922,
+      "accuracy": 0.7620991253644315,
+      "val_loss": 0.8407185134510903,
+      "val_accuracy": 0.6975476839237057
+    },
+    {
+      "epoca": 10,
+      "loss": 0.6836621202267815,
+      "accuracy": 0.7749271137026239,
+      "val_loss": 0.8229122792017882,
+      "val_accuracy": 0.7111716621253406
+    }
+  ],
+  "tempo_treino": 148.48750209699983,
+  "tempo_inferencia": 2.445170672999666,
+  "n_teste": 368,
+  "epocas_solicitadas": 10,
+  "assinatura_dados": "677dfabe5f5a8e0696d4f25d50fd8b3daf71e5fc0ab5e916d25b2c641e7170c8",
+  "parametros": 11180103,
+  "treinaveis": 3591,
+  "tamanho_bytes": 44797579,
+  "metricas": {
+    "accuracy": 0.7119565217391305,
+    "f1_macro": 0.7094459510324879,
+    "precision_macro": 0.7114878851752077,
+    "recall_macro": 0.7114866265809663,
+    "classes": {
+      "cardboard": {
+        "precision": 0.75,
+        "recall": 0.6346153846153846,
+        "f1": 0.6875
+      },
+      "glass": {
+        "precision": 0.7543859649122807,
+        "recall": 0.8269230769230769,
+        "f1": 0.7889908256880734
+      },
+      "metal": {
+        "precision": 0.631578947368421,
+        "recall": 0.6792452830188679,
+        "f1": 0.6545454545454545
+      },
+      "organic": {
+        "precision": 0.8703703703703703,
+        "recall": 0.8867924528301887,
+        "f1": 0.8785046728971962
+      },
+      "paper": {
+        "precision": 0.7592592592592593,
+        "recall": 0.7735849056603774,
+        "f1": 0.7663551401869159
+      },
+      "plastic": {
+        "precision": 0.6046511627906976,
+        "recall": 0.5,
+        "f1": 0.5473684210526316
+      },
+      "trash": {
+        "precision": 0.6101694915254238,
+        "recall": 0.6792452830188679,
+        "f1": 0.6428571428571429
+      }
+    },
+    "matriz": [
+      [
+        33,
+        3,
+        0,
+        0,
+        7,
+        4,
+        5
+      ],
+      [
+        1,
+        43,
+        3,
+        0,
+        1,
+        4,
+        0
+      ],
+      [
+        1,
+        2,
+        36,
+        0,
+        1,
+        7,
+        6
+      ],
+      [
+        0,
+        1,
+        0,
+        47,
+        0,
+        1,
+        4
+      ],
+      [
+        5,
+        0,
+        4,
+        0,
+        41,
+        0,
+        3
+      ],
+      [
+        2,
+        6,
+        11,
+        1,
+        1,
+        26,
+        5
+      ],
+      [
+        2,
+        2,
+        3,
+        6,
+        3,
+        1,
+        36
+      ]
+    ]
+  },
+  "erros": [
+    {
+      "arquivo": "plastic/b1e656cea3c85b0b9c7f563a.jpg",
+      "esperado": "plastic",
+      "previsto": "metal",
+      "confianca": 0.5381137132644653
+    },
+    {
+      "arquivo": "trash/c4296901786a73e39be65f56.jpg",
+      "esperado": "trash",
+      "previsto": "organic",
+      "confianca": 0.46263208985328674
+    },
+    {
+      "arquivo": "glass/6b04de42420582f05c53e3d5.jpg",
+      "esperado": "glass",
+      "previsto": "plastic",
+      "confianca": 0.2661791145801544
+    },
+    {
+      "arquivo": "trash/96b8de3311e6488618bca265.jpg",
+      "esperado": "trash",
+      "previsto": "plastic",
+      "confianca": 0.5004369616508484
+    },
+    {
+      "arquivo": "paper/f47a186e186ae8cc007e7ac0.jpg",
+      "esperado": "paper",
+      "previsto": "metal",
+      "confianca": 0.48308366537094116
+    },
+    {
+      "arquivo": "cardboard/183ed6891eecf0d668d84e6c.jpg",
+      "esperado": "cardboard",
+      "previsto": "trash",
+      "confianca": 0.2777826488018036
+    },
+    {
+      "arquivo": "cardboard/f5b4e0f8b37579143c5fc7ea.jpg",
+      "esperado": "cardboard",
+      "previsto": "trash",
+      "confianca": 0.39713025093078613
+    },
+    {
+      "arquivo": "paper/aeaf8c9b3f612f13b6372811.jpg",
+      "esperado": "paper",
+      "previsto": "cardboard",
+      "confianca": 0.6800333261489868
+    },
+    {
+      "arquivo": "plastic/e44d1045b3c8c4a75d2d2fb4.jpg",
+      "esperado": "plastic",
+      "previsto": "cardboard",
+      "confianca": 0.4332219660282135
+    },
+    {
+      "arquivo": "paper/768fb6406c63bd3f6e4f5008.jpg",
+      "esperado": "paper",
+      "previsto": "trash",
+      "confianca": 0.5896956920623779
+    },
+    {
+      "arquivo": "plastic/042806e8be946c611e1a5312.jpg",
+      "esperado": "plastic",
+      "previsto": "metal",
+      "confianca": 0.465652197599411
+    },
+    {
+      "arquivo": "plastic/6d904f14f3c7d01c99733523.jpg",
+      "esperado": "plastic",
+      "previsto": "trash",
+      "confianca": 0.508662223815918
+    }
+  ]
+}

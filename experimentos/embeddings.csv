@@ -1,0 +1,833 @@
+texto,bairro,classe,estilo,divisao,grupo,pca1,pca2
+"gente, resíduo espalhado nesta semana no bairro Centro.",Centro,0,informal,treino,3,-0.5578856,-3.4521313
+Solicito providências: lixeira transbordando desde ontem no bairro Oeste.,Oeste,0,formal,validacao,3,-0.72019786,-3.28502
+"ei, lixeira transbordando perto da praça no bairro Sul.",Sul,0,informal,treino,3,-0.6127039,-2.8880067
+"ei, lixo acumulado na rua nesta semana no bairro Leste.",Leste,0,informal,treino,3,0.67511034,-3.6135054
+Registro a ocorrência: coleta não passou perto da praça no bairro Sul.,Sul,0,formal,treino,3,-0.7421955,-1.5964363
+Gostaria de informar: lixeira transbordando nesta semana no bairro Leste.,Leste,0,formal,treino,3,0.12890925,-2.3777244
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Sul.,Sul,0,formal,treino,3,0.32005683,-2.3474207
+"oi, lixeira transbordando agora de manhã no bairro Centro.",Centro,0,informal,treino,3,0.81659496,-2.3367798
+"gente, lixeira transbordando desde ontem no bairro Centro.",Centro,0,informal,validacao,3,-0.2606846,-3.0235713
+Registro a ocorrência: descarte irregular perto da praça no bairro Oeste.,Oeste,0,formal,treino,3,-0.3466983,-0.85771537
+Gostaria de informar: entulho na calçada nesta semana no bairro Leste.,Leste,0,formal,treino,3,0.11165774,-2.9083884
+"ei, lixo acumulado na rua perto da praça no bairro Centro.",Centro,0,informal,treino,3,0.6823502,-3.0407734
+"ei, entulho na calçada nesta semana no bairro Oeste.",Oeste,0,informal,treino,3,-0.42945418,-1.0359969
+"oi, entulho na calçada nesta semana no bairro Norte.",Norte,0,informal,validacao,3,0.2182282,-0.7437713
+Solicito providências: entulho na calçada perto da praça no bairro Leste.,Leste,0,formal,validacao,3,0.8266496,-3.2608979
+Gostaria de informar: coleta não passou perto da praça no bairro Sul.,Sul,0,formal,treino,3,-0.6608444,-1.9649843
+Registro a ocorrência: lixo acumulado na rua agora de manhã no bairro Oeste.,Oeste,0,formal,treino,3,0.44398215,-1.3064623
+Registro a ocorrência: coleta não passou perto da praça no bairro Leste.,Leste,0,formal,validacao,3,-1.0571809,-1.6608182
+"gente, descarte irregular na avenida principal no bairro Sul.",Sul,0,informal,treino,3,-0.12556154,-2.5597064
+Gostaria de informar: lixeira transbordando desde ontem no bairro Norte.,Norte,0,formal,treino,3,0.37507585,-1.9511174
+Solicito providências: lixeira transbordando perto da praça no bairro Oeste.,Oeste,0,formal,teste,3,-1.0016465,-2.36636
+"gente, resíduo espalhado perto da praça no bairro Leste.",Leste,0,informal,teste,3,-0.8081922,-3.7829466
+"gente, resíduo espalhado agora de manhã no bairro Norte.",Norte,0,informal,treino,3,0.1491852,-3.0278492
+Solicito providências: lixo acumulado na rua desde ontem no bairro Sul.,Sul,0,formal,treino,3,-0.64020777,-1.7313113
+"gente, resíduo espalhado na avenida principal no bairro Sul.",Sul,0,informal,treino,3,0.5255452,-3.6072748
+Gostaria de informar: lixeira transbordando agora de manhã no bairro Sul.,Sul,0,formal,treino,3,0.0075481893,-2.3297951
+"gente, lixo acumulado na rua perto da praça no bairro Sul.",Sul,0,informal,treino,3,0.6741587,-3.1366284
+"gente, lixo acumulado na rua nesta semana no bairro Norte.",Norte,0,informal,treino,3,0.64278847,-3.0797656
+Gostaria de informar: coleta não passou na avenida principal no bairro Oeste.,Oeste,0,formal,treino,3,0.021756846,-1.9666289
+Registro a ocorrência: coleta não passou desde ontem no bairro Oeste.,Oeste,0,formal,treino,3,-0.24056226,-1.0706185
+Solicito providências: descarte irregular nesta semana no bairro Oeste.,Oeste,0,formal,treino,3,-1.1739151,-2.5192602
+Gostaria de informar: resíduo espalhado perto da praça no bairro Leste.,Leste,0,formal,treino,3,-0.016865313,-1.4897366
+"gente, entulho na calçada nesta semana no bairro Oeste.",Oeste,0,informal,treino,3,-0.20796402,-1.2199888
+Gostaria de informar: coleta não passou desde ontem no bairro Oeste.,Oeste,0,formal,treino,3,-0.3733784,-1.6304134
+Registro a ocorrência: lixeira transbordando perto da praça no bairro Centro.,Centro,0,formal,treino,3,-0.22810759,-1.8656826
+"ei, lixo acumulado na rua agora de manhã no bairro Sul.",Sul,0,informal,treino,3,0.64789563,-2.7803628
+Registro a ocorrência: entulho na calçada nesta semana no bairro Oeste.,Oeste,0,formal,treino,3,-0.018618517,-2.4831898
+Solicito providências: entulho na calçada há alguns dias no bairro Sul.,Sul,0,formal,validacao,3,1.1354227,-3.3598888
+"gente, resíduo espalhado na avenida principal no bairro Leste.",Leste,0,informal,treino,3,0.72709954,-3.5434756
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Centro.,Centro,0,formal,treino,3,0.4029464,-2.3071353
+"ei, entulho na calçada nesta semana no bairro Norte.",Norte,0,informal,treino,3,-0.18126012,-0.5318846
+"oi, descarte irregular perto da praça no bairro Norte.",Norte,0,informal,treino,3,-0.13105208,-2.059052
+"gente, lixeira transbordando perto da praça no bairro Norte.",Norte,0,informal,treino,3,-0.683151,-2.5476408
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Norte.,Norte,0,formal,treino,3,0.3635607,-2.065387
+Solicito providências: lixeira transbordando perto da praça no bairro Centro.,Centro,0,formal,treino,3,-0.70616055,-1.8945333
+"gente, resíduo espalhado há alguns dias no bairro Norte.",Norte,0,informal,treino,3,0.42221588,-4.138382
+"ei, lixo acumulado na rua nesta semana no bairro Sul.",Sul,0,informal,treino,3,0.5830243,-3.5762372
+"oi, entulho na calçada agora de manhã no bairro Leste.",Leste,0,informal,treino,3,0.5361726,-0.46820623
+"gente, lixo acumulado na rua agora de manhã no bairro Centro.",Centro,0,informal,validacao,3,0.9178511,-2.6743941
+"ei, entulho na calçada desde ontem no bairro Centro.",Centro,0,informal,treino,3,0.54598874,-0.64692503
+Solicito providências: coleta não passou agora de manhã no bairro Centro.,Centro,0,formal,teste,3,-0.043716356,-1.6507249
+"oi, lixo acumulado na rua agora de manhã no bairro Centro.",Centro,0,informal,treino,3,0.84833807,-2.6769078
+Registro a ocorrência: coleta não passou na avenida principal no bairro Leste.,Leste,0,formal,teste,3,0.11945208,-1.4106532
+Gostaria de informar: entulho na calçada agora de manhã no bairro Sul.,Sul,0,formal,treino,3,0.7090724,-2.5524738
+Registro a ocorrência: lixo acumulado na rua nesta semana no bairro Norte.,Norte,0,formal,teste,3,0.7036618,-1.7050127
+Solicito providências: lixeira transbordando desde ontem no bairro Sul.,Sul,0,formal,treino,3,-0.3732831,-3.1384773
+Gostaria de informar: lixeira transbordando nesta semana no bairro Norte.,Norte,0,formal,treino,3,0.46549144,-1.8618293
+Gostaria de informar: resíduo espalhado nesta semana no bairro Oeste.,Oeste,0,formal,validacao,3,0.28354302,-2.2412143
+Solicito providências: descarte irregular agora de manhã no bairro Oeste.,Oeste,0,formal,validacao,3,-0.06428659,-1.9144776
+"oi, entulho na calçada desde ontem no bairro Sul.",Sul,0,informal,validacao,3,0.90526366,-1.1722296
+"ei, lixo acumulado na rua agora de manhã no bairro Norte.",Norte,0,informal,treino,3,0.61602634,-2.5306907
+Solicito providências: resíduo espalhado desde ontem no bairro Centro.,Centro,0,formal,treino,3,-0.93308884,-3.0667832
+"oi, lixo acumulado na rua há alguns dias no bairro Leste.",Leste,0,informal,treino,3,0.44924036,-3.6547472
+"ei, lixeira transbordando perto da praça no bairro Leste.",Leste,0,informal,teste,3,-0.7047263,-3.0554335
+Registro a ocorrência: resíduo espalhado na avenida principal no bairro Norte.,Norte,0,formal,treino,3,0.72055745,-0.2777535
+Solicito providências: lixo acumulado na rua agora de manhã no bairro Norte.,Norte,0,formal,treino,3,-0.08964994,-1.7005633
+Registro a ocorrência: coleta não passou nesta semana no bairro Sul.,Sul,0,formal,treino,3,-0.45364207,-1.2228652
+"oi, coleta não passou na avenida principal no bairro Oeste.",Oeste,0,informal,treino,3,0.20379946,-2.9078972
+Gostaria de informar: resíduo espalhado na avenida principal no bairro Leste.,Leste,0,formal,treino,3,0.32284585,-1.3414953
+"oi, descarte irregular desde ontem no bairro Norte.",Norte,0,informal,treino,3,0.13200448,-2.424316
+Gostaria de informar: coleta não passou na avenida principal no bairro Sul.,Sul,0,formal,treino,3,0.2693298,-1.686999
+Solicito providências: descarte irregular perto da praça no bairro Oeste.,Oeste,0,formal,validacao,3,-1.0360476,-2.3230445
+"ei, coleta não passou desde ontem no bairro Oeste.",Oeste,0,informal,teste,3,-0.09574238,-3.4855459
+Solicito providências: coleta não passou perto da praça no bairro Sul.,Sul,0,formal,treino,3,-0.518248,-1.9972824
+"gente, entulho na calçada na avenida principal no bairro Norte.",Norte,0,informal,validacao,3,0.7946616,0.04805066
+"gente, lixeira transbordando há alguns dias no bairro Centro.",Centro,0,informal,treino,3,0.54728186,-3.2975955
+"oi, descarte irregular desde ontem no bairro Centro.",Centro,0,informal,treino,3,0.20261203,-2.7849216
+Registro a ocorrência: lixeira transbordando desde ontem no bairro Centro.,Centro,0,formal,treino,3,0.29211247,-1.6073793
+Gostaria de informar: entulho na calçada perto da praça no bairro Leste.,Leste,0,formal,treino,3,-0.2618829,-3.035544
+Solicito providências: coleta não passou há alguns dias no bairro Oeste.,Oeste,0,formal,treino,3,-0.34339812,-2.5327985
+"ei, coleta não passou nesta semana no bairro Oeste.",Oeste,0,informal,treino,3,-0.31324443,-3.6662683
+Registro a ocorrência: lixo acumulado na rua desde ontem no bairro Sul.,Sul,0,formal,treino,3,0.6896645,-1.7823564
+Solicito providências: coleta não passou desde ontem no bairro Centro.,Centro,0,formal,treino,3,-0.5226627,-1.8217531
+"oi, lixo acumulado na rua agora de manhã no bairro Leste.",Leste,0,informal,validacao,3,0.7260343,-2.7960615
+"gente, lixeira transbordando nesta semana no bairro Oeste.",Oeste,0,informal,treino,3,-0.783125,-3.0774865
+"oi, lixeira transbordando perto da praça no bairro Centro.",Centro,0,informal,treino,3,-0.17012988,-3.0879319
+"oi, lixeira transbordando nesta semana no bairro Centro.",Centro,0,informal,treino,3,-0.12999684,-3.070203
+"oi, descarte irregular nesta semana no bairro Centro.",Centro,0,informal,validacao,3,-0.18899524,-2.840794
+Gostaria de informar: lixo acumulado na rua agora de manhã no bairro Oeste.,Oeste,0,formal,validacao,3,0.17935015,-1.893314
+Gostaria de informar: descarte irregular há alguns dias no bairro Leste.,Leste,0,formal,teste,3,-0.3384595,-1.4042494
+"oi, entulho na calçada agora de manhã no bairro Oeste.",Oeste,0,informal,treino,3,0.772335,-0.6647553
+Registro a ocorrência: resíduo espalhado desde ontem no bairro Sul.,Sul,0,formal,teste,3,0.77346635,-1.1004984
+Gostaria de informar: lixeira transbordando desde ontem no bairro Leste.,Leste,0,formal,teste,3,0.15435186,-2.5484605
+Solicito providências: resíduo espalhado na avenida principal no bairro Oeste.,Oeste,0,formal,treino,3,-0.6968981,-2.8734865
+"gente, entulho na calçada agora de manhã no bairro Leste.",Leste,0,informal,treino,3,0.21202168,-0.3909464
+"gente, lixo acumulado na rua desde ontem no bairro Leste.",Leste,0,informal,treino,3,0.8106012,-3.381893
+"ei, coleta não passou nesta semana no bairro Norte.",Norte,0,informal,treino,3,-0.3191652,-3.093502
+Registro a ocorrência: resíduo espalhado agora de manhã no bairro Norte.,Norte,0,formal,treino,3,0.20009522,-0.25219482
+"gente, lixeira transbordando há alguns dias no bairro Oeste.",Oeste,0,informal,treino,3,-0.24791564,-3.5926776
+Registro a ocorrência: entulho na calçada nesta semana no bairro Sul.,Sul,0,formal,teste,3,0.19762777,-2.4316828
+"ei, descarte irregular há alguns dias no bairro Centro.",Centro,0,informal,treino,3,0.50007856,-3.3711874
+"oi, coleta não passou há alguns dias no bairro Sul.",Sul,0,informal,treino,3,0.32191405,-3.8068783
+"ei, descarte irregular na avenida principal no bairro Oeste.",Oeste,0,informal,validacao,3,-0.58526504,-3.1160498
+Registro a ocorrência: coleta não passou há alguns dias no bairro Norte.,Norte,0,formal,validacao,3,0.5206697,-1.9483932
+"ei, lixo acumulado na rua na avenida principal no bairro Norte.",Norte,0,informal,treino,3,0.7249215,-2.6151948
+Solicito providências: lixo acumulado na rua agora de manhã no bairro Sul.,Sul,0,formal,treino,3,-0.04096963,-1.75342
+Gostaria de informar: lixo acumulado na rua desde ontem no bairro Centro.,Centro,0,formal,validacao,3,0.39833722,-2.6813502
+Solicito providências: coleta não passou perto da praça no bairro Leste.,Leste,0,formal,teste,3,-0.6389395,-2.11653
+Gostaria de informar: resíduo espalhado perto da praça no bairro Centro.,Centro,0,formal,treino,3,0.04817219,-1.2075801
+Solicito providências: lixeira transbordando na avenida principal no bairro Oeste.,Oeste,0,formal,treino,3,-0.3437166,-2.185419
+"ei, descarte irregular na avenida principal no bairro Sul.",Sul,0,informal,teste,3,-0.009860211,-2.9369342
+Solicito providências: entulho na calçada na avenida principal no bairro Sul.,Sul,0,formal,treino,3,1.4429184,-3.3277857
+Gostaria de informar: coleta não passou agora de manhã no bairro Norte.,Norte,0,formal,treino,3,0.1516712,-1.6959499
+Solicito providências: coleta não passou desde ontem no bairro Oeste.,Oeste,0,formal,teste,3,-0.635626,-2.1285212
+"ei, resíduo espalhado desde ontem no bairro Norte.",Norte,0,informal,treino,3,-0.44025248,-3.832279
+"oi, lixo acumulado na rua nesta semana no bairro Centro.",Centro,0,informal,treino,3,0.5620009,-3.419989
+"ei, lixo acumulado na rua na avenida principal no bairro Oeste.",Oeste,0,informal,teste,3,0.65856326,-2.9652677
+"ei, coleta não passou há alguns dias no bairro Oeste.",Oeste,0,informal,treino,3,0.009198875,-3.9401796
+"gente, lixeira transbordando agora de manhã no bairro Oeste.",Oeste,0,informal,treino,3,0.113164015,-2.1922653
+"oi, lixeira transbordando perto da praça no bairro Leste.",Leste,0,informal,treino,3,-0.46106252,-3.1696334
+Registro a ocorrência: resíduo espalhado na avenida principal no bairro Sul.,Sul,0,formal,treino,3,0.7177744,-0.7470559
+Gostaria de informar: lixeira transbordando perto da praça no bairro Oeste.,Oeste,0,formal,teste,3,-0.37089264,-2.1911583
+Solicito providências: coleta não passou desde ontem no bairro Leste.,Leste,0,formal,treino,3,-0.64543515,-2.0909643
+Gostaria de informar: lixo acumulado na rua agora de manhã no bairro Sul.,Sul,0,formal,treino,3,0.44269583,-1.8398647
+Gostaria de informar: entulho na calçada nesta semana no bairro Norte.,Norte,0,formal,treino,3,0.22115098,-2.3805332
+Gostaria de informar: entulho na calçada há alguns dias no bairro Leste.,Leste,0,formal,treino,3,0.308252,-3.1242173
+"gente, descarte irregular perto da praça no bairro Leste.",Leste,0,informal,treino,3,-0.7168632,-2.0848508
+"ei, coleta não passou agora de manhã no bairro Sul.",Sul,0,informal,teste,3,0.65433735,-2.7728963
+"oi, resíduo espalhado há alguns dias no bairro Sul.",Sul,0,informal,treino,3,-0.01078968,-4.237828
+"ei, descarte irregular desde ontem no bairro Leste.",Leste,0,informal,validacao,3,-0.26476446,-2.7904043
+"oi, resíduo espalhado agora de manhã no bairro Oeste.",Oeste,0,informal,validacao,3,-0.45325157,-2.8966358
+"gente, lixo acumulado na rua na avenida principal no bairro Leste.",Leste,0,informal,treino,3,0.9106643,-3.0218165
+Registro a ocorrência: descarte irregular há alguns dias no bairro Leste.,Leste,0,formal,treino,3,-0.1582271,-0.85007626
+Gostaria de informar: resíduo espalhado perto da praça no bairro Oeste.,Oeste,0,formal,treino,3,-0.1895415,-1.5579337
+"ei, descarte irregular desde ontem no bairro Oeste.",Oeste,0,informal,treino,3,-0.5220649,-3.0175893
+"oi, resíduo espalhado desde ontem no bairro Norte.",Norte,0,informal,treino,3,-0.2905916,-3.5615616
+"oi, coleta não passou desde ontem no bairro Sul.",Sul,0,informal,treino,3,0.1324667,-3.127174
+Gostaria de informar: resíduo espalhado nesta semana no bairro Sul.,Sul,0,formal,validacao,3,0.63462627,-2.1316335
+"ei, lixeira transbordando na avenida principal no bairro Leste.",Leste,0,informal,treino,3,0.5271739,-2.8952262
+"oi, descarte irregular perto da praça no bairro Centro.",Centro,0,informal,treino,3,0.07624194,-2.408768
+"ei, entulho na calçada na avenida principal no bairro Leste.",Leste,0,informal,treino,3,0.16738579,-0.3176167
+"oi, resíduo espalhado perto da praça no bairro Oeste.",Oeste,0,informal,validacao,3,-1.3554008,-3.6400058
+"oi, coleta não passou desde ontem no bairro Norte.",Norte,0,informal,treino,3,-0.18361253,-2.8408053
+"oi, entulho na calçada perto da praça no bairro Sul.",Sul,0,informal,treino,3,0.123779155,-0.82032794
+"ei, descarte irregular nesta semana no bairro Centro.",Centro,0,informal,teste,3,-0.5983697,-2.7219684
+"oi, entulho na calçada nesta semana no bairro Leste.",Leste,0,informal,treino,3,0.0968461,-1.0406927
+"ei, lixo acumulado na rua na avenida principal no bairro Leste.",Leste,0,informal,treino,3,0.7742597,-3.0228245
+Solicito providências: lixo acumulado na rua na avenida principal no bairro Oeste.,Oeste,0,formal,treino,3,-0.06706931,-2.0733795
+"oi, lixo acumulado na rua nesta semana no bairro Oeste.",Oeste,0,informal,teste,3,0.46020356,-3.5154493
+Gostaria de informar: lixeira transbordando desde ontem no bairro Sul.,Sul,0,formal,teste,3,0.28210455,-2.5264928
+Registro a ocorrência: lixeira transbordando nesta semana no bairro Centro.,Centro,0,formal,validacao,3,0.17691794,-1.4582127
+Registro a ocorrência: resíduo espalhado perto da praça no bairro Centro.,Centro,0,formal,validacao,3,0.2992792,-0.7611649
+Gostaria de informar: lixo acumulado na rua na avenida principal no bairro Oeste.,Oeste,0,formal,teste,3,0.07614591,-2.4465177
+"ei, descarte irregular desde ontem no bairro Centro.",Centro,0,informal,treino,3,-0.0837184,-2.8117797
+Solicito providências: entulho na calçada na avenida principal no bairro Norte.,Norte,0,formal,treino,3,1.4505302,-2.9242911
+"oi, coleta não passou na avenida principal no bairro Leste.",Leste,0,informal,treino,3,0.32726076,-2.935827
+Registro a ocorrência: lixo acumulado na rua agora de manhã no bairro Centro.,Centro,0,formal,teste,3,0.8143455,-1.1746635
+"oi, descarte irregular há alguns dias no bairro Oeste.",Oeste,0,informal,treino,3,-0.18399,-3.8032808
+Registro a ocorrência: lixo acumulado na rua perto da praça no bairro Oeste.,Oeste,0,formal,teste,3,0.17734285,-1.8126057
+"gente, descarte irregular desde ontem no bairro Leste.",Leste,0,informal,treino,3,-0.42651117,-2.4632487
+Solicito providências: lixo acumulado na rua perto da praça no bairro Sul.,Sul,0,formal,teste,3,-0.28291267,-2.1781576
+"gente, lixeira transbordando agora de manhã no bairro Sul.",Sul,0,informal,treino,3,0.45902994,-2.2045805
+"oi, entulho na calçada perto da praça no bairro Centro.",Centro,0,informal,treino,3,0.113760054,-0.62972426
+Solicito providências: coleta não passou há alguns dias no bairro Leste.,Leste,0,formal,teste,3,-0.3358114,-2.5440805
+"ei, resíduo espalhado perto da praça no bairro Centro.",Centro,0,informal,treino,3,-0.44768316,-3.826633
+Registro a ocorrência: lâmpada queimada nesta semana no bairro Centro.,Centro,1,formal,teste,3,-4.51598,1.3857616
+Gostaria de informar: lâmpada queimada desde ontem no bairro Leste.,Leste,1,formal,teste,3,-4.558151,0.9456518
+Registro a ocorrência: rua sem iluminação agora de manhã no bairro Leste.,Leste,1,formal,validacao,3,-5.7476172,0.6487719
+"oi, poste sem luz agora de manhã no bairro Sul.",Sul,1,informal,treino,3,-6.319878,0.026456982
+"oi, rua sem iluminação há alguns dias no bairro Oeste.",Oeste,1,informal,treino,3,-6.2937503,0.0042932164
+"gente, lâmpada queimada agora de manhã no bairro Oeste.",Oeste,1,informal,treino,3,-4.6025987,1.5507742
+"gente, lâmpada queimada nesta semana no bairro Sul.",Sul,1,informal,treino,3,-5.3881855,1.8328118
+Gostaria de informar: poste apagado agora de manhã no bairro Oeste.,Oeste,1,formal,treino,3,-6.262809,0.06296752
+Gostaria de informar: praça escura desde ontem no bairro Leste.,Leste,1,formal,treino,3,-5.5145264,1.1408103
+"ei, poste apagado há alguns dias no bairro Centro.",Centro,1,informal,treino,3,-6.03291,-0.81504154
+Gostaria de informar: luz pública piscando perto da praça no bairro Centro.,Centro,1,formal,treino,3,-5.5856094,0.21448809
+Registro a ocorrência: luz pública piscando nesta semana no bairro Leste.,Leste,1,formal,teste,3,-5.915854,0.949398
+Solicito providências: praça escura na avenida principal no bairro Centro.,Centro,1,formal,treino,3,-4.851885,2.5416348
+"ei, lâmpada queimada desde ontem no bairro Sul.",Sul,1,informal,treino,3,-5.457006,1.6161591
+Gostaria de informar: rua sem iluminação desde ontem no bairro Norte.,Norte,1,formal,treino,3,-5.892475,0.46273753
+Gostaria de informar: luz pública piscando agora de manhã no bairro Norte.,Norte,1,formal,treino,3,-5.2047625,0.68335986
+"gente, luz pública piscando agora de manhã no bairro Sul.",Sul,1,informal,treino,3,-6.22322,1.2560655
+"oi, lâmpada queimada perto da praça no bairro Leste.",Leste,1,informal,treino,3,-5.2864127,1.8382641
+"gente, lâmpada queimada agora de manhã no bairro Norte.",Norte,1,informal,validacao,3,-4.313995,1.7132642
+"ei, rua sem iluminação agora de manhã no bairro Leste.",Leste,1,informal,treino,3,-6.091265,0.85092413
+"ei, luz pública piscando desde ontem no bairro Oeste.",Oeste,1,informal,treino,3,-6.2404294,0.7483724
+"ei, luz pública piscando agora de manhã no bairro Oeste.",Oeste,1,informal,treino,3,-6.104618,1.0778275
+"oi, lâmpada queimada agora de manhã no bairro Norte.",Norte,1,informal,treino,3,-4.103367,1.4233764
+Solicito providências: rua sem iluminação desde ontem no bairro Oeste.,Oeste,1,formal,treino,3,-5.5195575,1.6780565
+Registro a ocorrência: praça escura perto da praça no bairro Centro.,Centro,1,formal,treino,3,-5.5902805,1.1523505
+Gostaria de informar: lâmpada queimada nesta semana no bairro Centro.,Centro,1,formal,treino,3,-4.34736,0.75280917
+Solicito providências: poste sem luz desde ontem no bairro Sul.,Sul,1,formal,teste,3,-6.3949924,0.8846708
+"gente, poste apagado perto da praça no bairro Leste.",Leste,1,informal,teste,3,-6.602636,0.61938983
+"gente, rua sem iluminação perto da praça no bairro Leste.",Leste,1,informal,treino,3,-6.32457,0.93326795
+Registro a ocorrência: luz pública piscando desde ontem no bairro Centro.,Centro,1,formal,validacao,3,-5.667796,1.2742375
+Registro a ocorrência: luz pública piscando desde ontem no bairro Sul.,Sul,1,formal,treino,3,-5.7758527,1.3494304
+Gostaria de informar: poste sem luz há alguns dias no bairro Oeste.,Oeste,1,formal,validacao,3,-6.059034,-0.7666074
+"ei, poste apagado perto da praça no bairro Leste.",Leste,1,informal,treino,3,-6.5803194,0.45635256
+"gente, luz pública piscando desde ontem no bairro Norte.",Norte,1,informal,treino,3,-6.291571,1.2842699
+Gostaria de informar: poste sem luz nesta semana no bairro Leste.,Leste,1,formal,treino,3,-6.3512654,-0.09436894
+"gente, poste apagado na avenida principal no bairro Centro.",Centro,1,informal,treino,3,-6.1876206,-0.07581529
+"gente, praça escura há alguns dias no bairro Oeste.",Oeste,1,informal,treino,3,-5.2684216,-0.27378774
+"gente, praça escura desde ontem no bairro Oeste.",Oeste,1,informal,treino,3,-6.161114,0.87751937
+Gostaria de informar: praça escura há alguns dias no bairro Sul.,Sul,1,formal,validacao,3,-5.2966757,0.52400124
+"oi, poste sem luz nesta semana no bairro Centro.",Centro,1,informal,treino,3,-6.563695,-0.31286937
+Solicito providências: praça escura há alguns dias no bairro Sul.,Sul,1,formal,treino,3,-5.6419454,1.4879225
+Registro a ocorrência: praça escura desde ontem no bairro Centro.,Centro,1,formal,treino,3,-5.1148305,1.3392823
+Solicito providências: lâmpada queimada há alguns dias no bairro Leste.,Leste,1,formal,treino,3,-4.564846,0.9048102
+"ei, luz pública piscando nesta semana no bairro Sul.",Sul,1,informal,teste,3,-6.3014708,1.0225034
+Solicito providências: lâmpada queimada na avenida principal no bairro Centro.,Centro,1,formal,treino,3,-3.2254019,2.533272
+"gente, luz pública piscando agora de manhã no bairro Oeste.",Oeste,1,informal,treino,3,-6.1571937,1.1432563
+"ei, poste sem luz agora de manhã no bairro Sul.",Sul,1,informal,treino,3,-6.3360305,-0.07873692
+"ei, rua sem iluminação agora de manhã no bairro Centro.",Centro,1,informal,treino,3,-6.01052,1.0515174
+Registro a ocorrência: praça escura há alguns dias no bairro Oeste.,Oeste,1,formal,treino,3,-5.0428934,0.44342443
+"ei, poste sem luz na avenida principal no bairro Sul.",Sul,1,informal,treino,3,-6.2727504,-0.0040792874
+"ei, rua sem iluminação há alguns dias no bairro Norte.",Norte,1,informal,teste,3,-5.945084,0.3794671
+Gostaria de informar: praça escura nesta semana no bairro Sul.,Sul,1,formal,teste,3,-5.4029083,0.78753567
+Gostaria de informar: praça escura agora de manhã no bairro Sul.,Sul,1,formal,validacao,3,-5.6251783,1.3373755
+Registro a ocorrência: rua sem iluminação na avenida principal no bairro Centro.,Centro,1,formal,validacao,3,-4.959522,0.35794264
+"oi, rua sem iluminação desde ontem no bairro Leste.",Leste,1,informal,treino,3,-6.1632195,0.5403107
+Solicito providências: lâmpada queimada desde ontem no bairro Norte.,Norte,1,formal,treino,3,-4.40311,1.8396469
+"gente, poste sem luz nesta semana no bairro Leste.",Leste,1,informal,treino,3,-6.685104,-0.26794267
+Gostaria de informar: luz pública piscando desde ontem no bairro Norte.,Norte,1,formal,treino,3,-5.738194,0.79051465
+Registro a ocorrência: lâmpada queimada agora de manhã no bairro Sul.,Sul,1,formal,validacao,3,-4.8521967,1.9257784
+"ei, praça escura agora de manhã no bairro Leste.",Leste,1,informal,treino,3,-5.535714,1.2721564
+Registro a ocorrência: praça escura agora de manhã no bairro Oeste.,Oeste,1,formal,treino,3,-5.69079,1.1191515
+"oi, poste sem luz na avenida principal no bairro Oeste.",Oeste,1,informal,teste,3,-6.2340937,-0.048327826
+"ei, rua sem iluminação desde ontem no bairro Leste.",Leste,1,informal,treino,3,-6.000315,0.5734509
+"ei, poste sem luz nesta semana no bairro Centro.",Centro,1,informal,treino,3,-6.563026,-0.42273387
+"gente, praça escura nesta semana no bairro Leste.",Leste,1,informal,treino,3,-6.095099,1.0318594
+Solicito providências: praça escura há alguns dias no bairro Oeste.,Oeste,1,formal,treino,3,-5.647688,1.3556182
+"ei, praça escura agora de manhã no bairro Oeste.",Oeste,1,informal,treino,3,-5.1295953,1.2769216
+Solicito providências: poste apagado desde ontem no bairro Norte.,Norte,1,formal,treino,3,-6.12208,0.07164568
+"gente, praça escura na avenida principal no bairro Sul.",Sul,1,informal,treino,3,-5.0652876,0.59827787
+"oi, rua sem iluminação na avenida principal no bairro Oeste.",Oeste,1,informal,validacao,3,-6.17173,0.90614617
+Registro a ocorrência: poste apagado agora de manhã no bairro Norte.,Norte,1,formal,treino,3,-6.3694367,0.7623311
+Registro a ocorrência: rua sem iluminação desde ontem no bairro Centro.,Centro,1,formal,treino,3,-5.877616,0.7263876
+Registro a ocorrência: praça escura perto da praça no bairro Norte.,Norte,1,formal,treino,3,-5.578783,1.3177127
+"oi, poste sem luz na avenida principal no bairro Leste.",Leste,1,informal,treino,3,-6.3501863,-0.005248297
+"ei, rua sem iluminação nesta semana no bairro Leste.",Leste,1,informal,validacao,3,-6.3277817,0.5132126
+"oi, lâmpada queimada agora de manhã no bairro Centro.",Centro,1,informal,treino,3,-4.342365,1.588951
+"oi, rua sem iluminação na avenida principal no bairro Norte.",Norte,1,informal,treino,3,-5.8652177,1.1981087
+Gostaria de informar: poste sem luz desde ontem no bairro Sul.,Sul,1,formal,treino,3,-6.296425,0.33668852
+Registro a ocorrência: poste sem luz agora de manhã no bairro Leste.,Leste,1,formal,treino,3,-6.480638,0.46391827
+Gostaria de informar: lâmpada queimada na avenida principal no bairro Leste.,Leste,1,formal,treino,3,-4.347453,1.6022588
+Registro a ocorrência: poste sem luz na avenida principal no bairro Sul.,Sul,1,formal,validacao,3,-5.8894076,0.20851906
+"gente, luz pública piscando nesta semana no bairro Norte.",Norte,1,informal,treino,3,-6.1815577,1.3572875
+Registro a ocorrência: luz pública piscando na avenida principal no bairro Centro.,Centro,1,formal,treino,3,-5.031088,1.1088551
+"ei, poste apagado nesta semana no bairro Centro.",Centro,1,informal,teste,3,-6.654867,-0.087866485
+"ei, rua sem iluminação agora de manhã no bairro Sul.",Sul,1,informal,treino,3,-6.0055776,1.011806
+"ei, lâmpada queimada nesta semana no bairro Oeste.",Oeste,1,informal,treino,3,-5.5107455,1.1507467
+Gostaria de informar: poste apagado há alguns dias no bairro Sul.,Sul,1,formal,validacao,3,-6.2141676,-0.42075965
+"ei, poste sem luz agora de manhã no bairro Oeste.",Oeste,1,informal,treino,3,-6.3264966,-0.2102365
+Registro a ocorrência: rua sem iluminação há alguns dias no bairro Centro.,Centro,1,formal,treino,3,-5.0909038,-0.7099871
+Solicito providências: poste apagado nesta semana no bairro Sul.,Sul,1,formal,validacao,3,-6.1105256,0.042931966
+Solicito providências: rua sem iluminação agora de manhã no bairro Centro.,Centro,1,formal,treino,3,-5.178585,2.238798
+Registro a ocorrência: rua sem iluminação agora de manhã no bairro Centro.,Centro,1,formal,validacao,3,-5.1984286,0.6292772
+Gostaria de informar: rua sem iluminação na avenida principal no bairro Oeste.,Oeste,1,formal,treino,3,-5.6160545,-0.07169677
+"gente, poste sem luz agora de manhã no bairro Oeste.",Oeste,1,informal,treino,3,-6.3596168,-0.03019777
+Registro a ocorrência: rua sem iluminação nesta semana no bairro Oeste.,Oeste,1,formal,treino,3,-6.1504946,0.27254587
+"ei, lâmpada queimada na avenida principal no bairro Norte.",Norte,1,informal,validacao,3,-3.8555949,1.2413815
+"ei, praça escura há alguns dias no bairro Norte.",Norte,1,informal,validacao,3,-4.723733,0.45790997
+"oi, luz pública piscando há alguns dias no bairro Sul.",Sul,1,informal,treino,3,-6.2798123,1.048452
+Solicito providências: lâmpada queimada há alguns dias no bairro Oeste.,Oeste,1,formal,treino,3,-4.45549,0.91237146
+Solicito providências: praça escura há alguns dias no bairro Centro.,Centro,1,formal,treino,3,-5.454625,1.6438725
+"ei, lâmpada queimada agora de manhã no bairro Centro.",Centro,1,informal,teste,3,-4.6440134,1.6880263
+"ei, luz pública piscando há alguns dias no bairro Oeste.",Oeste,1,informal,treino,3,-6.21116,0.7743613
+"oi, praça escura perto da praça no bairro Oeste.",Oeste,1,informal,teste,3,-5.709221,1.0415703
+Gostaria de informar: lâmpada queimada há alguns dias no bairro Sul.,Sul,1,formal,treino,3,-4.5840974,0.60549784
+Solicito providências: luz pública piscando na avenida principal no bairro Centro.,Centro,1,formal,treino,3,-5.7453566,1.7312106
+"gente, praça escura desde ontem no bairro Leste.",Leste,1,informal,treino,3,-6.2431173,1.031581
+"ei, praça escura desde ontem no bairro Centro.",Centro,1,informal,treino,3,-6.2105627,1.0771426
+Solicito providências: poste apagado agora de manhã no bairro Norte.,Norte,1,formal,teste,3,-6.0130424,0.8790002
+"oi, rua sem iluminação agora de manhã no bairro Centro.",Centro,1,informal,treino,3,-6.1502924,0.9732211
+Solicito providências: poste apagado na avenida principal no bairro Leste.,Leste,1,formal,treino,3,-6.1552258,0.30795282
+"ei, rua sem iluminação desde ontem no bairro Centro.",Centro,1,informal,treino,3,-6.037408,0.5619197
+Solicito providências: rua sem iluminação nesta semana no bairro Norte.,Norte,1,formal,treino,3,-5.411071,1.6368724
+Solicito providências: lâmpada queimada nesta semana no bairro Centro.,Centro,1,formal,validacao,3,-4.3709598,2.3181138
+Solicito providências: poste apagado agora de manhã no bairro Oeste.,Oeste,1,formal,treino,3,-6.201509,0.37684712
+Solicito providências: poste apagado nesta semana no bairro Norte.,Norte,1,formal,treino,3,-6.0110745,0.27002284
+"gente, poste sem luz na avenida principal no bairro Sul.",Sul,1,informal,teste,3,-6.324868,0.19492877
+Solicito providências: lâmpada queimada agora de manhã no bairro Sul.,Sul,1,formal,treino,3,-3.9059122,2.6092699
+"ei, rua sem iluminação perto da praça no bairro Norte.",Norte,1,informal,teste,3,-5.81959,1.3597821
+Solicito providências: poste sem luz há alguns dias no bairro Norte.,Norte,1,formal,treino,3,-5.71483,0.96164924
+Gostaria de informar: poste apagado nesta semana no bairro Oeste.,Oeste,1,formal,treino,3,-6.13159,-0.55158454
+"oi, lâmpada queimada agora de manhã no bairro Oeste.",Oeste,1,informal,teste,3,-4.4203568,1.2953434
+Solicito providências: poste apagado na avenida principal no bairro Centro.,Centro,1,formal,treino,3,-5.674882,0.32277063
+Solicito providências: praça escura perto da praça no bairro Centro.,Centro,1,formal,treino,3,-5.4560914,2.5580196
+Registro a ocorrência: poste apagado agora de manhã no bairro Centro.,Centro,1,formal,treino,3,-6.179678,0.7108129
+"gente, praça escura desde ontem no bairro Sul.",Sul,1,informal,treino,3,-6.276114,1.0568569
+"ei, poste sem luz na avenida principal no bairro Centro.",Centro,1,informal,treino,3,-6.337016,-0.0074194297
+Registro a ocorrência: lâmpada queimada agora de manhã no bairro Norte.,Norte,1,formal,treino,3,-4.645094,2.043334
+"ei, luz pública piscando na avenida principal no bairro Sul.",Sul,1,informal,teste,3,-6.2737193,1.2875004
+Registro a ocorrência: poste sem luz desde ontem no bairro Centro.,Centro,1,formal,validacao,3,-6.367078,0.6018114
+"oi, poste sem luz agora de manhã no bairro Norte.",Norte,1,informal,teste,3,-5.9234576,0.28122312
+"ei, poste apagado desde ontem no bairro Norte.",Norte,1,informal,teste,3,-6.449932,0.09541489
+Solicito providências: rua sem iluminação perto da praça no bairro Leste.,Leste,1,formal,teste,3,-5.594301,1.8558828
+"ei, poste sem luz perto da praça no bairro Centro.",Centro,1,informal,treino,3,-6.4305377,-0.30550265
+"oi, poste sem luz desde ontem no bairro Norte.",Norte,1,informal,validacao,3,-6.256595,-0.29475635
+Solicito providências: luz pública piscando desde ontem no bairro Oeste.,Oeste,1,formal,teste,3,-6.2406063,1.7047917
+Registro a ocorrência: poste sem luz desde ontem no bairro Leste.,Leste,1,formal,validacao,3,-6.6135173,0.3467493
+"oi, luz pública piscando na avenida principal no bairro Centro.",Centro,1,informal,validacao,3,-5.987529,1.3351004
+Solicito providências: praça escura agora de manhã no bairro Norte.,Norte,1,formal,treino,3,-4.935993,2.9328208
+"gente, luz pública piscando desde ontem no bairro Oeste.",Oeste,1,informal,validacao,3,-6.3163953,0.7715518
+"ei, poste apagado nesta semana no bairro Sul.",Sul,1,informal,treino,3,-6.626489,-0.038117193
+Solicito providências: luz pública piscando há alguns dias no bairro Sul.,Sul,1,formal,treino,3,-6.1774516,1.0689965
+Gostaria de informar: rua sem iluminação desde ontem no bairro Leste.,Leste,1,formal,treino,3,-6.0729065,0.02697017
+Registro a ocorrência: luz pública piscando na avenida principal no bairro Norte.,Norte,1,formal,treino,3,-4.8766174,1.372155
+Gostaria de informar: poste apagado desde ontem no bairro Centro.,Centro,1,formal,teste,3,-6.339752,-0.128065
+"gente, lâmpada queimada agora de manhã no bairro Leste.",Leste,1,informal,teste,3,-4.952163,1.646218
+"gente, poste sem luz perto da praça no bairro Norte.",Norte,1,informal,treino,3,-6.1079865,0.20183097
+"ei, lâmpada queimada perto da praça no bairro Leste.",Leste,1,informal,treino,3,-5.4501047,1.9729112
+Registro a ocorrência: rua sem iluminação agora de manhã no bairro Oeste.,Oeste,1,formal,treino,3,-5.7040596,0.60441315
+Registro a ocorrência: poste apagado nesta semana no bairro Oeste.,Oeste,1,formal,teste,3,-6.301981,0.04615881
+Registro a ocorrência: rua sem iluminação desde ontem no bairro Sul.,Sul,1,formal,validacao,3,-6.0421195,0.54647857
+"gente, luz pública piscando desde ontem no bairro Leste.",Leste,1,informal,treino,3,-6.403167,1.2230835
+Gostaria de informar: poste apagado na avenida principal no bairro Leste.,Leste,1,formal,treino,3,-6.171497,0.15767235
+Solicito providências: poste sem luz na avenida principal no bairro Norte.,Norte,1,formal,treino,3,-5.8891463,1.6490026
+"oi, praça escura há alguns dias no bairro Oeste.",Oeste,1,informal,treino,3,-5.0492463,-0.22779268
+Registro a ocorrência: praça escura agora de manhã no bairro Norte.,Norte,1,formal,treino,3,-5.474164,1.4278605
+"gente, rua sem iluminação agora de manhã no bairro Oeste.",Oeste,1,informal,teste,3,-6.26122,0.81649464
+"ei, luz pública piscando agora de manhã no bairro Centro.",Centro,1,informal,treino,3,-5.9659863,1.2808936
+"ei, poste sem luz na avenida principal no bairro Leste.",Leste,1,informal,treino,3,-6.35071,-0.096021734
+"oi, poste apagado há alguns dias no bairro Leste.",Leste,1,informal,treino,3,-6.220889,-0.51411325
+"oi, rua sem iluminação há alguns dias no bairro Sul.",Sul,1,informal,treino,3,-6.2341957,0.16044013
+"ei, rua sem iluminação perto da praça no bairro Oeste.",Oeste,1,informal,treino,3,-6.1079025,0.9376995
+Gostaria de informar: poste apagado agora de manhã no bairro Norte.,Norte,1,formal,treino,3,-6.1915503,0.42902142
+Gostaria de informar: rua sem iluminação perto da praça no bairro Norte.,Norte,1,formal,validacao,3,-5.4611864,-0.4133152
+Solicito providências: poste apagado perto da praça no bairro Centro.,Centro,1,formal,treino,3,-6.045884,0.37103575
+Registro a ocorrência: poste apagado perto da praça no bairro Centro.,Centro,1,formal,treino,3,-6.2736316,0.43051738
+Gostaria de informar: poste apagado perto da praça no bairro Norte.,Norte,1,formal,validacao,3,-6.190628,0.25546363
+"oi, rua sem iluminação nesta semana no bairro Sul.",Sul,1,informal,treino,3,-6.471971,0.5407857
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Centro.,Centro,2,formal,treino,4,-0.5784088,6.1759167
+Solicito providências: sinal de trânsito apagado na avenida principal no bairro Centro.,Centro,2,formal,treino,4,-0.05136531,5.6518593
+"gente, carros em fila na avenida principal no bairro Norte.",Norte,2,informal,treino,4,-0.24725218,5.799291
+Solicito providências: congestionamento na avenida há alguns dias no bairro Centro.,Centro,2,formal,validacao,1,0.53623873,3.990899
+"ei, congestionamento na avenida perto da praça no bairro Norte.",Norte,2,informal,treino,4,-0.28196743,7.042366
+Gostaria de informar: placa de trânsito danificada na avenida principal no bairro Oeste.,Oeste,2,formal,teste,4,0.4787946,5.533734
+"oi, faixa de pedestres bloqueada nesta semana no bairro Norte.",Norte,2,informal,validacao,4,1.2971796,5.4588413
+"oi, congestionamento na avenida agora de manhã no bairro Centro.",Centro,2,informal,treino,4,0.4654544,6.95741
+Registro a ocorrência: carros em fila perto da praça no bairro Sul.,Sul,2,formal,treino,4,-1.2578819,5.9845657
+Gostaria de informar: faixa de pedestres bloqueada desde ontem no bairro Leste.,Leste,2,formal,treino,4,0.658463,5.507661
+Gostaria de informar: faixa de pedestres bloqueada perto da praça no bairro Oeste.,Oeste,2,formal,treino,4,0.71271485,4.918114
+Gostaria de informar: placa de trânsito danificada na avenida principal no bairro Leste.,Leste,2,formal,treino,4,0.51086336,5.5406513
+Solicito providências: carros em fila perto da praça no bairro Sul.,Sul,2,formal,validacao,4,-0.012293182,5.0560575
+Registro a ocorrência: faixa de pedestres bloqueada nesta semana no bairro Centro.,Centro,2,formal,treino,4,0.8417264,5.468628
+Registro a ocorrência: placa de trânsito danificada desde ontem no bairro Centro.,Centro,2,formal,treino,4,-0.0662297,5.9687295
+Registro a ocorrência: congestionamento na avenida agora de manhã no bairro Norte.,Norte,2,formal,treino,4,1.082099,6.4838195
+"oi, sinal de trânsito apagado nesta semana no bairro Centro.",Centro,2,informal,teste,4,0.41360062,6.0073442
+"ei, placa de trânsito danificada nesta semana no bairro Oeste.",Oeste,2,informal,validacao,4,-0.030754967,6.3371487
+"oi, carros em fila há alguns dias no bairro Sul.",Sul,2,informal,treino,4,-0.3972024,5.1787124
+Solicito providências: semáforo quebrado na avenida principal no bairro Norte.,Norte,2,formal,validacao,4,-1.3602167,3.4804559
+"ei, semáforo quebrado há alguns dias no bairro Centro.",Centro,2,informal,treino,4,1.2838666,5.7038198
+Gostaria de informar: sinal de trânsito apagado agora de manhã no bairro Sul.,Sul,2,formal,treino,4,0.7227516,5.388959
+"gente, carros em fila nesta semana no bairro Norte.",Norte,2,informal,treino,4,-0.8023048,5.8706584
+Solicito providências: semáforo quebrado na avenida principal no bairro Centro.,Centro,2,formal,teste,4,-1.5869528,3.291915
+Registro a ocorrência: faixa de pedestres bloqueada há alguns dias no bairro Centro.,Centro,2,formal,validacao,4,1.3814029,5.2232685
+Solicito providências: placa de trânsito danificada nesta semana no bairro Centro.,Centro,2,formal,teste,4,0.38266665,6.116502
+Solicito providências: placa de trânsito danificada há alguns dias no bairro Centro.,Centro,2,formal,treino,4,0.7074637,5.7007966
+"gente, semáforo quebrado na avenida principal no bairro Oeste.",Oeste,2,informal,treino,4,0.7468998,4.6628494
+"gente, faixa de pedestres bloqueada há alguns dias no bairro Sul.",Sul,2,informal,treino,4,1.1480893,5.1171036
+"ei, semáforo quebrado perto da praça no bairro Oeste.",Oeste,2,informal,treino,4,0.37514082,5.785257
+Registro a ocorrência: sinal de trânsito apagado desde ontem no bairro Leste.,Leste,2,formal,treino,4,-0.7093413,5.853182
+"gente, carros em fila agora de manhã no bairro Oeste.",Oeste,2,informal,teste,4,-0.21394125,5.0423956
+"oi, sinal de trânsito apagado perto da praça no bairro Centro.",Centro,2,informal,treino,4,0.37551928,6.094468
+"ei, semáforo quebrado agora de manhã no bairro Leste.",Leste,2,informal,treino,4,1.0739769,5.9388347
+"oi, congestionamento na avenida na avenida principal no bairro Leste.",Leste,2,informal,teste,4,-0.058483783,6.916942
+Gostaria de informar: congestionamento na avenida perto da praça no bairro Sul.,Sul,2,formal,teste,4,0.41804275,6.3763895
+"oi, placa de trânsito danificada há alguns dias no bairro Centro.",Centro,2,informal,validacao,4,1.0443714,5.841284
+Gostaria de informar: sinal de trânsito apagado perto da praça no bairro Oeste.,Oeste,2,formal,treino,4,-0.17142901,5.302346
+Registro a ocorrência: semáforo quebrado agora de manhã no bairro Centro.,Centro,2,formal,validacao,4,1.1555188,5.876169
+Registro a ocorrência: semáforo quebrado agora de manhã no bairro Sul.,Sul,2,formal,treino,4,1.0219873,5.9773946
+Registro a ocorrência: carros em fila nesta semana no bairro Norte.,Norte,2,formal,treino,4,-1.1101347,5.9678392
+"gente, faixa de pedestres bloqueada desde ontem no bairro Norte.",Norte,2,informal,treino,4,0.8948924,5.568221
+"gente, placa de trânsito danificada nesta semana no bairro Sul.",Sul,2,informal,validacao,4,0.031236636,6.3808117
+Registro a ocorrência: semáforo quebrado na avenida principal no bairro Sul.,Sul,2,formal,treino,4,1.5296521,5.9658737
+"ei, semáforo quebrado nesta semana no bairro Oeste.",Oeste,2,informal,teste,4,0.0075711766,5.107712
+"ei, carros em fila há alguns dias no bairro Norte.",Norte,2,informal,validacao,4,-0.3486516,5.896579
+Registro a ocorrência: faixa de pedestres bloqueada agora de manhã no bairro Oeste.,Oeste,2,formal,treino,4,0.4510295,5.103428
+Registro a ocorrência: sinal de trânsito apagado perto da praça no bairro Centro.,Centro,2,formal,treino,4,-0.1598889,5.4750557
+"ei, semáforo quebrado agora de manhã no bairro Oeste.",Oeste,2,informal,teste,4,0.6933515,5.5234623
+"oi, placa de trânsito danificada nesta semana no bairro Sul.",Sul,2,informal,teste,4,0.5699709,6.3533707
+"gente, sinal de trânsito apagado perto da praça no bairro Centro.",Centro,2,informal,treino,4,-0.12579179,6.1564064
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Sul.,Sul,2,formal,treino,4,-0.7863751,6.2701287
+Registro a ocorrência: congestionamento na avenida desde ontem no bairro Oeste.,Oeste,2,formal,treino,4,0.8623861,6.5370812
+"oi, faixa de pedestres bloqueada desde ontem no bairro Leste.",Leste,2,informal,validacao,4,1.202872,5.2881045
+Solicito providências: carros em fila desde ontem no bairro Oeste.,Oeste,2,formal,treino,4,0.1685975,4.560013
+"ei, placa de trânsito danificada há alguns dias no bairro Leste.",Leste,2,informal,treino,4,0.6327272,5.960517
+"oi, congestionamento na avenida na avenida principal no bairro Oeste.",Oeste,2,informal,validacao,4,-0.2568636,6.746265
+"oi, semáforo quebrado há alguns dias no bairro Norte.",Norte,2,informal,validacao,4,0.9728468,5.74856
+"ei, placa de trânsito danificada perto da praça no bairro Norte.",Norte,2,informal,treino,4,-0.15691347,6.4086328
+"gente, faixa de pedestres bloqueada perto da praça no bairro Norte.",Norte,2,informal,teste,4,0.5004456,5.5670066
+"gente, faixa de pedestres bloqueada perto da praça no bairro Leste.",Leste,2,informal,treino,4,0.42766798,5.5386214
+Solicito providências: faixa de pedestres bloqueada há alguns dias no bairro Norte.,Norte,2,formal,treino,4,1.9954362,3.691578
+"gente, faixa de pedestres bloqueada nesta semana no bairro Leste.",Leste,2,informal,treino,4,0.63377666,5.4935117
+"gente, semáforo quebrado nesta semana no bairro Leste.",Leste,2,informal,treino,4,0.6246595,5.7588944
+"gente, placa de trânsito danificada nesta semana no bairro Leste.",Leste,2,informal,validacao,4,-0.1682219,6.3745484
+Registro a ocorrência: placa de trânsito danificada na avenida principal no bairro Sul.,Sul,2,formal,treino,4,0.7319937,5.802434
+Gostaria de informar: placa de trânsito danificada perto da praça no bairro Norte.,Norte,2,formal,teste,4,-0.059792224,5.842333
+Registro a ocorrência: faixa de pedestres bloqueada nesta semana no bairro Sul.,Sul,2,formal,treino,4,0.5696227,5.5799813
+Registro a ocorrência: sinal de trânsito apagado na avenida principal no bairro Oeste.,Oeste,2,formal,treino,4,0.41568324,5.4604177
+Registro a ocorrência: placa de trânsito danificada na avenida principal no bairro Oeste.,Oeste,2,formal,treino,4,0.5358366,5.756983
+"ei, placa de trânsito danificada há alguns dias no bairro Centro.",Centro,2,informal,treino,4,0.7853733,5.9037957
+Gostaria de informar: sinal de trânsito apagado nesta semana no bairro Leste.,Leste,2,formal,treino,4,-0.68610835,5.5905023
+Gostaria de informar: faixa de pedestres bloqueada agora de manhã no bairro Leste.,Leste,2,formal,treino,4,1.032371,5.086067
+Gostaria de informar: congestionamento na avenida agora de manhã no bairro Norte.,Norte,2,formal,treino,4,0.78628755,6.3519487
+Solicito providências: congestionamento na avenida agora de manhã no bairro Norte.,Norte,2,formal,treino,1,0.53388274,4.9274898
+Gostaria de informar: placa de trânsito danificada há alguns dias no bairro Oeste.,Oeste,2,formal,treino,4,0.29139498,5.4782963
+Gostaria de informar: semáforo quebrado nesta semana no bairro Norte.,Norte,2,formal,treino,4,1.4700534,5.4127345
+Solicito providências: placa de trânsito danificada desde ontem no bairro Leste.,Leste,2,formal,treino,4,0.26355132,6.5223336
+Solicito providências: placa de trânsito danificada há alguns dias no bairro Norte.,Norte,2,formal,treino,4,0.7923006,5.6710887
+Gostaria de informar: semáforo quebrado nesta semana no bairro Oeste.,Oeste,2,formal,treino,4,1.2871152,5.3510017
+"oi, placa de trânsito danificada na avenida principal no bairro Leste.",Leste,2,informal,treino,4,0.71904755,6.2456775
+Solicito providências: placa de trânsito danificada agora de manhã no bairro Leste.,Leste,2,formal,treino,4,0.3654866,6.4374137
+Gostaria de informar: congestionamento na avenida na avenida principal no bairro Leste.,Leste,2,formal,treino,4,0.92050683,6.323821
+"oi, sinal de trânsito apagado perto da praça no bairro Norte.",Norte,2,informal,treino,4,0.19050476,6.1351004
+"oi, congestionamento na avenida nesta semana no bairro Oeste.",Oeste,2,informal,treino,4,-1.0402784,6.604429
+"gente, congestionamento na avenida há alguns dias no bairro Sul.",Sul,2,informal,teste,4,-0.23960602,6.737571
+"oi, faixa de pedestres bloqueada na avenida principal no bairro Leste.",Leste,2,informal,treino,4,1.4721938,5.3075814
+"gente, semáforo quebrado desde ontem no bairro Centro.",Centro,2,informal,treino,4,0.9957806,5.915765
+"oi, carros em fila na avenida principal no bairro Centro.",Centro,2,informal,treino,4,-0.36425278,5.473357
+Gostaria de informar: congestionamento na avenida há alguns dias no bairro Norte.,Norte,2,formal,treino,4,0.87398154,6.2835107
+Gostaria de informar: semáforo quebrado perto da praça no bairro Sul.,Sul,2,formal,treino,4,1.1504818,5.735614
+Registro a ocorrência: congestionamento na avenida perto da praça no bairro Leste.,Leste,2,formal,treino,4,0.23056248,6.685674
+"ei, carros em fila nesta semana no bairro Oeste.",Oeste,2,informal,validacao,4,-0.96051514,4.9972267
+Registro a ocorrência: congestionamento na avenida perto da praça no bairro Norte.,Norte,2,formal,treino,4,0.6049507,6.692157
+Solicito providências: sinal de trânsito apagado na avenida principal no bairro Oeste.,Oeste,2,formal,validacao,4,-0.18017153,5.728247
+Registro a ocorrência: faixa de pedestres bloqueada na avenida principal no bairro Norte.,Norte,2,formal,treino,4,1.6980993,5.4373536
+Solicito providências: semáforo quebrado agora de manhã no bairro Centro.,Centro,2,formal,treino,4,-1.1879423,3.7231207
+Gostaria de informar: sinal de trânsito apagado perto da praça no bairro Centro.,Centro,2,formal,treino,4,0.19661435,5.3516273
+Solicito providências: congestionamento na avenida desde ontem no bairro Oeste.,Oeste,2,formal,teste,1,-0.06417368,3.6828437
+"ei, congestionamento na avenida agora de manhã no bairro Centro.",Centro,2,informal,treino,4,0.03590065,6.889376
+Solicito providências: carros em fila desde ontem no bairro Sul.,Sul,2,formal,treino,4,0.3434538,5.018989
+Registro a ocorrência: faixa de pedestres bloqueada agora de manhã no bairro Sul.,Sul,2,formal,treino,4,0.7497218,5.230782
+Solicito providências: carros em fila agora de manhã no bairro Norte.,Norte,2,formal,treino,4,0.5241259,5.203793
+"gente, carros em fila há alguns dias no bairro Sul.",Sul,2,informal,validacao,4,-0.39834052,5.168416
+"oi, placa de trânsito danificada perto da praça no bairro Leste.",Leste,2,informal,treino,4,0.28608775,6.3187366
+"gente, semáforo quebrado perto da praça no bairro Centro.",Centro,2,informal,treino,4,1.0788404,6.098459
+Gostaria de informar: placa de trânsito danificada há alguns dias no bairro Centro.,Centro,2,formal,treino,4,0.57094544,5.477173
+"ei, placa de trânsito danificada na avenida principal no bairro Oeste.",Oeste,2,informal,treino,4,0.23807603,6.364257
+Solicito providências: faixa de pedestres bloqueada nesta semana no bairro Sul.,Sul,2,formal,treino,4,1.3953062,4.3079543
+"oi, congestionamento na avenida perto da praça no bairro Leste.",Leste,2,informal,treino,4,-0.21657471,7.0449843
+"gente, carros em fila nesta semana no bairro Centro.",Centro,2,informal,treino,4,-0.6978738,5.792144
+Gostaria de informar: carros em fila desde ontem no bairro Oeste.,Oeste,2,formal,treino,4,-1.4264768,5.6275826
+Gostaria de informar: placa de trânsito danificada nesta semana no bairro Sul.,Sul,2,formal,treino,4,-0.30748203,5.8595834
+"oi, congestionamento na avenida nesta semana no bairro Sul.",Sul,2,informal,validacao,4,-0.587773,6.848923
+"ei, semáforo quebrado nesta semana no bairro Norte.",Norte,2,informal,treino,4,0.5935627,5.8489676
+Registro a ocorrência: sinal de trânsito apagado há alguns dias no bairro Sul.,Sul,2,formal,validacao,4,0.38121969,5.0523043
+"oi, semáforo quebrado nesta semana no bairro Centro.",Centro,2,informal,validacao,4,0.75883317,5.836141
+"ei, carros em fila desde ontem no bairro Sul.",Sul,2,informal,treino,4,-0.11699983,5.1812153
+Solicito providências: semáforo quebrado agora de manhã no bairro Norte.,Norte,2,formal,treino,4,-0.85173357,3.7595468
+"ei, faixa de pedestres bloqueada há alguns dias no bairro Oeste.",Oeste,2,informal,treino,4,0.9957381,4.691246
+"gente, semáforo quebrado perto da praça no bairro Oeste.",Oeste,2,informal,treino,4,0.4015339,5.7236304
+"gente, placa de trânsito danificada desde ontem no bairro Sul.",Sul,2,informal,teste,4,-0.044933844,6.4605355
+Gostaria de informar: sinal de trânsito apagado nesta semana no bairro Norte.,Norte,2,formal,treino,4,-0.27585432,5.2946095
+Solicito providências: carros em fila há alguns dias no bairro Centro.,Centro,2,formal,teste,4,0.031888463,4.66347
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Oeste.,Oeste,2,formal,treino,4,-0.83884823,6.20105
+"oi, congestionamento na avenida desde ontem no bairro Sul.",Sul,2,informal,treino,4,-0.17264642,6.877812
+"oi, congestionamento na avenida nesta semana no bairro Leste.",Leste,2,informal,teste,4,-0.62483376,6.8312545
+Gostaria de informar: placa de trânsito danificada nesta semana no bairro Norte.,Norte,2,formal,teste,4,-0.21290508,5.547422
+"oi, placa de trânsito danificada na avenida principal no bairro Norte.",Norte,2,informal,treino,4,0.8042757,6.3173656
+Solicito providências: carros em fila desde ontem no bairro Leste.,Leste,2,formal,validacao,4,0.21253856,4.611781
+Gostaria de informar: faixa de pedestres bloqueada desde ontem no bairro Centro.,Centro,2,formal,treino,4,0.96481514,5.205744
+"ei, placa de trânsito danificada desde ontem no bairro Centro.",Centro,2,informal,treino,4,0.051978882,6.406904
+"oi, faixa de pedestres bloqueada na avenida principal no bairro Oeste.",Oeste,2,informal,treino,4,1.406245,4.7667065
+Gostaria de informar: congestionamento na avenida desde ontem no bairro Sul.,Sul,2,formal,treino,4,0.5920806,6.3211946
+Solicito providências: placa de trânsito danificada agora de manhã no bairro Norte.,Norte,2,formal,treino,4,0.9907042,6.084822
+"oi, placa de trânsito danificada perto da praça no bairro Oeste.",Oeste,2,informal,treino,4,0.2655452,6.3648105
+Gostaria de informar: sinal de trânsito apagado nesta semana no bairro Oeste.,Oeste,2,formal,treino,4,-0.52801067,5.3695197
+"gente, placa de trânsito danificada perto da praça no bairro Norte.",Norte,2,informal,treino,4,-0.22989713,6.382663
+Solicito providências: congestionamento na avenida na avenida principal no bairro Leste.,Leste,2,formal,teste,1,0.4294862,4.23156
+"oi, placa de trânsito danificada agora de manhã no bairro Centro.",Centro,2,informal,validacao,4,0.6714921,6.1870613
+Gostaria de informar: carros em fila nesta semana no bairro Sul.,Sul,2,formal,treino,4,-1.2969327,5.6220303
+"gente, faixa de pedestres bloqueada na avenida principal no bairro Sul.",Sul,2,informal,treino,4,1.2740799,5.3808575
+"gente, carros em fila perto da praça no bairro Oeste.",Oeste,2,informal,treino,4,-0.58013535,5.36792
+Registro a ocorrência: sinal de trânsito apagado agora de manhã no bairro Norte.,Norte,2,formal,validacao,4,0.4781345,5.546158
+Gostaria de informar: congestionamento na avenida nesta semana no bairro Norte.,Norte,2,formal,treino,4,0.51997846,6.3167267
+Registro a ocorrência: congestionamento na avenida nesta semana no bairro Sul.,Sul,2,formal,treino,4,0.7220777,6.544849
+Solicito providências: faixa de pedestres bloqueada há alguns dias no bairro Centro.,Centro,2,formal,teste,4,1.9326301,3.7877457
+"ei, carros em fila nesta semana no bairro Centro.",Centro,2,informal,treino,4,-0.7517837,5.801701
+Gostaria de informar: carros em fila perto da praça no bairro Oeste.,Oeste,2,formal,teste,4,-1.4454117,5.708851
+"gente, congestionamento na avenida perto da praça no bairro Leste.",Leste,2,informal,treino,4,-0.44503954,7.009643
+"gente, congestionamento na avenida desde ontem no bairro Oeste.",Oeste,2,informal,treino,4,-0.75991493,6.6280804
+"gente, semáforo quebrado na avenida principal no bairro Leste.",Leste,2,informal,treino,4,1.4045514,5.6685233
+Registro a ocorrência: semáforo quebrado na avenida principal no bairro Oeste.,Oeste,2,formal,teste,4,1.4730607,5.9015646
+"gente, semáforo quebrado desde ontem no bairro Sul.",Sul,2,informal,treino,4,0.26827085,5.623635
+"gente, placa de trânsito danificada desde ontem no bairro Oeste.",Oeste,2,informal,treino,4,-0.18999004,6.418148
+Solicito providências: carros em fila na avenida principal no bairro Centro.,Centro,2,formal,teste,4,0.53291845,5.079277
+"ei, carros em fila há alguns dias no bairro Centro.",Centro,2,informal,treino,4,-0.43683466,5.654201
+"gente, placa de trânsito danificada na avenida principal no bairro Oeste.",Oeste,2,informal,teste,4,0.1344791,6.381673
+Registro a ocorrência: congestionamento na avenida desde ontem no bairro Sul.,Sul,2,formal,validacao,4,1.0787945,6.524674
+"gente, semáforo quebrado há alguns dias no bairro Sul.",Sul,2,informal,treino,4,0.7831095,4.7659655
+Solicito providências: placa de trânsito danificada na avenida principal no bairro Sul.,Sul,2,formal,teste,4,0.9577708,6.0867476
+Registro a ocorrência: sinal de trânsito apagado agora de manhã no bairro Centro.,Centro,2,formal,treino,4,0.50561064,5.3725533
+Gostaria de informar: faixa de pedestres bloqueada na avenida principal no bairro Sul.,Sul,2,formal,treino,4,1.8172542,5.1814594
+"gente, placa de trânsito danificada na avenida principal no bairro Leste.",Leste,2,informal,treino,4,0.19339938,6.338132
+Solicito providências: sinal de trânsito apagado desde ontem no bairro Norte.,Norte,2,formal,validacao,4,-0.8427845,6.2786293
+"ei, falta de médico desde ontem no bairro Oeste.",Oeste,3,informal,treino,0,0.34150216,-4.0253816
+"ei, falta de médico na avenida principal no bairro Norte.",Norte,3,informal,treino,0,0.45539048,-3.4417078
+Gostaria de informar: remédio em falta agora de manhã no bairro Centro.,Centro,3,formal,treino,0,-0.32138574,-5.060168
+Gostaria de informar: consulta atrasada desde ontem no bairro Sul.,Sul,3,formal,treino,0,-0.27820638,-4.565261
+"gente, posto de saúde sem atendimento perto da praça no bairro Leste.",Leste,3,informal,treino,0,-0.42204338,-4.88223
+Gostaria de informar: posto de saúde sem atendimento nesta semana no bairro Leste.,Leste,3,formal,treino,0,-0.8061914,-5.3538566
+"oi, remédio em falta nesta semana no bairro Oeste.",Oeste,3,informal,treino,0,-0.73202556,-4.700541
+"gente, falta de médico nesta semana no bairro Centro.",Centro,3,informal,teste,0,0.24417639,-3.588321
+Registro a ocorrência: vacina indisponível há alguns dias no bairro Centro.,Centro,3,formal,treino,0,0.9231806,-5.275152
+Gostaria de informar: consulta atrasada na avenida principal no bairro Sul.,Sul,3,formal,treino,0,-0.58453727,-4.426123
+Gostaria de informar: vacina indisponível na avenida principal no bairro Norte.,Norte,3,formal,treino,0,0.43383062,-4.582066
+"gente, vacina indisponível nesta semana no bairro Oeste.",Oeste,3,informal,teste,0,-1.1146657,-5.4892516
+Solicito providências: fila na unidade de saúde há alguns dias no bairro Centro.,Centro,3,formal,teste,0,-0.046068817,-4.3208246
+Gostaria de informar: remédio em falta na avenida principal no bairro Sul.,Sul,3,formal,treino,0,-0.19313367,-5.268937
+Registro a ocorrência: falta de médico agora de manhã no bairro Leste.,Leste,3,formal,treino,0,0.121954836,-3.2734716
+"gente, remédio em falta desde ontem no bairro Norte.",Norte,3,informal,treino,0,-0.29761747,-4.4460897
+"ei, consulta atrasada na avenida principal no bairro Norte.",Norte,3,informal,teste,0,0.22620282,-4.901377
+Solicito providências: posto de saúde sem atendimento na avenida principal no bairro Centro.,Centro,3,formal,treino,0,0.9818737,-3.0185246
+Gostaria de informar: consulta atrasada desde ontem no bairro Oeste.,Oeste,3,formal,treino,0,-0.41370896,-4.6030684
+"ei, vacina indisponível nesta semana no bairro Oeste.",Oeste,3,informal,treino,0,-1.0936973,-5.521958
+Solicito providências: remédio em falta há alguns dias no bairro Leste.,Leste,3,formal,validacao,0,0.550924,-5.1950674
+Registro a ocorrência: falta de médico há alguns dias no bairro Oeste.,Oeste,3,formal,treino,0,-0.38133132,-4.010723
+Registro a ocorrência: falta de médico há alguns dias no bairro Sul.,Sul,3,formal,teste,0,-0.09844489,-3.8983757
+"oi, remédio em falta perto da praça no bairro Centro.",Centro,3,informal,treino,0,-0.27149397,-4.57713
+"ei, posto de saúde sem atendimento agora de manhã no bairro Sul.",Sul,3,informal,treino,0,0.37946182,-4.419939
+Gostaria de informar: remédio em falta desde ontem no bairro Oeste.,Oeste,3,formal,treino,0,-0.8972294,-5.2532167
+"gente, falta de médico nesta semana no bairro Oeste.",Oeste,3,informal,treino,0,-0.17856483,-3.9074886
+"oi, remédio em falta na avenida principal no bairro Sul.",Sul,3,informal,treino,0,-0.30607373,-4.5916424
+"gente, consulta atrasada nesta semana no bairro Sul.",Sul,3,informal,validacao,0,-1.1154257,-4.864382
+"oi, fila na unidade de saúde nesta semana no bairro Sul.",Sul,3,informal,validacao,0,0.26082325,-5.416209
+Solicito providências: posto de saúde sem atendimento perto da praça no bairro Centro.,Centro,3,formal,treino,0,1.2646583,-3.1046677
+"ei, consulta atrasada nesta semana no bairro Centro.",Centro,3,informal,treino,0,-0.5711496,-5.087694
+"gente, remédio em falta desde ontem no bairro Centro.",Centro,3,informal,teste,0,-0.1115414,-4.669341
+Registro a ocorrência: posto de saúde sem atendimento há alguns dias no bairro Centro.,Centro,3,formal,treino,0,-0.39160398,-4.9908233
+"oi, consulta atrasada nesta semana no bairro Norte.",Norte,3,informal,validacao,0,-0.77769977,-4.644453
+"ei, remédio em falta na avenida principal no bairro Sul.",Sul,3,informal,validacao,0,-0.26505962,-4.4472437
+Solicito providências: vacina indisponível nesta semana no bairro Centro.,Centro,3,formal,validacao,0,-0.8423344,-4.353098
+"oi, posto de saúde sem atendimento há alguns dias no bairro Centro.",Centro,3,informal,treino,0,0.24759318,-4.7778172
+"ei, fila na unidade de saúde há alguns dias no bairro Centro.",Centro,3,informal,treino,0,0.47307807,-5.4560394
+"ei, vacina indisponível há alguns dias no bairro Sul.",Sul,3,informal,treino,0,-0.24491233,-5.796742
+"gente, remédio em falta agora de manhã no bairro Sul.",Sul,3,informal,treino,0,0.07466498,-4.3669086
+Solicito providências: fila na unidade de saúde nesta semana no bairro Centro.,Centro,3,formal,treino,0,0.12444787,-4.580493
+"ei, remédio em falta nesta semana no bairro Sul.",Sul,3,informal,validacao,0,-0.49952352,-4.5804396
+"gente, posto de saúde sem atendimento nesta semana no bairro Norte.",Norte,3,informal,teste,0,-0.3300245,-4.460651
+"oi, falta de médico agora de manhã no bairro Centro.",Centro,3,informal,treino,0,0.3649961,-3.4710577
+"gente, posto de saúde sem atendimento perto da praça no bairro Centro.",Centro,3,informal,teste,0,0.13112509,-4.6723223
+"ei, consulta atrasada há alguns dias no bairro Norte.",Norte,3,informal,treino,0,0.02837077,-4.997884
+"oi, consulta atrasada perto da praça no bairro Leste.",Leste,3,informal,treino,0,-0.25500256,-4.8774114
+"gente, fila na unidade de saúde agora de manhã no bairro Centro.",Centro,3,informal,treino,0,0.8775246,-4.578883
+"gente, remédio em falta há alguns dias no bairro Centro.",Centro,3,informal,treino,0,-0.17772122,-4.964364
+Gostaria de informar: fila na unidade de saúde nesta semana no bairro Oeste.,Oeste,3,formal,treino,0,-0.21410783,-2.9056194
+Solicito providências: remédio em falta perto da praça no bairro Oeste.,Oeste,3,formal,treino,0,0.65841985,-4.26147
+Registro a ocorrência: falta de médico agora de manhã no bairro Sul.,Sul,3,formal,treino,0,0.30398282,-3.1894646
+Registro a ocorrência: vacina indisponível desde ontem no bairro Leste.,Leste,3,formal,treino,0,1.3061988,-5.0068603
+Solicito providências: remédio em falta nesta semana no bairro Sul.,Sul,3,formal,teste,0,0.664891,-4.5868797
+Registro a ocorrência: consulta atrasada perto da praça no bairro Leste.,Leste,3,formal,treino,0,-0.5804981,-4.724645
+"ei, consulta atrasada nesta semana no bairro Leste.",Leste,3,informal,treino,0,-0.7240492,-5.0991454
+"ei, falta de médico perto da praça no bairro Sul.",Sul,3,informal,teste,0,0.022258462,-4.0493608
+Gostaria de informar: fila na unidade de saúde agora de manhã no bairro Leste.,Leste,3,formal,treino,0,-0.67595994,-3.0685124
+"ei, remédio em falta perto da praça no bairro Leste.",Leste,3,informal,treino,0,-0.47365034,-4.5676527
+"gente, fila na unidade de saúde perto da praça no bairro Norte.",Norte,3,informal,treino,0,0.48634616,-5.05689
+"ei, posto de saúde sem atendimento nesta semana no bairro Norte.",Norte,3,informal,validacao,0,-0.26179656,-4.4738584
+"gente, falta de médico perto da praça no bairro Sul.",Sul,3,informal,treino,0,0.16771123,-4.045203
+Solicito providências: fila na unidade de saúde nesta semana no bairro Norte.,Norte,3,formal,treino,0,0.051714465,-4.664193
+Solicito providências: consulta atrasada na avenida principal no bairro Leste.,Leste,3,formal,teste,0,-1.2723074,-5.1492596
+Solicito providências: vacina indisponível desde ontem no bairro Leste.,Leste,3,formal,treino,0,-0.543178,-4.333033
+"oi, posto de saúde sem atendimento há alguns dias no bairro Oeste.",Oeste,3,informal,validacao,0,-0.21488458,-4.962926
+Gostaria de informar: falta de médico há alguns dias no bairro Norte.,Norte,3,formal,treino,0,-0.19730558,-4.1267133
+"oi, consulta atrasada perto da praça no bairro Oeste.",Oeste,3,informal,treino,0,-0.6276985,-4.6112037
+Gostaria de informar: consulta atrasada perto da praça no bairro Oeste.,Oeste,3,formal,treino,0,-0.65798277,-4.6340904
+"gente, posto de saúde sem atendimento há alguns dias no bairro Sul.",Sul,3,informal,treino,0,0.1877013,-4.864561
+Solicito providências: fila na unidade de saúde perto da praça no bairro Norte.,Norte,3,formal,treino,0,-0.13694605,-4.2042947
+"oi, consulta atrasada desde ontem no bairro Sul.",Sul,3,informal,treino,0,-0.52827394,-4.731203
+Solicito providências: consulta atrasada nesta semana no bairro Leste.,Leste,3,formal,validacao,0,-1.7498797,-4.9634366
+"oi, falta de médico nesta semana no bairro Sul.",Sul,3,informal,teste,0,-0.2412822,-3.838917
+Solicito providências: falta de médico nesta semana no bairro Norte.,Norte,3,formal,treino,0,0.23226087,-3.0411217
+Solicito providências: consulta atrasada na avenida principal no bairro Norte.,Norte,3,formal,treino,0,-0.6874807,-4.6979976
+Solicito providências: falta de médico há alguns dias no bairro Leste.,Leste,3,formal,treino,0,0.0581598,-4.116335
+Gostaria de informar: posto de saúde sem atendimento perto da praça no bairro Norte.,Norte,3,formal,treino,0,-0.5630312,-4.8843784
+"ei, fila na unidade de saúde há alguns dias no bairro Norte.",Norte,3,informal,treino,0,0.5423225,-5.394313
+"ei, posto de saúde sem atendimento nesta semana no bairro Sul.",Sul,3,informal,validacao,0,-0.37705842,-4.9412923
+"oi, vacina indisponível na avenida principal no bairro Sul.",Sul,3,informal,treino,0,-0.40759322,-5.9140487
+"gente, fila na unidade de saúde nesta semana no bairro Leste.",Leste,3,informal,treino,0,0.20273635,-5.2336783
+"gente, remédio em falta perto da praça no bairro Oeste.",Oeste,3,informal,teste,0,-0.6023231,-4.5942693
+Solicito providências: consulta atrasada perto da praça no bairro Norte.,Norte,3,formal,treino,0,-0.82237047,-4.4945707
+"gente, fila na unidade de saúde nesta semana no bairro Centro.",Centro,3,informal,treino,0,0.45992368,-5.088589
+Gostaria de informar: fila na unidade de saúde perto da praça no bairro Sul.,Sul,3,formal,treino,0,-0.30239856,-2.9550948
+"ei, remédio em falta desde ontem no bairro Sul.",Sul,3,informal,treino,0,-0.05203048,-4.6856027
+Registro a ocorrência: falta de médico desde ontem no bairro Leste.,Leste,3,formal,validacao,0,-0.1740607,-3.505287
+"ei, remédio em falta na avenida principal no bairro Oeste.",Oeste,3,informal,validacao,0,-0.4231098,-4.520246
+"oi, posto de saúde sem atendimento desde ontem no bairro Centro.",Centro,3,informal,treino,0,-0.20783038,-4.7541637
+"ei, falta de médico agora de manhã no bairro Sul.",Sul,3,informal,treino,0,0.14634947,-3.548868
+"gente, fila na unidade de saúde na avenida principal no bairro Leste.",Leste,3,informal,validacao,0,0.2591393,-5.166428
+"oi, falta de médico há alguns dias no bairro Sul.",Sul,3,informal,treino,0,0.2194746,-4.170647
+Solicito providências: consulta atrasada agora de manhã no bairro Norte.,Norte,3,formal,teste,0,-0.840672,-4.3503594
+"oi, fila na unidade de saúde na avenida principal no bairro Oeste.",Oeste,3,informal,validacao,0,0.1700727,-5.440139
+"oi, consulta atrasada perto da praça no bairro Centro.",Centro,3,informal,treino,0,-0.14547724,-4.8765063
+Registro a ocorrência: consulta atrasada há alguns dias no bairro Centro.,Centro,3,formal,treino,0,-0.2950083,-4.6241927
+"oi, consulta atrasada há alguns dias no bairro Oeste.",Oeste,3,informal,validacao,0,-0.49870926,-5.089052
+"gente, consulta atrasada há alguns dias no bairro Leste.",Leste,3,informal,treino,0,-0.15601872,-5.1658435
+Registro a ocorrência: fila na unidade de saúde agora de manhã no bairro Oeste.,Oeste,3,formal,teste,0,0.004712669,-2.4484577
+Registro a ocorrência: fila na unidade de saúde nesta semana no bairro Norte.,Norte,3,formal,treino,0,0.25578976,-2.3490522
+Registro a ocorrência: consulta atrasada agora de manhã no bairro Leste.,Leste,3,formal,treino,0,-0.59981763,-4.1982627
+"ei, fila na unidade de saúde na avenida principal no bairro Leste.",Leste,3,informal,treino,0,-0.05960654,-5.400913
+Solicito providências: consulta atrasada agora de manhã no bairro Oeste.,Oeste,3,formal,teste,0,-1.4442608,-4.665199
+Registro a ocorrência: remédio em falta desde ontem no bairro Sul.,Sul,3,formal,treino,0,-0.48553616,-5.220015
+Gostaria de informar: remédio em falta perto da praça no bairro Norte.,Norte,3,formal,treino,0,-0.33472094,-5.4172807
+"oi, posto de saúde sem atendimento nesta semana no bairro Oeste.",Oeste,3,informal,treino,0,-0.47494084,-5.07215
+"gente, posto de saúde sem atendimento há alguns dias no bairro Norte.",Norte,3,informal,treino,0,0.340012,-4.6985235
+Gostaria de informar: falta de médico nesta semana no bairro Centro.,Centro,3,formal,treino,0,-0.14192013,-3.4495964
+Registro a ocorrência: consulta atrasada agora de manhã no bairro Sul.,Sul,3,formal,treino,0,-0.7113945,-4.053063
+"oi, consulta atrasada na avenida principal no bairro Leste.",Leste,3,informal,treino,0,0.29385614,-5.308225
+Gostaria de informar: vacina indisponível há alguns dias no bairro Centro.,Centro,3,formal,validacao,0,0.1331879,-5.4467874
+Registro a ocorrência: falta de médico perto da praça no bairro Oeste.,Oeste,3,formal,validacao,0,-0.5604154,-3.674742
+"oi, remédio em falta nesta semana no bairro Centro.",Centro,3,informal,validacao,0,-0.40417197,-4.6989965
+Solicito providências: falta de médico há alguns dias no bairro Sul.,Sul,3,formal,treino,0,0.02723557,-4.219295
+Gostaria de informar: remédio em falta perto da praça no bairro Leste.,Leste,3,formal,treino,0,-0.7371638,-5.4322157
+Solicito providências: posto de saúde sem atendimento na avenida principal no bairro Norte.,Norte,3,formal,treino,0,0.95560926,-2.984672
+"oi, fila na unidade de saúde desde ontem no bairro Oeste.",Oeste,3,informal,treino,0,0.16650605,-5.2466364
+Gostaria de informar: consulta atrasada nesta semana no bairro Centro.,Centro,3,formal,validacao,0,-0.29728,-4.6868687
+Gostaria de informar: falta de médico na avenida principal no bairro Leste.,Leste,3,formal,treino,0,-0.12094045,-3.6747375
+"ei, falta de médico desde ontem no bairro Leste.",Leste,3,informal,treino,0,0.53174174,-3.9387367
+"ei, posto de saúde sem atendimento na avenida principal no bairro Norte.",Norte,3,informal,treino,0,0.63941216,-4.414212
+Gostaria de informar: posto de saúde sem atendimento agora de manhã no bairro Sul.,Sul,3,formal,validacao,0,-0.6892345,-5.022897
+"oi, posto de saúde sem atendimento perto da praça no bairro Leste.",Leste,3,informal,treino,0,-0.4769464,-4.9070983
+"ei, posto de saúde sem atendimento na avenida principal no bairro Centro.",Centro,3,informal,treino,0,0.62089485,-4.595371
+Solicito providências: remédio em falta agora de manhã no bairro Sul.,Sul,3,formal,teste,0,0.95658314,-4.0427856
+"ei, posto de saúde sem atendimento desde ontem no bairro Oeste.",Oeste,3,informal,treino,0,-0.27076605,-5.0478897
+"gente, falta de médico desde ontem no bairro Leste.",Leste,3,informal,treino,0,0.56184775,-3.9468954
+Gostaria de informar: falta de médico perto da praça no bairro Oeste.,Oeste,3,formal,teste,0,-0.62264407,-3.8196363
+"ei, vacina indisponível nesta semana no bairro Sul.",Sul,3,informal,treino,0,-0.97183883,-5.527776
+"ei, remédio em falta perto da praça no bairro Oeste.",Oeste,3,informal,teste,0,-0.40281567,-4.551869
+"oi, consulta atrasada perto da praça no bairro Norte.",Norte,3,informal,treino,0,-0.20122619,-4.5064993
+Solicito providências: remédio em falta perto da praça no bairro Leste.,Leste,3,formal,treino,0,0.640565,-4.33626
+"ei, posto de saúde sem atendimento nesta semana no bairro Oeste.",Oeste,3,informal,validacao,0,-0.37762567,-5.1064806
+Gostaria de informar: vacina indisponível nesta semana no bairro Norte.,Norte,3,formal,treino,0,0.61130786,-5.0824656
+"oi, remédio em falta há alguns dias no bairro Sul.",Sul,3,informal,treino,0,-0.06874759,-5.063003
+"gente, vacina indisponível agora de manhã no bairro Sul.",Sul,3,informal,treino,0,-0.49155113,-4.3614225
+Registro a ocorrência: remédio em falta há alguns dias no bairro Oeste.,Oeste,3,formal,treino,0,-0.40567076,-5.5174637
+"gente, falta de médico há alguns dias no bairro Norte.",Norte,3,informal,teste,0,0.6039104,-4.0069256
+Registro a ocorrência: vacina indisponível perto da praça no bairro Leste.,Leste,3,formal,teste,0,0.76182336,-5.066327
+Solicito providências: fila na unidade de saúde na avenida principal no bairro Oeste.,Oeste,3,formal,treino,0,-0.35136923,-4.129253
+Gostaria de informar: vacina indisponível nesta semana no bairro Leste.,Leste,3,formal,treino,0,0.30368122,-5.5377216
+"oi, remédio em falta nesta semana no bairro Sul.",Sul,3,informal,treino,0,-0.5637955,-4.6651793
+"gente, falta de médico na avenida principal no bairro Leste.",Leste,3,informal,teste,0,0.26191145,-3.7235045
+"gente, vacina indisponível perto da praça no bairro Norte.",Norte,3,informal,treino,0,-0.61882925,-5.1488514
+Gostaria de informar: remédio em falta perto da praça no bairro Centro.,Centro,3,formal,treino,0,-0.53251034,-5.41527
+"ei, fila na unidade de saúde na avenida principal no bairro Centro.",Centro,3,informal,treino,0,0.33010033,-5.3008037
+Solicito providências: fila na unidade de saúde nesta semana no bairro Sul.,Sul,3,formal,treino,0,-0.22250551,-4.6437435
+"oi, falta de médico desde ontem no bairro Centro.",Centro,3,informal,treino,0,0.74554,-3.6752658
+"oi, consulta atrasada nesta semana no bairro Oeste.",Oeste,3,informal,validacao,0,-1.1772118,-4.809284
+Registro a ocorrência: remédio em falta na avenida principal no bairro Oeste.,Oeste,3,formal,validacao,0,-0.14269088,-5.2981887
+Solicito providências: consulta atrasada há alguns dias no bairro Oeste.,Oeste,3,formal,treino,0,-1.285787,-5.242904
+Solicito providências: posto de saúde sem atendimento desde ontem no bairro Norte.,Norte,3,formal,treino,0,0.5946615,-3.4186058
+Registro a ocorrência: posto de saúde sem atendimento desde ontem no bairro Norte.,Norte,3,formal,treino,0,-0.29089135,-5.0998173
+Gostaria de informar: posto de saúde sem atendimento perto da praça no bairro Centro.,Centro,3,formal,treino,0,-0.52837735,-4.9817452
+"ei, posto de saúde sem atendimento desde ontem no bairro Leste.",Leste,3,informal,treino,0,-0.27954766,-5.0528493
+Solicito providências: remédio em falta agora de manhã no bairro Leste.,Leste,3,formal,treino,0,0.843799,-4.2285147
+Registro a ocorrência: fila na unidade de saúde perto da praça no bairro Centro.,Centro,3,formal,teste,0,0.13254419,-2.390179
+Registro a ocorrência: posto de saúde sem atendimento há alguns dias no bairro Norte.,Norte,3,formal,validacao,0,-0.32283023,-4.954513
+"ei, remédio em falta desde ontem no bairro Leste.",Leste,3,informal,treino,0,-0.17942882,-4.697069
+"oi, falta de médico perto da praça no bairro Oeste.",Oeste,3,informal,treino,0,-0.058685683,-4.1543756
+Gostaria de informar: consulta atrasada na avenida principal no bairro Norte.,Norte,3,formal,teste,0,-0.4093787,-4.052078
+Gostaria de informar: remédio em falta há alguns dias no bairro Centro.,Centro,3,formal,teste,0,-0.46995217,-5.443625
+Solicito providências: vacina indisponível agora de manhã no bairro Norte.,Norte,3,formal,treino,0,0.7663763,-3.1836286
+"gente, buraco no asfalto na avenida principal no bairro Sul.",Sul,4,informal,validacao,2,6.1817055,0.25776857
+Gostaria de informar: ponte precisando de reparo perto da praça no bairro Centro.,Centro,4,formal,treino,2,4.7052026,-0.66960007
+"oi, pavimento danificado perto da praça no bairro Sul.",Sul,4,informal,validacao,2,6.1534696,-1.4872539
+Gostaria de informar: obra abandonada desde ontem no bairro Sul.,Sul,4,formal,treino,2,5.439873,1.1880642
+Gostaria de informar: calçada quebrada perto da praça no bairro Oeste.,Oeste,4,formal,teste,2,4.983308,1.8776672
+"ei, calçada quebrada perto da praça no bairro Leste.",Leste,4,informal,treino,2,5.498737,1.2442777
+"ei, buraco no asfalto na avenida principal no bairro Sul.",Sul,4,informal,treino,2,5.8172774,0.1928305
+"oi, obra abandonada agora de manhã no bairro Sul.",Sul,4,informal,teste,2,5.7901506,1.5046928
+"gente, cratera na via na avenida principal no bairro Leste.",Leste,4,informal,treino,2,4.7041497,-0.015913846
+"ei, pavimento danificado perto da praça no bairro Sul.",Sul,4,informal,teste,2,6.0549273,-1.5652797
+Gostaria de informar: obra abandonada perto da praça no bairro Centro.,Centro,4,formal,teste,2,4.5434427,0.9716089
+"gente, cratera na via nesta semana no bairro Sul.",Sul,4,informal,validacao,2,5.0453606,-0.09249416
+Registro a ocorrência: cratera na via agora de manhã no bairro Sul.,Sul,4,formal,treino,2,5.102153,1.3559443
+"gente, calçada quebrada há alguns dias no bairro Sul.",Sul,4,informal,validacao,2,5.4113703,-0.40414888
+Solicito providências: pavimento danificado agora de manhã no bairro Centro.,Centro,4,formal,treino,2,5.6811824,-1.4431763
+Gostaria de informar: ponte precisando de reparo perto da praça no bairro Sul.,Sul,4,formal,teste,2,4.760905,-0.691902
+Gostaria de informar: calçada quebrada na avenida principal no bairro Leste.,Leste,4,formal,treino,2,5.659978,2.1384187
+Registro a ocorrência: cratera na via há alguns dias no bairro Centro.,Centro,4,formal,teste,2,5.153192,0.6394268
+"oi, calçada quebrada nesta semana no bairro Sul.",Sul,4,informal,treino,2,5.300274,0.7222051
+Solicito providências: obra abandonada perto da praça no bairro Leste.,Leste,4,formal,treino,2,5.7251716,1.1658969
+Registro a ocorrência: calçada quebrada na avenida principal no bairro Centro.,Centro,4,formal,treino,2,5.740085,2.3447447
+Gostaria de informar: ponte precisando de reparo na avenida principal no bairro Sul.,Sul,4,formal,treino,2,5.4805217,0.047050178
+"oi, ponte precisando de reparo perto da praça no bairro Norte.",Norte,4,informal,treino,2,5.1702657,0.6937749
+Registro a ocorrência: calçada quebrada há alguns dias no bairro Norte.,Norte,4,formal,treino,2,5.5608273,1.8317024
+"ei, ponte precisando de reparo desde ontem no bairro Leste.",Leste,4,informal,treino,2,5.110341,0.43789363
+Gostaria de informar: pavimento danificado agora de manhã no bairro Oeste.,Oeste,4,formal,teste,2,5.3467245,-0.90690625
+"ei, obra abandonada há alguns dias no bairro Leste.",Leste,4,informal,treino,2,5.9518027,0.17892665
+Registro a ocorrência: pavimento danificado perto da praça no bairro Norte.,Norte,4,formal,teste,2,4.9863086,-0.33184585
+Gostaria de informar: cratera na via há alguns dias no bairro Norte.,Norte,4,formal,treino,2,4.8535757,0.13947105
+Registro a ocorrência: cratera na via na avenida principal no bairro Oeste.,Oeste,4,formal,teste,2,5.1544676,1.2268851
+"oi, cratera na via desde ontem no bairro Sul.",Sul,4,informal,treino,2,5.2520127,-0.4420795
+"oi, pavimento danificado agora de manhã no bairro Norte.",Norte,4,informal,treino,2,5.864497,-1.7340537
+"gente, pavimento danificado nesta semana no bairro Centro.",Centro,4,informal,validacao,2,5.714205,-1.5960884
+"ei, ponte precisando de reparo nesta semana no bairro Sul.",Sul,4,informal,treino,2,5.262381,0.458797
+Solicito providências: pavimento danificado nesta semana no bairro Sul.,Sul,4,formal,teste,2,5.309442,-2.1864645
+"ei, cratera na via nesta semana no bairro Centro.",Centro,4,informal,treino,2,4.8958063,0.07602667
+Registro a ocorrência: buraco no asfalto na avenida principal no bairro Centro.,Centro,4,formal,treino,2,6.2002134,0.6714538
+Registro a ocorrência: buraco no asfalto há alguns dias no bairro Sul.,Sul,4,formal,treino,2,6.158809,0.08930281
+Gostaria de informar: calçada quebrada na avenida principal no bairro Centro.,Centro,4,formal,treino,2,5.5926967,2.0625396
+"oi, buraco no asfalto desde ontem no bairro Norte.",Norte,4,informal,treino,2,5.794745,-0.08083419
+"oi, ponte precisando de reparo desde ontem no bairro Oeste.",Oeste,4,informal,validacao,2,5.2349367,0.34792522
+Gostaria de informar: buraco no asfalto agora de manhã no bairro Oeste.,Oeste,4,formal,treino,2,6.134468,0.78690314
+Gostaria de informar: ponte precisando de reparo nesta semana no bairro Norte.,Norte,4,formal,treino,2,5.103879,-0.5674259
+Gostaria de informar: ponte precisando de reparo na avenida principal no bairro Centro.,Centro,4,formal,treino,2,5.4368668,0.06756547
+Registro a ocorrência: pavimento danificado desde ontem no bairro Oeste.,Oeste,4,formal,treino,2,5.633884,-0.61387515
+Gostaria de informar: ponte precisando de reparo desde ontem no bairro Oeste.,Oeste,4,formal,teste,2,4.609873,-0.8835521
+Registro a ocorrência: pavimento danificado na avenida principal no bairro Leste.,Leste,4,formal,teste,2,5.461936,-0.3054924
+Solicito providências: pavimento danificado na avenida principal no bairro Oeste.,Oeste,4,formal,treino,2,5.35665,-2.0443542
+"ei, obra abandonada há alguns dias no bairro Sul.",Sul,4,informal,validacao,2,5.981133,0.30758455
+Gostaria de informar: buraco no asfalto nesta semana no bairro Leste.,Leste,4,formal,treino,2,6.278548,0.37035447
+Solicito providências: buraco no asfalto nesta semana no bairro Leste.,Leste,4,formal,treino,2,5.49695,-0.87110376
+"gente, calçada quebrada agora de manhã no bairro Sul.",Sul,4,informal,treino,2,5.898131,1.7673177
+"oi, ponte precisando de reparo perto da praça no bairro Leste.",Leste,4,informal,treino,2,5.0419416,0.46754354
+Gostaria de informar: cratera na via agora de manhã no bairro Centro.,Centro,4,formal,teste,2,4.850254,0.9449755
+"oi, calçada quebrada desde ontem no bairro Leste.",Leste,4,informal,treino,2,6.108519,1.0799862
+Gostaria de informar: pavimento danificado desde ontem no bairro Oeste.,Oeste,4,formal,validacao,2,5.895854,-0.9462263
+Solicito providências: calçada quebrada perto da praça no bairro Sul.,Sul,4,formal,treino,2,5.7157364,1.9055135
+"oi, buraco no asfalto na avenida principal no bairro Oeste.",Oeste,4,informal,treino,2,5.647613,-0.13561872
+"oi, pavimento danificado na avenida principal no bairro Sul.",Sul,4,informal,treino,2,5.9247265,-2.0318148
+"oi, cratera na via na avenida principal no bairro Leste.",Leste,4,informal,teste,2,4.635762,-0.31892785
+"gente, calçada quebrada perto da praça no bairro Norte.",Norte,4,informal,treino,2,5.4569387,1.6055081
+Solicito providências: cratera na via agora de manhã no bairro Centro.,Centro,4,formal,treino,2,4.344464,0.31752908
+"gente, obra abandonada agora de manhã no bairro Oeste.",Oeste,4,informal,teste,2,5.1379547,1.1141136
+"gente, buraco no asfalto perto da praça no bairro Sul.",Sul,4,informal,treino,2,5.76207,0.5967506
+Registro a ocorrência: ponte precisando de reparo há alguns dias no bairro Leste.,Leste,4,formal,validacao,2,5.3499784,-0.28249916
+"ei, obra abandonada agora de manhã no bairro Oeste.",Oeste,4,informal,treino,2,5.199535,1.2430282
+Registro a ocorrência: cratera na via desde ontem no bairro Sul.,Sul,4,formal,treino,2,5.1420817,1.2945491
+Registro a ocorrência: obra abandonada há alguns dias no bairro Leste.,Leste,4,formal,treino,2,5.714589,1.6078762
+Gostaria de informar: ponte precisando de reparo agora de manhã no bairro Norte.,Norte,4,formal,treino,2,5.2403445,0.13834
+"oi, ponte precisando de reparo há alguns dias no bairro Oeste.",Oeste,4,informal,treino,2,5.3485465,0.28959933
+"gente, pavimento danificado há alguns dias no bairro Oeste.",Oeste,4,informal,treino,2,5.295766,-2.360107
+"gente, calçada quebrada agora de manhã no bairro Oeste.",Oeste,4,informal,treino,2,5.447633,1.6734635
+"oi, buraco no asfalto desde ontem no bairro Sul.",Sul,4,informal,treino,2,6.2465444,-0.13268685
+"gente, cratera na via desde ontem no bairro Leste.",Leste,4,informal,validacao,2,5.437627,0.04144998
+Registro a ocorrência: ponte precisando de reparo na avenida principal no bairro Sul.,Sul,4,formal,treino,2,5.5972934,0.24050942
+Gostaria de informar: buraco no asfalto nesta semana no bairro Norte.,Norte,4,formal,treino,2,6.092902,0.6907327
+"oi, buraco no asfalto agora de manhã no bairro Leste.",Leste,4,informal,treino,2,6.1695824,0.40723187
+Registro a ocorrência: cratera na via agora de manhã no bairro Norte.,Norte,4,formal,treino,2,5.1131234,1.3995764
+"gente, buraco no asfalto perto da praça no bairro Norte.",Norte,4,informal,treino,2,5.7630258,0.9764304
+Solicito providências: pavimento danificado desde ontem no bairro Oeste.,Oeste,4,formal,treino,2,5.270775,-2.113215
+"gente, ponte precisando de reparo há alguns dias no bairro Norte.",Norte,4,informal,treino,2,5.4161572,0.30697632
+Solicito providências: buraco no asfalto perto da praça no bairro Centro.,Centro,4,formal,teste,2,5.1196055,-0.50950044
+Solicito providências: pavimento danificado nesta semana no bairro Centro.,Centro,4,formal,treino,2,5.199571,-2.0537758
+Registro a ocorrência: obra abandonada nesta semana no bairro Centro.,Centro,4,formal,treino,2,5.289055,1.2852834
+"oi, pavimento danificado nesta semana no bairro Centro.",Centro,4,informal,validacao,2,5.597896,-1.7920047
+"oi, ponte precisando de reparo nesta semana no bairro Norte.",Norte,4,informal,treino,2,5.316576,0.34679574
+Gostaria de informar: calçada quebrada nesta semana no bairro Centro.,Centro,4,formal,treino,2,5.6790724,1.1402588
+Registro a ocorrência: ponte precisando de reparo desde ontem no bairro Norte.,Norte,4,formal,treino,2,5.0746465,-0.37496555
+Gostaria de informar: pavimento danificado perto da praça no bairro Centro.,Centro,4,formal,validacao,2,5.363624,-0.6017163
+"ei, obra abandonada desde ontem no bairro Norte.",Norte,4,informal,validacao,2,5.7851543,1.1114669
+"ei, cratera na via há alguns dias no bairro Centro.",Centro,4,informal,treino,2,5.0022883,-0.13767453
+"oi, pavimento danificado perto da praça no bairro Centro.",Centro,4,informal,teste,2,5.967011,-1.3682244
+Registro a ocorrência: ponte precisando de reparo agora de manhã no bairro Oeste.,Oeste,4,formal,treino,2,4.566515,-0.002539715
+Registro a ocorrência: cratera na via na avenida principal no bairro Leste.,Leste,4,formal,treino,2,5.224283,1.3688338
+Gostaria de informar: obra abandonada na avenida principal no bairro Leste.,Leste,4,formal,treino,2,5.336104,1.7124921
+"ei, buraco no asfalto nesta semana no bairro Sul.",Sul,4,informal,validacao,2,5.496407,-0.109289534
+"oi, calçada quebrada desde ontem no bairro Centro.",Centro,4,informal,treino,2,5.8856287,1.1388779
+Gostaria de informar: cratera na via há alguns dias no bairro Sul.,Sul,4,formal,treino,2,4.752853,0.30221617
+Registro a ocorrência: buraco no asfalto há alguns dias no bairro Centro.,Centro,4,formal,treino,2,6.12286,0.057372596
+Solicito providências: buraco no asfalto desde ontem no bairro Sul.,Sul,4,formal,treino,2,5.786758,-0.6964547
+"oi, cratera na via perto da praça no bairro Leste.",Leste,4,informal,validacao,2,5.1336927,0.2009194
+Gostaria de informar: buraco no asfalto nesta semana no bairro Sul.,Sul,4,formal,teste,2,6.3030124,0.5303733
+"gente, ponte precisando de reparo na avenida principal no bairro Centro.",Centro,4,informal,treino,2,5.026129,1.0628828
+"ei, calçada quebrada agora de manhã no bairro Oeste.",Oeste,4,informal,treino,2,5.355636,1.6748853
+"gente, buraco no asfalto desde ontem no bairro Leste.",Leste,4,informal,treino,2,6.140129,-0.4943903
+Registro a ocorrência: cratera na via nesta semana no bairro Norte.,Norte,4,formal,treino,2,4.708095,1.6084156
+"ei, cratera na via há alguns dias no bairro Norte.",Norte,4,informal,treino,2,4.954543,-0.3031704
+Solicito providências: pavimento danificado perto da praça no bairro Sul.,Sul,4,formal,treino,2,5.46892,-2.130527
+Gostaria de informar: calçada quebrada perto da praça no bairro Leste.,Leste,4,formal,validacao,2,5.1833477,2.1274104
+Gostaria de informar: pavimento danificado nesta semana no bairro Norte.,Norte,4,formal,treino,2,5.933366,-0.70350295
+Registro a ocorrência: buraco no asfalto desde ontem no bairro Leste.,Leste,4,formal,validacao,2,6.3837585,0.58029735
+Solicito providências: calçada quebrada na avenida principal no bairro Sul.,Sul,4,formal,treino,2,5.8725243,1.9192332
+Solicito providências: ponte precisando de reparo agora de manhã no bairro Sul.,Sul,4,formal,treino,2,4.34251,1.1999643
+"ei, buraco no asfalto há alguns dias no bairro Sul.",Sul,4,informal,treino,2,5.8753176,-0.3177783
+"oi, obra abandonada há alguns dias no bairro Leste.",Leste,4,informal,teste,2,5.9153724,0.1963778
+"oi, cratera na via agora de manhã no bairro Oeste.",Oeste,4,informal,treino,2,5.089069,0.1343601
+"ei, obra abandonada perto da praça no bairro Centro.",Centro,4,informal,validacao,2,5.489436,1.1242288
+Gostaria de informar: obra abandonada desde ontem no bairro Oeste.,Oeste,4,formal,teste,2,4.772595,0.7250171
+"gente, ponte precisando de reparo perto da praça no bairro Centro.",Centro,4,informal,validacao,2,4.9831166,0.5574413
+Gostaria de informar: pavimento danificado desde ontem no bairro Centro.,Centro,4,formal,treino,2,6.0326815,-0.7809846
+"oi, pavimento danificado há alguns dias no bairro Centro.",Centro,4,informal,treino,2,5.870765,-1.8663927
+"ei, buraco no asfalto há alguns dias no bairro Centro.",Centro,4,informal,validacao,2,5.825803,-0.13396494
+Solicito providências: ponte precisando de reparo nesta semana no bairro Norte.,Norte,4,formal,treino,2,3.2594132,1.5936854
+Registro a ocorrência: calçada quebrada nesta semana no bairro Norte.,Norte,4,formal,treino,2,5.7879086,2.1632214
+Gostaria de informar: cratera na via nesta semana no bairro Sul.,Sul,4,formal,treino,2,4.598855,0.8897776
+Gostaria de informar: buraco no asfalto desde ontem no bairro Norte.,Norte,4,formal,treino,2,6.341764,0.87040246
+Registro a ocorrência: calçada quebrada agora de manhã no bairro Norte.,Norte,4,formal,treino,2,5.6043205,2.7640858
+Solicito providências: cratera na via agora de manhã no bairro Oeste.,Oeste,4,formal,treino,2,4.1370087,0.17163558
+"oi, cratera na via desde ontem no bairro Leste.",Leste,4,informal,treino,2,5.3749557,-0.12110934
+Registro a ocorrência: ponte precisando de reparo na avenida principal no bairro Leste.,Leste,4,formal,treino,2,5.5024476,0.13340579
+"gente, calçada quebrada desde ontem no bairro Sul.",Sul,4,informal,treino,2,5.8467727,1.4252619
+"ei, ponte precisando de reparo há alguns dias no bairro Leste.",Leste,4,informal,treino,2,5.335095,0.43906313
+"oi, obra abandonada na avenida principal no bairro Centro.",Centro,4,informal,treino,2,5.4866495,0.4430959
+Solicito providências: ponte precisando de reparo desde ontem no bairro Oeste.,Oeste,4,formal,teste,2,2.9944937,1.2740552
+"oi, buraco no asfalto perto da praça no bairro Norte.",Norte,4,informal,treino,2,5.788039,0.8847048
+"ei, ponte precisando de reparo agora de manhã no bairro Leste.",Leste,4,informal,validacao,2,5.2009354,0.64969003
+"oi, obra abandonada perto da praça no bairro Sul.",Sul,4,informal,treino,2,5.9649305,1.3143718
+Solicito providências: obra abandonada na avenida principal no bairro Leste.,Leste,4,formal,treino,2,5.8384356,1.1763207
+"oi, obra abandonada na avenida principal no bairro Norte.",Norte,4,informal,treino,2,5.560457,0.6882979
+Registro a ocorrência: cratera na via na avenida principal no bairro Centro.,Centro,4,formal,treino,2,5.3782077,1.2931378
+"ei, calçada quebrada agora de manhã no bairro Sul.",Sul,4,informal,validacao,2,5.8730936,1.8010243
+Solicito providências: obra abandonada nesta semana no bairro Centro.,Centro,4,formal,treino,2,4.993415,0.74435455
+Registro a ocorrência: buraco no asfalto nesta semana no bairro Sul.,Sul,4,formal,teste,2,6.2815514,0.6726134
+"gente, pavimento danificado nesta semana no bairro Leste.",Leste,4,informal,teste,2,5.8475714,-1.9514416
+"ei, calçada quebrada na avenida principal no bairro Oeste.",Oeste,4,informal,validacao,2,4.568653,-0.15826331
+"ei, obra abandonada agora de manhã no bairro Centro.",Centro,4,informal,treino,2,5.5001316,1.379074
+Registro a ocorrência: buraco no asfalto agora de manhã no bairro Oeste.,Oeste,4,formal,treino,2,6.115416,0.8185735
+Registro a ocorrência: calçada quebrada há alguns dias no bairro Sul.,Sul,4,formal,treino,2,5.6782312,1.7715538
+Gostaria de informar: obra abandonada nesta semana no bairro Oeste.,Oeste,4,formal,treino,2,4.7717896,0.6074047
+Gostaria de informar: buraco no asfalto agora de manhã no bairro Leste.,Leste,4,formal,treino,2,6.256055,0.98224795
+"oi, buraco no asfalto agora de manhã no bairro Centro.",Centro,4,informal,treino,2,6.21799,0.9001475
+Solicito providências: calçada quebrada agora de manhã no bairro Sul.,Sul,4,formal,teste,2,6.143816,1.7021683
+Registro a ocorrência: obra abandonada há alguns dias no bairro Norte.,Norte,4,formal,treino,2,5.7103686,1.7257571
+Solicito providências: calçada quebrada há alguns dias no bairro Oeste.,Oeste,4,formal,treino,2,5.3093266,0.24099489
+"ei, obra abandonada nesta semana no bairro Centro.",Centro,4,informal,treino,2,4.547664,0.53423667
+Registro a ocorrência: buraco no asfalto desde ontem no bairro Sul.,Sul,4,formal,treino,2,6.427134,0.75873667
+"gente, ponte precisando de reparo há alguns dias no bairro Leste.",Leste,4,informal,treino,2,5.325753,0.076645166
+Registro a ocorrência: obra abandonada na avenida principal no bairro Oeste.,Oeste,4,formal,treino,2,5.00803,1.5788373
+"gente, cratera na via há alguns dias no bairro Oeste.",Oeste,4,informal,validacao,2,4.872408,-0.7854022
+Gostaria de informar: ponte precisando de reparo perto da praça no bairro Norte.,Norte,4,formal,treino,2,4.7801685,-0.46379906
+Gostaria de informar: calçada quebrada na avenida principal no bairro Sul.,Sul,4,formal,treino,2,5.685612,2.2283313
+Registro a ocorrência: obra abandonada agora de manhã no bairro Oeste.,Oeste,4,formal,treino,2,4.9426856,1.493509
+Gostaria de informar: pavimento danificado nesta semana no bairro Centro.,Centro,4,formal,teste,2,5.9125047,-0.8555743
+"ei, cratera na via perto da praça no bairro Centro.",Centro,4,informal,treino,2,4.975953,0.7799859
+"oi, obra abandonada na avenida principal no bairro Sul.",Sul,4,informal,validacao,2,5.659535,0.19844998
+"ei, obra abandonada agora de manhã no bairro Norte.",Norte,4,informal,treino,2,5.849057,1.3612484
+Solicito providências: cratera na via nesta semana no bairro Sul.,Sul,4,formal,treino,2,4.052685,-0.55779696
+"gente, calçada quebrada nesta semana no bairro Norte.",Norte,4,informal,treino,2,5.393358,1.2585294
+Solicito providências: ponte precisando de reparo há alguns dias no bairro Centro.,Centro,4,formal,treino,2,4.566558,0.7232576
+Solicito providências: obra abandonada nesta semana no bairro Leste.,Leste,4,formal,validacao,2,5.2509513,0.7733103
